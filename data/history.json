@@ -3151,6 +3151,142 @@
     "concept_share": 0.17,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-11-28 21:44",
+   "type": "long",
+   "title": "How Aircraft Carriers Stop a 150 MPH Jet in 2 Seconds",
+   "topic": "How Aircraft Carriers Stop a 30-Ton Jet in 2 Seconds - A supersonic jet lands at 150 miles per hour with its engines screaming at full throttle, yet a single steel wire stops it dead in 300 feet without tearing the plane in half.",
+   "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
+   "youtube_id": "X12k63CA0hw",
+   "voice": "Charon",
+   "seconds": 211.9,
+   "scene_times": [
+    [
+     0.0,
+     "A thirty-ton fighter jet slams onto an aircraft carrier deck at one hundred fifty miles pe"
+    ],
+    [
+     11.7,
+     "On a commercial runway, stopping that much momentum requires nearly two miles of tarmac; h"
+    ],
+    [
+     22.7,
+     "How do you halt that screaming kinetic force without ripping the airframe in half or snapp"
+    ],
+    [
+     34.5,
+     "Pilots do the unthinkable when landing on a carrier: they do not touch the brakes, but ins"
+    ],
+    [
+     46.8,
+     "On a landing area under three hundred fifty feet long, missing the arresting wires means a"
+    ],
+    [
+     58.8,
+     "When the tailhook snags the wire, the jet decelerates at four Gs, throwing the pilot viole"
+    ],
+    [
+     71.8,
+     "The secret is that the steel cable lying across the flight deck is not what actually absor"
+    ],
+    [
+     78.5,
+     "The aircraft tailhook catches an inch-and-a-half cross-deck pendant, which immediately pul"
+    ],
+    [
+     89.1,
+     "Below deck sits the Mark Seven hydraulic arresting engine, where massive pistons force pre"
+    ],
+    [
+     101.7,
+     "This hydraulic engine dissipates sixty megajoules of kinetic energy into fluid heat in two"
+    ],
+    [
+     115.2,
+     "Hydraulic metering keeps the airframe from ripping apart, but if below-deck fluid takes th"
+    ],
+    [
+     124.1,
+     "The brutal catch is metal fatigue: every single arrestment stretches the steel cable close"
+    ],
+    [
+     132.1,
+     "Because microscopic stress fractures multiply under violent shock loading, naval regulatio"
+    ],
+    [
+     144.6,
+     "If a cable snaps under fifty tons of dynamic tension, the whipping wire scythes across the"
+    ],
+    [
+     157.2,
+     "The newest Gerald R. Ford class supercarriers discarded mechanical hydraulic cylinders ent"
+    ],
+    [
+     166.9,
+     "The Advanced Arresting Gear pairs rotary water twisters for raw energy absorption with hig"
+    ],
+    [
+     179.3,
+     "Traditional hydraulics were tuned for heavy strike fighters, but digital motor controls no"
+    ],
+    [
+     190.7,
+     "That is how a carrier stops thirty tons in two seconds: by converting raw kinetic momentum"
+    ],
+    [
+     203.4,
+     "If the physics behind naval aviation caught your curiosity, we have plenty more real engin"
+    ]
+   ],
+   "format": "big question",
+   "why": "Explainer videos breaking down extreme aviation and military mechanics regularly draw tens of millions of views (such as Zack D. Films' aviation explainers with over 32M views and carrier engineering breakdowns on mainstream channels). The topic is irresistible because landing while accelerating to full power violates basic driving intuition, presenting a mechanical paradox solved by hidden subterranean engineering.",
+   "facts": [
+    "A modern naval strike fighter like an F/A-18 Super Hornet or F-35C touches down on a carrier flight deck at speeds between 130 and 150 knots (roughly 150 to 170 mph or 240 to 270 km/h).",
+    "The total runway landing area on an angled carrier flight deck is typically under 350 feet (roughly 105 meters), compared to 8,000 to 10,000 feet on a standard commercial airfield runway.",
+    "The aircraft goes from full flight speed to a complete dead stop in roughly 2.0 to 2.5 seconds over a distance of around 300 feet.",
+    "Decelerating this fast exposes the pilot and airframe to rapid deceleration forces of 3 to 4 Gs, slamming the pilot forward against their restraint harness.",
+    "Instead of applying wheel brakes or throttling down on touchdown, carrier pilots slam the throttles forward to full military thrust or maximum afterburner the exact moment their wheels hit the steel deck.",
+    "Pilots throttle to full power to prepare for a 'bolter'—a scenario where the aircraft's tailhook misses all arresting wires, requiring immediate engine thrust to take off back into the air rather than rolling off the edge into the sea.",
+    "The aircraft is caught by an extendable steel tailhook forged from ultra-high-strength alloy, lowered from the rear underside of the jet to snag one of the deck wires.",
+    "Nimitz-class aircraft carriers typically feature three or four parallel arresting cables stretched across the angled deck, spaced roughly 40 feet (12 meters) apart, with pilots aiming specifically for the '3-wire'.",
+    "The exposed wire on the flight deck is called the cross-deck pendant, a flexible steel wire rope roughly 1.375 to 1.5 inches (35 to 38 millimeters) in diameter, built with an independent wire rope core to withstand extreme shock loads.",
+    "The deck wire does not directly absorb the impact itself; it is coupled at both ends to heavier 'purchase cables' that route through sheaves directly into massive mechanical machinery rooms located several decks below.",
+    "On conventional Nimitz-class carriers, kinetic energy is absorbed by the Mark 7 Mod 3 hydraulic arresting engine, which uses massive pistons inside pressurized hydraulic cylinders.",
+    "When the aircraft pulls the cable, it forces the hydraulic piston to stroke forward, pushing hydraulic fluid through a specialized mechanical metering valve called the Constant Runout Valve (CROV).",
+    "The Constant Runout Valve automatically adjusts fluid flow resistance based on the preset weight and speed of the incoming aircraft, converting roughly 30 to 45 million foot-pounds (approx. 40 to 60 megajoules) of kinetic energy into fluid pressure and heat.",
+    "By dynamically metering the fluid exit rate, the system produces a completely smooth, linear deceleration curve rather than an instantaneous jolt, preventing the tailhook from tearing out of the aircraft's titanium fuselage.",
+    "Once the jet comes to a stop and the pilot throttles down, the tailhook releases the wire, and an air-powered retraction system resets the entire purchase cable and cross-deck pendant in under 30 seconds for the next recovery.",
+    "Cross-deck pendant cables face extreme metal fatigue and are strictly retired and replaced after approximately 100 to 125 arrested landings (traps) to prevent catastrophic snapping under load.",
+    "On newer Gerald R. Ford-class supercarriers, mechanical hydraulic cylinders are replaced by the Advanced Arresting Gear (AAG), which uses rotary water twisters and high-torque electric motor-generators to digitally regulate braking resistance with millisecond precision.",
+    "Digital electric arresting gear allows carrier crews to land heavy manned fighters as well as lightweight, fragile unmanned combat drones that would be ripped apart by traditional hydraulic shock cables."
+   ],
+   "keywords": [
+    "how aircraft carriers stop planes",
+    "aircraft carrier arresting gear explained",
+    "why fighter jets land at full throttle",
+    "how arresting wire works aircraft carrier",
+    "aircraft carrier landing gear physics",
+    "how do jets stop on moving ships",
+    "fighter jet tailhook mechanism",
+    "aircraft carrier cable snap",
+    "advanced arresting gear ford class",
+    "mark 7 arresting gear cutaway",
+    "aircraft carrier bolter explained",
+    "how do planes land on aircraft carriers"
+   ],
+   "gate": {
+    "graphics": 5,
+    "own_share": 0.27,
+    "own_math": true,
+    "fact_fixes": 3,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.11,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -3926,6 +4062,22 @@
   "pixabay-v-159025",
   "pixabay-v-2340",
   "pixabay-v-88117",
-  "pixabay-v-45961"
+  "pixabay-v-45961",
+  "pixabay-v-304410",
+  "pixabay-v-373877",
+  "pixabay-v-33919",
+  "pixabay-v-242",
+  "pixabay-v-291171",
+  "pixabay-v-282099",
+  "pixabay-v-291171",
+  "pixabay-v-282099",
+  "pixabay-v-34427",
+  "pixabay-v-373877",
+  "pixabay-v-135849",
+  "pixabay-v-373877",
+  "pixabay-v-304410",
+  "pixabay-v-373877",
+  "pixabay-v-304410",
+  "pixabay-v-373877"
  ]
 }
