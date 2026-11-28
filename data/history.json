@@ -3287,6 +3287,53 @@
     "concept_share": 0.11,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-11-28 21:52",
+   "type": "short",
+   "title": "The Material That Gets Stronger When You Strain It #shorts",
+   "topic": "The Material That Gets Stronger The More You Hit It - Busting the universal engineering law of material fatigue by revealing how a breakthrough material mimics living muscle to chemically rebuild and toughen itself under repeated stress instead of snapping.",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "M6_o_O4VzuU",
+   "voice": "Charon",
+   "seconds": 23.6,
+   "scene_times": [
+    [
+     0.0,
+     "Almost all solid materials break down under repeated stress."
+    ],
+    [
+     4.6,
+     "A new substance defies that universal rule."
+    ],
+    [
+     8.8,
+     "Hammering it triggers chemical repairs instead of damage."
+    ],
+    [
+     12.8,
+     "Weak molecular bonds break first to form stronger connections."
+    ],
+    [
+     17.5,
+     "If self-healing materials amaze you, Tomorrowly has plenty more like it."
+    ]
+   ],
+   "format": "news",
+   "why": "Counter-intuitive engineering and physics phenomena are driving massive viral interest right now, with videos like CPU physical hacks and mechanical design oddities racking up 6 to 17 million views. This scientific breakthrough was published just hours ago, giving Tomorrowly the first-mover advantage to explain the counter-intuitive mechanics before mainstream channels cover it.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.19,
+    "fact_fixes": 2,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4078,6 +4125,11 @@
   "pixabay-v-304410",
   "pixabay-v-373877",
   "pixabay-v-304410",
-  "pixabay-v-373877"
+  "pixabay-v-373877",
+  "pixabay-v-326631",
+  "pixabay-v-197485",
+  "pixabay-v-337005",
+  "pixabay-v-27020",
+  "pixabay-v-240968"
  ]
 }

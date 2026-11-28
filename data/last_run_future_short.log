@@ -1,4 +1,47 @@
-[02:31:17] Channel: Tomorrowly (future, mode=facts)
-/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now = datetime.datetime.utcnow()
-[02:31:17] Back-up run: today's short is already up (AI Solves Riemann Hypothesis? Claude's 167-Year Mystery #shorts) - nothing to do
+[21:38:22] Channel: Tomorrowly (future, mode=facts)
+[21:38:22] Format today: news
+[21:38:32] News headlines collected: 168
+[21:38:36] YouTube videos analysed: 78
+[21:38:59] Gemini OK (gemini-3.8-flash)
+[21:38:59] Topic 'How AI Kamikaze Drones Strike in Total Radio Silence' repeats recent video 'AI Cracks 167-Year-Old Math Mystery - Bypassing generic AI hype to exp' - choosing again
+[21:40:21] Gemini OK (gemini-3.8-flash)
+[21:40:21] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:43:21] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[21:43:47] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:46:42] Gemini OK (gemini-flash-latest)
+[21:46:42] Trend topic: The Material That Gets Stronger The More You Hit It | why: Counter-intuitive engineering and physics phenomena are driving massive viral interest right now, with videos like CPU physical hacks and mechanical design oddities racking up 6 to 17 million views. This scientific breakthrough was published just hours ago, giving Tomorrowly the first-mover advantage to explain the counter-intuitive mechanics before mainstream channels cover it.
+[21:46:42] Short length for 'news': 22 s
+[21:46:42] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:46:43] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:50:08] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[21:50:33] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:50:36] Gemini OK (gemini-flash-lite-latest)
+[21:50:36] Script too long (68 words, target ~45) - tightening
+[21:50:36] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:51:03] Gemini OK (gemini-flash-lite-latest)
+[21:51:03] Script length: 43 words
+[21:51:03] Uniqueness: 90% unique vs previous scripts
+[21:51:03] Script ready: The Material That Gets Stronger When You Smash It (5 scenes)
+[21:51:04] Gemini OK (gemini-flash-lite-latest)
+[21:51:04] Gate title fix: The material gets stronger with repetitive strain or stress, not specifically when you smash it. | The Material That Gets Stronger When You Smash It -> The Material That Gets Stronger When You Strain It
+[21:51:04] Gate fact fix [0]: Every solid material uses an absolute word that is contradicted by the fact that the new synthetic m
+[21:51:04] Gate (script): {"graphics": 1, "own_share": 0.19, "fact_fixes": 2, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[21:51:04] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[21:51:14] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[21:51:16] Captions aligned to the voice (45 words)
+[21:51:19] Captions aligned to the voice (46 words)
+[21:51:19] Graphics theme: navy
+[21:51:24] Own graphics: 1
+[21:51:27] Picture editor: 46/46 previews loaded
+[21:51:32] Gemini OK (gemini-flash-lite-latest)
+[21:51:35] Gemini OK (gemini-flash-lite-latest)
+[21:51:35] Footage check: kept 6 fitting clips, 0 scenes had nothing fitting
+[21:51:54] Download failed: file too big (174 MB)
+[21:51:58] Footage ready for 5 scenes
+[21:51:58] Gate (visuals): fit 100%, concept 0%, fallback 0
+[21:52:06] 10 clips rendered
+[21:52:06] Final render started
+[21:52:21] Freesound CC0 music: Orchestral Score 2 - NOT mastered.wav (id 621293)
+[21:52:39] Video ready: 20261128_2151_future_short.mp4 (23.6s)
+[21:52:40] Upload 70%
+[21:52:41] Uploaded: https://youtu.be/M6_o_O4VzuU
