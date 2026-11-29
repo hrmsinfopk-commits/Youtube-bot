@@ -3334,6 +3334,60 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-11-29 22:05",
+   "type": "short",
+   "title": "Why Fighter Jets Land at Full Throttle on Aircraft Carriers #shorts",
+   "topic": "How Aircraft Carriers Stop a 30-Ton Jet in 2 Seconds - A supersonic jet lands at 150 miles per hour with its engines screaming at full throttle, yet a single steel wire stops it dead in 300 feet without tearing the plane in half. - short teaser of our full video",
+   "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
+   "youtube_id": "S4iVI69eId8",
+   "voice": "Charon",
+   "seconds": 29.5,
+   "scene_times": [
+    [
+     0.0,
+     "Fighter jets hit full throttle the moment they touch down."
+    ],
+    [
+     3.8,
+     "Rushing in at one hundred fifty miles per hour, accelerating seems suicidal."
+    ],
+    [
+     9.5,
+     "A tailhook snags a steel cable, halting the jet in two seconds."
+    ],
+    [
+     14.6,
+     "Hydraulic engines below deck absorb sixty megajoules so smoothly nothing snaps."
+    ],
+    [
+     20.3,
+     "Still, sheer stress ruins each deck wire after just one hundred landings."
+    ],
+    [
+     25.6,
+     "Why floor the engines during a landing?"
+    ]
+   ],
+   "format": "teaser",
+   "why": "Teaser for our newest long video",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.17,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 0.5,
+    "concept_share": 0.17,
+    "fallback_scenes": 3,
+    "warnings": [
+     "only 50% of scenes have fitting pictures"
+    ]
+   }
   }
  ],
  "used_media": [
@@ -4130,6 +4184,13 @@
   "pixabay-v-197485",
   "pixabay-v-337005",
   "pixabay-v-27020",
-  "pixabay-v-240968"
+  "pixabay-v-240968",
+  "nasa-v-vafb_042507_aim_takeoff",
+  "nasa-v-ksc_091205_rtf_sca",
+  "nasa-v-ksc_092209_sts128_ferry",
+  "nasa-v-vafb_042507_aim_taxi",
+  "nasa-v-ksc_060509_sts125_ferryflight1",
+  "pixabay-v-10690",
+  "pixabay-v-37379"
  ]
 }
