@@ -53,7 +53,8 @@
   "Claude just tackled math's 167-year-old mystery.",
   "A thirty-ton fighter jet slams onto an aircraft carrier deck at one hundred fifty miles per hour, yet a single steel wire halts it dead in three hundred feet.",
   "Almost all solid materials break down under repeated stress.",
-  "Fighter jets hit full throttle the moment they touch down."
+  "Fighter jets hit full throttle the moment they touch down.",
+  "This rare star refused to die when its core collapsed."
  ],
  "endings": [
   "Hype meter score for this directed-energy breakthrough is a solid seven out of ten.",
@@ -109,7 +110,8 @@
   "If machine reasoning intrigues you, Tomorrowly tracks what comes.",
   "If the physics behind naval aviation caught your curiosity, we have plenty more real engineering deep-dives waiting for you here on Tomorrowly.",
   "If self-healing materials amaze you, Tomorrowly has plenty more like it.",
-  "Why floor the engines during a landing?"
+  "Why floor the engines during a landing?",
+  "Observations of this survivor provide new insights into stellar collapse."
  ],
  "scripts": [
   "Firing a multi-thousand-dollar missile at a cheap consumer drone is a financial trap. That is why modern defense forces are shifting toward directed-energy systems. KBR has introduced a novel base defense technology to fix this exact problem. The solution relies on weaponized light, deploying concentrated laser beams directly against aerial targets. It is designed to instantly neutralize incoming unmanned aerial vehicles before they reach the perimeter. Send this to the friend who loves tracking future military tech. Hype meter score for this directed-energy breakthrough is a solid seven out of ten.",
@@ -165,10 +167,10 @@
   "Claude just tackled math's 167-year-old mystery. For generations, humans failed to explain the distribution of prime numbers. Now, AI spots logical steps humans missed. Formal verification systems ensure every logical deduction is mathematically valid. But this claimed breakthrough is still under review. If machine reasoning intrigues you, Tomorrowly tracks what comes.",
   "A thirty-ton fighter jet slams onto an aircraft carrier deck at one hundred fifty miles per hour, yet a single steel wire halts it dead in three hundred feet. On a commercial runway, stopping that much momentum requires nearly two miles of tarmac; here, the pitching flight deck gives the pilot barely two seconds. How do you halt that screaming kinetic force without ripping the airframe in half or snapping the cable? The answer begins with a maneuver that breaks every standard aviation rule. Pilots do the unthinkable when landing on a carrier: they do not touch the brakes, but instead shove throttles to maximum afterburner the split second wheels meet the deck. On a landing area under three hundred fifty feet long, missing the arresting wires means an instant catastrophe unless the engines are already producing full combat takeoff thrust. When the tailhook snags the wire, the jet decelerates at four Gs, throwing the pilot violently into their safety harnesses. But where does all that violent kinetic energy actually go? The secret is that the steel cable lying across the flight deck is not what actually absorbs the impact. The aircraft tailhook catches an inch-and-a-half cross-deck pendant, which immediately pulls heavy purchase cables downward through deck sheaves and directly into the ship's mechanical core. Below deck sits the Mark Seven hydraulic arresting engine, where massive pistons force pressurized fluid through a dynamic constant runout valve calibrated to the incoming jet's exact landing weight. This hydraulic engine dissipates sixty megajoules of kinetic energy into fluid heat in two seconds, the equivalent of bringing sixty passenger cars traveling fifty miles per hour to a dead halt simultaneously. Hydraulic metering keeps the airframe from ripping apart, but if below-deck fluid takes the beating, why do deck crews dread the arresting wire itself? The brutal catch is metal fatigue: every single arrestment stretches the steel cable closer to its breaking threshold. Because microscopic stress fractures multiply under violent shock loading, naval regulations condemn every cross-deck pendant after only one hundred twenty-five landings, no matter how clean it looks. If a cable snaps under fifty tons of dynamic tension, the whipping wire scythes across the flight deck, threatening catastrophic damage. Can digital engineering help tame this lethal hazard? The newest Gerald R. Ford class supercarriers discarded mechanical hydraulic cylinders entirely in favor of an advanced electromagnetic arresting system. The Advanced Arresting Gear pairs rotary water twisters for raw energy absorption with high-torque electric motor-generators that measure and trim cable tension millisecond by millisecond. Traditional hydraulics were tuned for heavy strike fighters, but digital motor controls now let the exact same arresting gear recover delicate lightweight stealth drones without snapping their composite wings. That is how a carrier stops thirty tons in two seconds: by converting raw kinetic momentum into fluid friction and electric regeneration long before the airframe ever overloads. If the physics behind naval aviation caught your curiosity, we have plenty more real engineering deep-dives waiting for you here on Tomorrowly.",
   "Almost all solid materials break down under repeated stress. A new substance defies that universal rule. Hammering it triggers chemical repairs instead of damage. Weak molecular bonds break first to form stronger connections. If self-healing materials amaze you, Tomorrowly has plenty more like it.",
-  "Fighter jets hit full throttle the moment they touch down. Rushing in at one hundred fifty miles per hour, accelerating seems suicidal. A tailhook snags a steel cable, halting the jet in two seconds. Hydraulic engines below deck absorb sixty megajoules so smoothly nothing snaps. Still, sheer stress ruins each deck wire after just one hundred landings. Why floor the engines during a landing?"
+  "Fighter jets hit full throttle the moment they touch down. Rushing in at one hundred fifty miles per hour, accelerating seems suicidal. A tailhook snags a steel cable, halting the jet in two seconds. Hydraulic engines below deck absorb sixty megajoules so smoothly nothing snaps. Still, sheer stress ruins each deck wire after just one hundred landings. Why floor the engines during a landing?",
+  "This rare star refused to die when its core collapsed. Giant stars normally vanish in a massive supernova blast. Yet this body stayed intact after the cataclysm. That defies basic astrophysics. Observations of this survivor provide new insights into stellar collapse."
  ],
  "recent_signatures": [
-  "THE CATCH",
   "WE DID THE MATH",
   "ALL",
   "THE CATCH",
@@ -187,10 +189,10 @@
   "THE CATCH",
   "WE DID THE MATH",
   "ALL",
-  "THE CATCH"
+  "THE CATCH",
+  "WE DID THE MATH"
  ],
  "recent_styles": [
-  "Myth vs fact: what people assume vs what is actually true",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Before vs now: how this used to work vs what just changed",
   "Myth vs fact: what people assume vs what is actually true",
@@ -209,10 +211,10 @@
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
   "Before vs now: how this used to work vs what just changed",
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
-  "Shocking fact first: open with the most unbelievable detail, then explain why"
+  "Shocking fact first: open with the most unbelievable detail, then explain why",
+  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news"
  ],
  "recent_themes": [
-  "blueprint",
   "navy",
   "footage",
   "navy",
@@ -231,6 +233,7 @@
   "navy",
   "blueprint",
   "footage",
-  "navy"
+  "navy",
+  "footage"
  ]
 }

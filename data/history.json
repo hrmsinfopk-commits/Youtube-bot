@@ -3388,6 +3388,54 @@
      "only 50% of scenes have fitting pictures"
     ]
    }
+  },
+  {
+   "date": "2026-12-01 04:43",
+   "type": "short",
+   "title": "How Astronomers Found an Invincible Star That Survived a Supernova #shorts",
+   "topic": "How Astronomers Found an 'Invincible' Star That Survived Its Own Supernova - Busting the laws of astrophysics by explaining how a rare star defied a massive supernova explosion and lived to tell the tale",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "youtube_id": "Tbb_R0JpzV0",
+   "voice": "Charon",
+   "seconds": 20.0,
+   "scene_times": [
+    [
+     0.0,
+     "This rare star refused to die when its core collapsed."
+    ],
+    [
+     4.4,
+     "Giant stars normally vanish in a massive supernova blast."
+    ],
+    [
+     8.6,
+     "Yet this body stayed intact after the cataclysm."
+    ],
+    [
+     12.4,
+     "That defies basic astrophysics."
+    ],
+    [
+     14.9,
+     "Observations of this survivor provide new insights into stellar collapse."
+    ]
+   ],
+   "format": "news",
+   "why": "Space and astronomy topics heavily outperform on our channel (similar videos like 'Scientists Just Announced There Could Be Life on Venus' get over 1.4M views). This is fresh news from the last 7 days with zero crowded competition yet, providing a compelling visual mystery about stellar survival.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics_added": 1,
+    "graphics": 1,
+    "own_share": 0.19,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4191,6 +4239,12 @@
   "nasa-v-vafb_042507_aim_taxi",
   "nasa-v-ksc_060509_sts125_ferryflight1",
   "pixabay-v-10690",
-  "pixabay-v-37379"
+  "pixabay-v-37379",
+  "pixabay-v-10",
+  "pixabay-v-121541",
+  "nasa-v-20190530-SPITZRf-0001-Stars of Cephus",
+  "pixabay-v-18740",
+  "pixabay-v-172477",
+  "nasa-v-GSFC_20190626_WFIRST_m13235_widefield_Animation"
  ]
 }
