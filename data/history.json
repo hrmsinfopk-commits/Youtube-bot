@@ -3436,6 +3436,53 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-02 12:34",
+   "type": "short",
+   "title": "How Robots Learn Skills Instantly With New MIT Memory #shorts",
+   "topic": "How a New Form of Memory Helps Robots Learn Complex Skills Instantly - Focusing on the breakthrough brain-inspired memory architecture that allows robots to master complex physical skills without endless training iterations.",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "dI7ywqNlBX0",
+   "voice": "Charon",
+   "seconds": 22.6,
+   "scene_times": [
+    [
+     0.0,
+     "Robots usually need thousands of hours of trial and error to learn one simple task."
+    ],
+    [
+     5.8,
+     "Now, MIT engineers built new memory for machines."
+    ],
+    [
+     10.3,
+     "It bridges data storage with physical execution."
+    ],
+    [
+     14.1,
+     "Cube tests achieved a ninety-two percent success rate."
+    ],
+    [
+     18.2,
+     "If smarter machines amaze you, Tomorrowly has plenty more like it."
+    ]
+   ],
+   "format": "news",
+   "why": "Videos about new robot capabilities consistently pull millions of views (e.g., 'Corner Twist VS Robot !' with 10.5M views and 'This Robot Does Everything for Her' with 3.9M views). This taps into fresh MIT research from the last 7 days while avoiding overly saturated consumer robot hype.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 2,
+    "own_share": 0.31,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4245,6 +4292,9 @@
   "nasa-v-20190530-SPITZRf-0001-Stars of Cephus",
   "pixabay-v-18740",
   "pixabay-v-172477",
-  "nasa-v-GSFC_20190626_WFIRST_m13235_widefield_Animation"
+  "nasa-v-GSFC_20190626_WFIRST_m13235_widefield_Animation",
+  "pixabay-v-3372",
+  "pixabay-v-47215",
+  "pixabay-v-295578"
  ]
 }
