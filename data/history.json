@@ -3542,6 +3542,53 @@
     "concept_share": 0.12,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-03 21:26",
+   "type": "short",
+   "title": "How the World's First Autonomous Cargo Ship Crosses Oceans Without a Crew #shorts",
+   "topic": "How the World's First Autonomous Cargo Ship Crosses Oceans Without a Single Crew Member",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "WPaxzSBVYPk",
+   "voice": "Charon",
+   "seconds": 32.1,
+   "scene_times": [
+    [
+     0.0,
+     "The world's first autonomous cargo ship crosses oceans without a single person on board."
+    ],
+    [
+     6.7,
+     "Instead of a captain on deck, hundreds of sensors scan the water for danger twenty-four ho"
+    ],
+    [
+     13.2,
+     "Onboard computers process radar and camera feeds to steer around other vessels automatical"
+    ],
+    [
+     20.0,
+     "Yet stormy weather and heavy waves still force remote operators on land to step in and tak"
+    ],
+    [
+     26.3,
+     "If robotic shipping interests you, Tomorrowly has plenty more like it."
+    ]
+   ],
+   "format": "news",
+   "why": "",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.18,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4364,6 +4411,14 @@
   "pixabay-v-22443",
   "pixabay-v-136297",
   "pixabay-v-21528",
-  "pixabay-v-221871"
+  "pixabay-v-221871",
+  "pixabay-v-23215",
+  "pixabay-v-32052",
+  "pixabay-v-359250",
+  "pixabay-v-197439",
+  "pixabay-v-197525",
+  "pixabay-v-141045",
+  "pixabay-v-23215",
+  "pixabay-v-141044"
  ]
 }

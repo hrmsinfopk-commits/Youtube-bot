@@ -56,7 +56,8 @@
   "Fighter jets hit full throttle the moment they touch down.",
   "This rare star refused to die when its core collapsed.",
   "Robots usually need thousands of hours of trial and error to learn one simple task.",
-  "Fragile glass internet cables lie directly on active underwater fault lines."
+  "Fragile glass internet cables lie directly on active underwater fault lines.",
+  "The world's first autonomous cargo ship crosses oceans without a single person on board."
  ],
  "endings": [
   "Hype meter score for this directed-energy breakthrough is a solid seven out of ten.",
@@ -115,7 +116,8 @@
   "Why floor the engines during a landing?",
   "Observations of this survivor provide new insights into stellar collapse.",
   "If smarter machines amaze you, Tomorrowly has plenty more like it.",
-  "If marine engineering fascinates you, Tomorrowly has plenty more like it."
+  "If marine engineering fascinates you, Tomorrowly has plenty more like it.",
+  "If robotic shipping interests you, Tomorrowly has plenty more like it."
  ],
  "scripts": [
   "Firing a multi-thousand-dollar missile at a cheap consumer drone is a financial trap. That is why modern defense forces are shifting toward directed-energy systems. KBR has introduced a novel base defense technology to fix this exact problem. The solution relies on weaponized light, deploying concentrated laser beams directly against aerial targets. It is designed to instantly neutralize incoming unmanned aerial vehicles before they reach the perimeter. Send this to the friend who loves tracking future military tech. Hype meter score for this directed-energy breakthrough is a solid seven out of ten.",
@@ -174,10 +176,10 @@
   "Fighter jets hit full throttle the moment they touch down. Rushing in at one hundred fifty miles per hour, accelerating seems suicidal. A tailhook snags a steel cable, halting the jet in two seconds. Hydraulic engines below deck absorb sixty megajoules so smoothly nothing snaps. Still, sheer stress ruins each deck wire after just one hundred landings. Why floor the engines during a landing?",
   "This rare star refused to die when its core collapsed. Giant stars normally vanish in a massive supernova blast. Yet this body stayed intact after the cataclysm. That defies basic astrophysics. Observations of this survivor provide new insights into stellar collapse.",
   "Robots usually need thousands of hours of trial and error to learn one simple task. Now, MIT engineers built new memory for machines. It bridges data storage with physical execution. Cube tests achieved a ninety-two percent success rate. If smarter machines amaze you, Tomorrowly has plenty more like it.",
-  "Fragile glass internet cables lie directly on active underwater fault lines. Massive earthquakes frequently shake the sea floor right beneath them. Yet roughly ninety-nine percent of all global data traffic keeps flowing without a glitch. How do these garden-hose-thin lines survive crushing pressure and moving tectonic plates? Inside deep ocean trenches, the fragile glass core floats loosely inside a gel-filled steel pipe. When the sea floor stretches, engineers leave extra slack loops on the flat ocean bed to absorb the shift. The metal armor bends, and the delicate glass avoids almost all the tension. If marine engineering fascinates you, Tomorrowly has plenty more like it."
+  "Fragile glass internet cables lie directly on active underwater fault lines. Massive earthquakes frequently shake the sea floor right beneath them. Yet roughly ninety-nine percent of all global data traffic keeps flowing without a glitch. How do these garden-hose-thin lines survive crushing pressure and moving tectonic plates? Inside deep ocean trenches, the fragile glass core floats loosely inside a gel-filled steel pipe. When the sea floor stretches, engineers leave extra slack loops on the flat ocean bed to absorb the shift. The metal armor bends, and the delicate glass avoids almost all the tension. If marine engineering fascinates you, Tomorrowly has plenty more like it.",
+  "The world's first autonomous cargo ship crosses oceans without a single person on board. Instead of a captain on deck, hundreds of sensors scan the water for danger twenty-four hours a day. Onboard computers process radar and camera feeds to steer around other vessels automatically. Yet stormy weather and heavy waves still force remote operators on land to step in and take over. If robotic shipping interests you, Tomorrowly has plenty more like it."
  ],
  "recent_signatures": [
-  "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
@@ -196,10 +198,10 @@
   "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
-  "WE DID THE MATH"
+  "WE DID THE MATH",
+  "THE CATCH"
  ],
  "recent_styles": [
-  "Myth vs fact: what people assume vs what is actually true",
   "Future scenario: 'It's 2040...' - show how this changes everyday life",
   "Explainer: one big question, answered step by step with a surprise at the end",
   "Myth vs fact: what people assume vs what is actually true",
@@ -218,10 +220,10 @@
   "Shocking fact first: open with the most unbelievable detail, then explain why",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Myth vs fact: what people assume vs what is actually true",
-  "Explainer: one big question, answered step by step with a surprise at the end"
+  "Explainer: one big question, answered step by step with a surprise at the end",
+  "Myth vs fact: what people assume vs what is actually true"
  ],
  "recent_themes": [
-  "navy",
   "footage",
   "blueprint",
   "footage",
@@ -240,6 +242,7 @@
   "navy",
   "footage",
   "navy",
-  "footage"
+  "footage",
+  "navy"
  ]
 }
