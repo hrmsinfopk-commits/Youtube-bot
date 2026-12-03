@@ -1,68 +1,66 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "channel": {
   "subscribers": 45,
-  "total_views": 40533,
-  "videos": 54,
-  "watch_hours_12m": 127.7
+  "total_views": 40745,
+  "videos": 55,
+  "watch_hours_12m": 129.4
  },
  "style_scores": {
   "Future scenario: 'It's 2040...' - show how this changes everyday life": 0.99,
   "Before vs now: how this used to work vs what just changed": 0.93,
   "": 0.9,
   "Shocking fact first: open with the most unbelievable detail, then explain why": 1.06,
-  "Countdown: 3-5 surprising facts about it, the most shocking one last": 0.9,
-  "Explainer: one big question, answered step by step with a surprise at the end": 0.8,
-  "Myth vs fact: what people assume vs what is actually true": 0.95,
-  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news": 0.89
+  "Countdown: 3-5 surprising facts about it, the most shocking one last": 0.91,
+  "Explainer: one big question, answered step by step with a surprise at the end": 0.79,
+  "Myth vs fact: what people assume vs what is actually true": 0.96,
+  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news": 0.9
  },
  "format_scores": {
   "short: news": {
-   "videos": 34,
+   "videos": 35,
    "score": 0.99,
-   "avg_views": 819,
-   "avg_pct": 74.4
+   "avg_views": 813,
+   "avg_pct": 74.6
   },
   "short: big question": {
    "videos": 6,
-   "score": 0.92,
+   "score": 0.91,
    "avg_views": 761,
    "avg_pct": 65.6
   },
   "short: teaser": {
    "videos": 6,
    "score": 0.96,
-   "avg_views": 1000,
-   "avg_pct": 65.3
+   "avg_views": 1007,
+   "avg_pct": 65.2
   },
   "long: deep dive": {
    "videos": 1,
    "score": 1.06,
-   "avg_views": 207,
+   "avg_views": 211,
    "avg_pct": 38.9
   },
   "long: big question": {
    "videos": 6,
    "score": 0.81,
-   "avg_views": 111,
-   "avg_pct": 35.2
+   "avg_views": 112,
+   "avg_pct": 35.4
   },
   "long: news": {
    "videos": 1,
-   "score": 1.1,
+   "score": 1.09,
    "avg_views": 13,
    "avg_pct": 64.2
   }
  },
  "insights": [
-  "Shorts regularly hit the 1,000–2,000 view testing tier, while long-form content severely stalls (averaging under 35 views across 5 videos), indicating the channel currently lacks the search/browse authority for long videos.",
-  "'Shocking fact first' is the most consistent style, with all 8 Shorts surpassing 900 views (averaging ~1,235 views) and generating the highest baseline engagement scores.",
-  "'What if' scenarios underperform heavily in reach, averaging only ~322 views across 4 Shorts (none breaking 450 views), suggesting speculative premises fail to trigger the Shorts algorithm.",
-  "Space and cosmic topics generate the strongest loop retention, with multiple videos exceeding 100% average view duration (e.g., Europa Probe at 154.8%, Oldest Quasar at 113.0%, and Space Data Centers at 260.9%).",
-  "Drop-off spikes consistently cluster between 4.5s and 6.5s (dropping 5% to 16% of viewers) when opening lines transition too quickly into technical jargon or context setup.",
-  "Generic outro plugs ('Follow Tomorrowly...') near the 22s–27s mark cause sudden 3% to 9% viewer drops right before the video finishes, ruining seamless loop potential.",
-  "Comment engagement is practically non-existent (averaging near 0 comments per video), confirming that current end-screens lack compelling, debate-provoking questions.",
-  "Data for the 'Countdown' style is too thin to draw conclusions (only 1 Short and 2 long-form uploads), requiring more testing before adoption or removal."
+  "Shorts significantly outperform long-form videos in views and reach, with top-performing shorts consistently generating over 1,000 views while long-form videos struggle to cross 110 views.",
+  "Space and cosmic news topics achieve the highest engagement and view percentages (e.g., NASA probe and Quasar videos exceeding 110% average view duration), outperforming general tech topics.",
+  "Hooks between 4 and 7 seconds experience noticeable drop-offs (3% to 16% viewer loss), indicating that opening lines need to be tighter to retain initial audience attention.",
+  "Call-to-action lines regarding subscriptions near the end of shorts frequently trigger viewer drop-offs, suggesting CTAs should be streamlined or placed differently.",
+  "A lack of comments across nearly all videos points to an ineffective or missing concluding question to prompt audience interaction.",
+  "Data for certain niche tech formats is still too thin to draw definitive conclusions on long-term audience retention."
  ],
  "videos": [
   {
@@ -83,7 +81,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 42,
+   "age_days": 44,
    "youtube_id": "J9O4qdiPSgk"
   },
   {
@@ -104,14 +102,14 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 42,
+   "age_days": 44,
    "youtube_id": "ujBL9LBgPHk"
   },
   {
    "title": "NASA's New Nuclear Spaceship: How SR-1 Freedom Changes Mars Travel",
    "type": "long",
    "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
-   "views": 207,
+   "views": 211,
    "averageViewPercentage": 38.93,
    "likes": 2,
    "comments": 0,
@@ -123,7 +121,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 41,
+   "age_days": 43,
    "youtube_id": "BZuC5VJ6kDM"
   },
   {
@@ -142,7 +140,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 41,
+   "age_days": 43,
    "youtube_id": "sWFi6T_3Kf8"
   },
   {
@@ -156,12 +154,12 @@
    "shares": 3,
    "subscribersGained": 0,
    "format": "big question",
-   "score": 0.97,
+   "score": 0.96,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 40,
+   "age_days": 42,
    "youtube_id": "RFzD-PyILsQ"
   },
   {
@@ -180,7 +178,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 39,
+   "age_days": 41,
    "youtube_id": "dck9ttHCJic"
   },
   {
@@ -194,12 +192,12 @@
    "shares": 1,
    "subscribersGained": 0,
    "format": "big question",
-   "score": 0.53,
+   "score": 0.52,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 38,
+   "age_days": 40,
    "youtube_id": "oGPOL4VkwGI"
   },
   {
@@ -216,7 +214,7 @@
    "score": 1.01,
    "notes": [],
    "traffic": null,
-   "age_days": 38,
+   "age_days": 40,
    "youtube_id": "5yhWmoUjmZY"
   },
   {
@@ -236,7 +234,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 37,
+   "age_days": 39,
    "youtube_id": "CH5p37icZXU"
   },
   {
@@ -253,7 +251,7 @@
    "score": 0.99,
    "notes": [],
    "traffic": null,
-   "age_days": 37,
+   "age_days": 39,
    "youtube_id": "-oX0q-L56PM"
   },
   {
@@ -273,7 +271,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 36,
+   "age_days": 38,
    "youtube_id": "Pcj4yIUFDWs"
   },
   {
@@ -292,15 +290,15 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 35,
+   "age_days": 37,
    "youtube_id": "ID7098rLP6g"
   },
   {
    "title": "How Princeton Cleaned Atlantic City's Water #shorts",
    "type": "short",
    "style": "Explainer: one big question, answered step by step with a surprise at the end",
-   "views": 1496,
-   "averageViewPercentage": 64.44,
+   "views": 1497,
+   "averageViewPercentage": 64.48,
    "likes": 16,
    "comments": 0,
    "shares": 0,
@@ -312,7 +310,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 34,
+   "age_days": 36,
    "youtube_id": "G3FJYX7Fjv4"
   },
   {
@@ -329,7 +327,7 @@
    "score": 1.29,
    "notes": [],
    "traffic": null,
-   "age_days": 34,
+   "age_days": 36,
    "youtube_id": "OlcO352mcP4"
   },
   {
@@ -348,7 +346,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 33,
+   "age_days": 35,
    "youtube_id": "L66lXYqmR7w"
   },
   {
@@ -365,15 +363,15 @@
    "score": 0.83,
    "notes": [],
    "traffic": null,
-   "age_days": 32,
+   "age_days": 34,
    "youtube_id": "yrzcrm1vSLY"
   },
   {
    "title": "US Army Tests Autonomous Combat Robots That Hunt Targets #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 2005,
-   "averageViewPercentage": 61.970000000000006,
+   "views": 2008,
+   "averageViewPercentage": 62.1,
    "likes": 45,
    "comments": 2,
    "shares": 1,
@@ -384,26 +382,24 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 31,
+   "age_days": 33,
    "youtube_id": "1anbm_UHR-w"
   },
   {
    "title": "How Maglev Trains Float Without Touching the Tracks",
    "type": "long",
    "style": "Before vs now: how this used to work vs what just changed",
-   "views": 106,
-   "averageViewPercentage": 28.87,
+   "views": 108,
+   "averageViewPercentage": 30.25,
    "likes": 2,
    "comments": 0,
    "shares": 1,
    "subscribersGained": 0,
    "format": "big question",
-   "score": 0.86,
-   "notes": [
-    "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
-   ],
+   "score": 0.88,
+   "notes": [],
    "traffic": null,
-   "age_days": 31,
+   "age_days": 33,
    "youtube_id": "xw8THeae5Ek"
   },
   {
@@ -422,7 +418,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 30,
+   "age_days": 32,
    "youtube_id": "-Rl6KWl7ygg"
   },
   {
@@ -439,7 +435,7 @@
    "score": 0.97,
    "notes": [],
    "traffic": null,
-   "age_days": 28,
+   "age_days": 30,
    "youtube_id": "4nHakSyIjVQ"
   },
   {
@@ -458,7 +454,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 27,
+   "age_days": 29,
    "youtube_id": "H14KvU2GdL0"
   },
   {
@@ -477,7 +473,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 27,
+   "age_days": 29,
    "youtube_id": "8465fDr77aU"
   },
   {
@@ -491,13 +487,13 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.61,
+   "score": 1.6,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 25,
+   "age_days": 27,
    "youtube_id": "ZEOAv5rj1Nk"
   },
   {
@@ -516,7 +512,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 25,
+   "age_days": 27,
    "youtube_id": "NLQTQQ15ct8"
   },
   {
@@ -535,7 +531,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 24,
+   "age_days": 26,
    "youtube_id": "P0BubbItsl0"
   },
   {
@@ -555,7 +551,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 24,
+   "age_days": 26,
    "youtube_id": "iGO1RErj8eE"
   },
   {
@@ -574,7 +570,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 23,
+   "age_days": 25,
    "youtube_id": "bKNYiG4DQPA"
   },
   {
@@ -588,19 +584,19 @@
    "shares": 1,
    "subscribersGained": 1,
    "format": "big question",
-   "score": 0.98,
+   "score": 0.97,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 22,
+   "age_days": 24,
    "youtube_id": "NqQpUszWLWY"
   },
   {
    "title": "Why DARPA's Silent Supersonic Jet Aims to Stop the Boom #shorts",
    "type": "short",
    "style": "Explainer: one big question, answered step by step with a surprise at the end",
-   "views": 171,
+   "views": 172,
    "averageViewPercentage": 55.34,
    "likes": 8,
    "comments": 0,
@@ -608,19 +604,9 @@
    "subscribersGained": 0,
    "format": "news",
    "score": 0.77,
-   "notes": [
-    "Sab se zyada log 8.9s par chhod gaye (5.4% gire) - wahan line thi: \"Regular jets make a massive crack because shockwaves stack up into a wall of com\"."
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 1,
-    "YT_CHANNEL": 4,
-    "YT_SEARCH": 38,
-    "YT_OTHER_PAGE": 2,
-    "PLAYLIST": 1,
-    "SHORTS": 54
-   },
-   "age_days": 21,
+   "notes": [],
+   "traffic": null,
+   "age_days": 23,
    "youtube_id": "7Fx6pMX3658"
   },
   {
@@ -636,18 +622,10 @@
    "format": "news",
    "score": 0.91,
    "notes": [
-    "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
-    "Sab se zyada log 5.1s par chhod gaye (6.0% gire) - wahan line thi: \"DARPA's experimental glider skips across Earth's atmosphere like a stone on wate\"."
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 0,
-    "YT_CHANNEL": 1,
-    "YT_SEARCH": 13,
-    "YT_OTHER_PAGE": 1,
-    "SHORTS": 85
-   },
-   "age_days": 20,
+   "traffic": null,
+   "age_days": 22,
    "youtube_id": "BVkvUKGWCnA"
   },
   {
@@ -663,19 +641,10 @@
    "format": "news",
    "score": 0.92,
    "notes": [
-    "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
-    "Sab se zyada log 8.5s par chhod gaye (5.4% gire) - wahan line thi: \"Gone are messy hydraulic lines, replaced by quiet electric actuators.\"."
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 0,
-    "YT_CHANNEL": 0,
-    "YT_SEARCH": 7,
-    "YT_OTHER_PAGE": 3,
-    "EXT_URL": 0,
-    "SHORTS": 90
-   },
-   "age_days": 20,
+   "traffic": null,
+   "age_days": 22,
    "youtube_id": "826O8qnJi5Y"
   },
   {
@@ -704,7 +673,7 @@
     "EXT_URL": 0,
     "SHORTS": 89
    },
-   "age_days": 19,
+   "age_days": 21,
    "youtube_id": "yxnz4y441t4"
   },
   {
@@ -732,7 +701,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 90
    },
-   "age_days": 18,
+   "age_days": 20,
    "youtube_id": "bciNKzWrsHk"
   },
   {
@@ -758,7 +727,7 @@
     "YT_SEARCH": 59,
     "RELATED_VIDEO": 11
    },
-   "age_days": 17,
+   "age_days": 19,
    "youtube_id": "74vcxIbIMTk"
   },
   {
@@ -786,7 +755,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 90
    },
-   "age_days": 17,
+   "age_days": 19,
    "youtube_id": "0U0O-P43MNQ"
   },
   {
@@ -812,7 +781,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 94
    },
-   "age_days": 16,
+   "age_days": 18,
    "youtube_id": "ReBCD46L--8"
   },
   {
@@ -839,7 +808,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 93
    },
-   "age_days": 15,
+   "age_days": 17,
    "youtube_id": "wdrn65HCe8w"
   },
   {
@@ -853,7 +822,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.87,
+   "score": 0.86,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
     "Sab se zyada log 6.0s par chhod gaye (15.8% gire) - wahan line thi: \"Now, the European Union approved a brand-new approach.\"."
@@ -865,7 +834,7 @@
     "YT_OTHER_PAGE": 11,
     "SHORTS": 26
    },
-   "age_days": 14,
+   "age_days": 16,
    "youtube_id": "EE1rIW98gto"
   },
   {
@@ -891,7 +860,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 69
    },
-   "age_days": 13,
+   "age_days": 15,
    "youtube_id": "n-STASASC2k"
   },
   {
@@ -917,7 +886,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 88
    },
-   "age_days": 13,
+   "age_days": 15,
    "youtube_id": "7w9fmOy9IXQ"
   },
   {
@@ -931,7 +900,7 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "big question",
-   "score": 0.96,
+   "score": 0.95,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
@@ -944,7 +913,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 94
    },
-   "age_days": 12,
+   "age_days": 14,
    "youtube_id": "YZo2-LOkvr8"
   },
   {
@@ -969,7 +938,7 @@
     "YT_OTHER_PAGE": 4,
     "SHORTS": 58
    },
-   "age_days": 11,
+   "age_days": 13,
    "youtube_id": "kSZEC4J9GxE"
   },
   {
@@ -983,7 +952,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 1.1,
+   "score": 1.09,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
@@ -992,7 +961,7 @@
     "SUBSCRIBER": 92,
     "NOTIFICATION": 8
    },
-   "age_days": 10,
+   "age_days": 12,
    "youtube_id": "3mZqe5gm-0U"
   },
   {
@@ -1019,7 +988,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 93
    },
-   "age_days": 10,
+   "age_days": 12,
    "youtube_id": "KU0Xa9nSKuw"
   },
   {
@@ -1044,7 +1013,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 88
    },
-   "age_days": 9,
+   "age_days": 11,
    "youtube_id": "8DjpiDivwq8"
   },
   {
@@ -1070,7 +1039,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 94
    },
-   "age_days": 7,
+   "age_days": 9,
    "youtube_id": "klqqkSjZaIc"
   },
   {
@@ -1096,15 +1065,15 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 97
    },
-   "age_days": 7,
+   "age_days": 9,
    "youtube_id": "B-HlK9qN8Wg"
   },
   {
    "title": "Euclid Discovers the Universe's Oldest 'Impossible' Quasar #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 997,
-   "averageViewPercentage": 112.97,
+   "views": 1000,
+   "averageViewPercentage": 112.98000000000002,
    "likes": 24,
    "comments": 0,
    "shares": 0,
@@ -1122,7 +1091,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 94
    },
-   "age_days": 6,
+   "age_days": 8,
    "youtube_id": "bGT2YcXt828"
   },
   {
@@ -1136,7 +1105,7 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 2.25,
+   "score": 2.24,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
@@ -1148,21 +1117,21 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 96
    },
-   "age_days": 6,
+   "age_days": 8,
    "youtube_id": "1SzVIK6qbkM"
   },
   {
    "title": "Why Ocean Bridges Almost Never Rust in Saltwater #shorts",
    "type": "short",
    "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
-   "views": 258,
+   "views": 256,
    "averageViewPercentage": 56.64,
    "likes": 4,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
    "format": "big question",
-   "score": 0.81,
+   "score": 0.8,
    "notes": [
     "Sab se zyada log 5.3s par chhod gaye (4.6% gire) - wahan line thi: \"Three: salt turns seawater into a rapid rust engine.\"."
    ],
@@ -1173,106 +1142,131 @@
     "NOTIFICATION": 0,
     "SHORTS": 96
    },
-   "age_days": 5,
+   "age_days": 7,
    "youtube_id": "map9npQrIeU"
   },
   {
    "title": "AI Solves Riemann Hypothesis? Claude's 167-Year Mystery #shorts",
    "type": "short",
    "style": "Before vs now: how this used to work vs what just changed",
-   "views": 235,
-   "averageViewPercentage": 51.12,
+   "views": 239,
+   "averageViewPercentage": 50.18,
    "likes": 0,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.76,
+   "score": 0.75,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
-    "Sab se zyada log 27.4s par chhod gaye (8.6% gire) - wahan line thi: \"If machine reasoning intrigues you, Tomorrowly tracks what comes.\"."
+    "Sab se zyada log 27.4s par chhod gaye (8.3% gire) - wahan line thi: \"If machine reasoning intrigues you, Tomorrowly tracks what comes.\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 0,
-    "YT_SEARCH": 39,
+    "SUBSCRIBER": 1,
+    "YT_SEARCH": 41,
     "YT_OTHER_PAGE": 3,
-    "SHORTS": 57
+    "SHORTS": 56
    },
-   "age_days": 4,
+   "age_days": 6,
    "youtube_id": "ah9Hq2Ic4rs"
   },
   {
    "title": "How Aircraft Carriers Stop a 150 MPH Jet in 2 Seconds",
    "type": "long",
    "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
-   "views": 8,
+   "views": 13,
    "averageViewPercentage": 32.36,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0,
    "format": "big question",
-   "score": 0.65,
+   "score": 0.69,
    "notes": [],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 12,
-    "RELATED_VIDEO": 88
+    "SUBSCRIBER": 38,
+    "YT_CHANNEL": 8,
+    "RELATED_VIDEO": 54
    },
-   "age_days": 3,
+   "age_days": 5,
    "youtube_id": "X12k63CA0hw"
   },
   {
    "title": "The Material That Gets Stronger When You Strain It #shorts",
    "type": "short",
    "style": "Myth vs fact: what people assume vs what is actually true",
-   "views": 181,
-   "averageViewPercentage": 56.14,
-   "likes": 3,
+   "views": 301,
+   "averageViewPercentage": 60.78,
+   "likes": 4,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.78,
+   "score": 0.85,
    "notes": [
-    "Sab se zyada log 4.5s par chhod gaye (7.1% gire) - wahan line thi: \"Almost all solid materials break down under repeated stress.\"."
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
+    "Sab se zyada log 4.5s par chhod gaye (7.4% gire) - wahan line thi: \"Almost all solid materials break down under repeated stress.\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 1,
-    "YT_SEARCH": 12,
-    "YT_OTHER_PAGE": 6,
-    "SHORTS": 82
+    "SUBSCRIBER": 0,
+    "YT_CHANNEL": 0,
+    "YT_SEARCH": 9,
+    "YT_OTHER_PAGE": 5,
+    "SHORTS": 86
    },
-   "age_days": 3,
+   "age_days": 5,
    "youtube_id": "M6_o_O4VzuU"
   },
   {
    "title": "Why Fighter Jets Land at Full Throttle on Aircraft Carriers #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 903,
-   "averageViewPercentage": 50.66,
-   "likes": 7,
+   "views": 948,
+   "averageViewPercentage": 49.74,
+   "likes": 8,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 2,
    "format": "teaser",
-   "score": 0.86,
+   "score": 0.85,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
-    "Sab se zyada log 5.3s par chhod gaye (8.4% gire) - wahan line thi: \"Rushing in at one hundred fifty miles per hour, accelerating seems suicidal.\"."
+    "Sab se zyada log 5.3s par chhod gaye (8.2% gire) - wahan line thi: \"Rushing in at one hundred fifty miles per hour, accelerating seems suicidal.\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "YT_SEARCH": 0,
+    "SUBSCRIBER": 0,
+    "YT_CHANNEL": 0,
+    "YT_SEARCH": 1,
     "YT_OTHER_PAGE": 1,
+    "PLAYLIST": 0,
     "SHORTS": 99
    },
-   "age_days": 2,
+   "age_days": 4,
    "youtube_id": "S4iVI69eId8"
+  },
+  {
+   "title": "How Astronomers Found an Invincible Star That Survived a Supernova #shorts",
+   "type": "short",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "views": 489,
+   "averageViewPercentage": 79.43,
+   "likes": 8,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "format": "news",
+   "score": 1.01,
+   "notes": [
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye."
+   ],
+   "traffic": {},
+   "age_days": 2,
+   "youtube_id": "Tbb_R0JpzV0"
   }
  ]
 }
