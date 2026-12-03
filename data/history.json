@@ -3483,6 +3483,65 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-03 16:37",
+   "type": "short",
+   "title": "Why Undersea Internet Cables Rarely Snap in Earthquakes #shorts",
+   "topic": "How Do Deep-Sea Cables Survive Giant Underwater Earthquakes? - Thousands of miles of fragile glass internet cables rest directly on top of active tectonic faults where underwater earthquakes tear the sea floor apart, yet they rarely snap.",
+   "style": "Explainer: one big question, answered step by step with a surprise at the end",
+   "youtube_id": "hh7CfQYO5CY",
+   "voice": "Charon",
+   "seconds": 44.5,
+   "scene_times": [
+    [
+     0.0,
+     "Fragile glass internet cables lie directly on active underwater fault lines."
+    ],
+    [
+     5.5,
+     "Massive earthquakes frequently shake the sea floor right beneath them."
+    ],
+    [
+     9.9,
+     "Yet roughly ninety-nine percent of all global data traffic keeps flowing without a glitch."
+    ],
+    [
+     15.6,
+     "How do these garden-hose-thin lines survive crushing pressure and moving tectonic plates?"
+    ],
+    [
+     21.5,
+     "Inside deep ocean trenches, the fragile glass core floats loosely inside a gel-filled stee"
+    ],
+    [
+     28.8,
+     "When the sea floor stretches, engineers leave extra slack loops on the flat ocean bed to a"
+    ],
+    [
+     35.2,
+     "The metal armor bends, and the delicate glass avoids almost all the tension."
+    ],
+    [
+     39.8,
+     "If marine engineering fascinates you, Tomorrowly has plenty more like it."
+    ]
+   ],
+   "format": "big question",
+   "why": "Drawing inspiration from massively popular physical engineering explainers like Zack D. Films' structural breakdown videos, this topic taps into the global curiosity of how invisible digital infrastructure survives extreme natural disasters. It presents an irresistible contradiction between fragile glass and violent tectonic forces.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.11,
+    "fact_fixes": 3,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.12,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4295,6 +4354,16 @@
   "nasa-v-GSFC_20190626_WFIRST_m13235_widefield_Animation",
   "pixabay-v-3372",
   "pixabay-v-47215",
-  "pixabay-v-295578"
+  "pixabay-v-295578",
+  "pixabay-v-278840",
+  "pixabay-v-356423",
+  "pixabay-v-249279",
+  "pixabay-v-249276",
+  "pixabay-v-242599",
+  "pixabay-v-47802",
+  "pixabay-v-22443",
+  "pixabay-v-136297",
+  "pixabay-v-21528",
+  "pixabay-v-221871"
  ]
 }

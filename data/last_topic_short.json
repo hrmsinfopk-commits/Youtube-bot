@@ -1,83 +1,78 @@
 {
- "topic": "How a New Form of Memory Helps Robots Learn Complex Skills Instantly",
- "angle": "Focusing on the breakthrough brain-inspired memory architecture that allows robots to master complex physical skills without endless training iterations.",
- "why": "Videos about new robot capabilities consistently pull millions of views (e.g., 'Corner Twist VS Robot !' with 10.5M views and 'This Robot Does Everything for Her' with 3.9M views). This taps into fresh MIT research from the last 7 days while avoiding overly saturated consumer robot hype.",
+ "topic": "How Do Deep-Sea Cables Survive Giant Underwater Earthquakes?",
+ "angle": "Thousands of miles of fragile glass internet cables rest directly on top of active tectonic faults where underwater earthquakes tear the sea floor apart, yet they rarely snap.",
+ "why": "Drawing inspiration from massively popular physical engineering explainers like Zack D. Films' structural breakdown videos, this topic taps into the global curiosity of how invisible digital infrastructure survives extreme natural disasters. It presents an irresistible contradiction between fragile glass and violent tectonic forces.",
  "keywords": [
-  "robots learn skills",
-  "robot memory breakthrough",
-  "MIT research",
-  "future technology",
-  "artificial intelligence",
-  "robotics engineering",
-  "how robots learn",
-  "machine learning",
-  "new tech 2026",
-  "robot skills",
-  "smart robots",
-  "tech news"
+  "how underwater cables work",
+  "submarine internet cables",
+  "deep sea fiber optics",
+  "underwater earthquakes",
+  "how internet crosses the ocean",
+  "submarine cable protection",
+  "tectonic plates ocean floor",
+  "fiber optic cable armor",
+  "ocean floor internet",
+  "how do submarine cables not break",
+  "deep sea engineering",
+  "submarine cable faults"
  ],
  "facts": [
-  "Researchers at MIT have developed a brand-new form of computer memory designed specifically for robotic systems.",
-  "This memory architecture allows robots to process and retain complex physical skills much faster than traditional machine learning methods.",
-  "Traditional robotics require thousands of hours of repetitive trial-and-error training to master a single physical task.",
-  "The new memory structure bridges the gap between raw data storage and real-time physical execution.",
-  "Engineers expect this breakthrough to dramatically accelerate how quickly autonomous robots can adapt to unpredictable real-world environments.",
-  "The system enables machines to generalize previously learned movements to entirely new physical scenarios instantly.",
-  "This development represents a major milestone in bridging artificial intelligence with physical robotic hardware.",
-  "Researchers from MIT and Carnegie Mellon created a compact memory framework for machines.",
-  "This specialized memory architecture enables automated systems to acquire intricate abilities right away.",
-  "Cube-manipulation experiments demonstrated a ninety-two percent achievement rate using the technology.",
-  "The innovation is designed to enhance robotic learning capabilities."
+  "Nearly 99 percent of all global internet and data traffic travels through submarine fiber optic cables resting on the ocean floor.",
+  "These undersea cables are often no thicker than a garden hose in deep water, yet they carry petabytes of data every second.",
+  "Many of these critical cables are laid directly across active tectonic fault lines and deep-sea trenches where seismic activity is constant.",
+  "To survive extreme underwater pressure and movement, deep-sea cables are wrapped in multiple protective layers of steel wire, waterproof copper tubes, and heavy-duty polyethylene plastic.",
+  "In deep ocean trenches, cables feature a loose-tube design where the fragile hair-thin glass fibers float inside a protective gel-filled steel pipe.",
+  "This loose internal structure allows the outer armored casing to stretch and bend significantly without putting any direct tension on the delicate glass fibers inside.",
+  "When underwater earthquakes or submarine landslides do occur, they usually trigger underwater avalanches called turbidity currents that can snap poorly armored shallow-water cables near the coast.",
+  "Engineers purposefully route cables with extra slack loops laid directly onto the flat ocean floor near known fault zones to absorb shifting tectonic plates.",
+  "If an earthquake stretches the sea floor, the built-in slack simply uncoils instead of snapping the cable under high tension.",
+  "Submarine cable repair ships equipped with grapnel hooks can locate breaks thousands of meters underwater, haul the severed ends to the surface, and splice them back together.",
+  "Despite thousands of underwater earthquakes happening globally every year, total global internet outages from seismic events are extremely rare due to built-in network redundancies and automatic rerouting.",
+  "Modern submarine cables are engineered to last a minimum of 25 years while continuously operating in total darkness, freezing temperatures, and crushing water pressure."
  ],
  "long_format": null,
- "format": "news",
- "sources": [
-  {
-   "title": "A new form of memory helps robots learn complex skills",
-   "source": "MIT News",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOU1hPVW9NNUhRVFNlMWN1S2ZuV3k5RnRpSnNYOGpNM1d0RXRSV19UbENwRHlqUjk3Skxlek5tZ3FIa3pYVmVfallMN2RGaVVZUWhGdG0wcHk5VVBnMlg4MkVqcXEwZTBjX1RNc1FFajE5UEJqbU1sWHZSUEdFQlVjVjFtU1IwQ00?oc=5"
-  }
- ],
+ "format": "big question",
+ "sources": [],
  "youtube_top": [
   {
-   "title": "الصين تصدم أمريكا من جديد: روبوتات بشرية ومصانع ذكية وسيارات خارقة! 🇨🇳",
-   "views": 13291944
+   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
+   "views": 106030929
   },
   {
-   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
-   "views": 11910627
+   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
+   "views": 102033977
   },
   {
-   "title": "I ripped off my IPhone Duo’s nanotexture film…",
-   "views": 11253722
+   "title": "Why Building React Differently To Earthquakes 😳",
+   "views": 101248096
   },
   {
-   "title": "Corner Twist VS Robot !",
-   "views": 10512480
+   "title": "Satisfying 3D Print ASMR You Can’t Look Away From! 🎧🤫 #shorts",
+   "views": 84866798
   },
   {
-   "title": "Stop Buying Disposables — Switch to Mupoer AA Rechargeable Batteries #xbox  #rechargeablebatteries",
-   "views": 7825591
+   "title": "Build It, Go There!",
+   "views": 84610208
   },
   {
-   "title": "Brilliant Mouse Design 🤯",
-   "views": 7742606
+   "title": "How Electrical Outlets Work 🤔",
+   "views": 79143569
   },
   {
-   "title": "The Gaming Controller That Switches Between Nintendo and Xbox Layouts",
-   "views": 5686893
+   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
+   "views": 77958985
   },
   {
-   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
-   "views": 5460845
+   "title": "Flying A Plane With No Pilot 😱",
+   "views": 73348829
   },
   {
-   "title": "The Secret to Bringing the Robot to Life",
-   "views": 5219543
+   "title": "The Closest Thing We Have to Alien Technology",
+   "views": 68793006
   },
   {
-   "title": "Neither NASA nor the Chinese Thought of This! Turn a Bicycle Into a Chainless Motorized Scooter!",
-   "views": 4653287
+   "title": "Do the buttons work? 😁 #drummergrant #game #playstation #play #letsgo",
+   "views": 66210558
   }
  ]
 }
