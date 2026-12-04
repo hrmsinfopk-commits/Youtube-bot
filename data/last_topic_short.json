@@ -1,78 +1,89 @@
 {
- "topic": "How Do Deep-Sea Cables Survive Giant Underwater Earthquakes?",
- "angle": "Thousands of miles of fragile glass internet cables rest directly on top of active tectonic faults where underwater earthquakes tear the sea floor apart, yet they rarely snap.",
- "why": "Drawing inspiration from massively popular physical engineering explainers like Zack D. Films' structural breakdown videos, this topic taps into the global curiosity of how invisible digital infrastructure survives extreme natural disasters. It presents an irresistible contradiction between fragile glass and violent tectonic forces.",
+ "topic": "How China's Life-Size Combat Support Robot Operates",
+ "angle": "A visual breakdown of the mechanical torque, AI combat-support design, and deployment mechanics of life-size military humanoid robots, focusing on engineering reality rather than sci-fi hype.",
+ "why": "Robot combat and military tech shorts consistently pull millions of views (e.g. Unitree and autonomous weapon videos reaching 2.6M+ to 5.7M+ views). This covers brand-new December 2026 defense technology while sidestepping overcrowded consumer tech.",
  "keywords": [
-  "how underwater cables work",
-  "submarine internet cables",
-  "deep sea fiber optics",
-  "underwater earthquakes",
-  "how internet crosses the ocean",
-  "submarine cable protection",
-  "tectonic plates ocean floor",
-  "fiber optic cable armor",
-  "ocean floor internet",
-  "how do submarine cables not break",
-  "deep sea engineering",
-  "submarine cable faults"
+  "combat support robot",
+  "military robot",
+  "humanoid robot",
+  "China combat robot",
+  "future technology",
+  "defense tech",
+  "autonomous weapons",
+  "robotics",
+  "army robot",
+  "tech news 2026",
+  "mechanical engineering",
+  "military innovation"
  ],
  "facts": [
-  "Nearly 99 percent of all global internet and data traffic travels through submarine fiber optic cables resting on the ocean floor.",
-  "These undersea cables are often no thicker than a garden hose in deep water, yet they carry petabytes of data every second.",
-  "Many of these critical cables are laid directly across active tectonic fault lines and deep-sea trenches where seismic activity is constant.",
-  "To survive extreme underwater pressure and movement, deep-sea cables are wrapped in multiple protective layers of steel wire, waterproof copper tubes, and heavy-duty polyethylene plastic.",
-  "In deep ocean trenches, cables feature a loose-tube design where the fragile hair-thin glass fibers float inside a protective gel-filled steel pipe.",
-  "This loose internal structure allows the outer armored casing to stretch and bend significantly without putting any direct tension on the delicate glass fibers inside.",
-  "When underwater earthquakes or submarine landslides do occur, they usually trigger underwater avalanches called turbidity currents that can snap poorly armored shallow-water cables near the coast.",
-  "Engineers purposefully route cables with extra slack loops laid directly onto the flat ocean floor near known fault zones to absorb shifting tectonic plates.",
-  "If an earthquake stretches the sea floor, the built-in slack simply uncoils instead of snapping the cable under high tension.",
-  "Submarine cable repair ships equipped with grapnel hooks can locate breaks thousands of meters underwater, haul the severed ends to the surface, and splice them back together.",
-  "Despite thousands of underwater earthquakes happening globally every year, total global internet outages from seismic events are extremely rare due to built-in network redundancies and automatic rerouting.",
-  "Modern submarine cables are engineered to last a minimum of 25 years while continuously operating in total darkness, freezing temperatures, and crushing water pressure."
+  "China recently unveiled a life-size humanoid combat support robot designed for military and tactical operations.",
+  "[Claimed] The system is engineered to provide logistics, support, and operational assistance directly in the field.",
+  "Modern military robotics integrate advanced AI vision and heavy-duty electric actuators to navigate rough terrain.",
+  "Global defense budgets and tech investments in humanoid military platforms have surged significantly through 2026.",
+  "Humanoid combat support systems are designed to carry heavy gear, supplies, and ammunition across dangerous environments.",
+  "Deploying bipeds in military logistics aims to reduce direct risk to human soldiers during high-threat operations.",
+  "The mechanical design requires immense torque and specialized stability control to prevent tipping under heavy loads.",
+  "[Claimed] Ongoing developments in military robotics point toward increasingly autonomous support units on future battlefields.",
+  "China presented an armored, full-scale humanoid machine designed for battlefield support.",
+  "Defense manufacturer Norinco is identified as the developer of the humanoid robot.",
+  "The humanoid robot demonstrated collaborative operations with 'robot wolves' on a testing ground.",
+  "The accompanying robot wolves are described as being armed with explosives.",
+  "The military robotics demonstrations were publicized ahead of or during the Zhuhai Airshow.",
+  "One report references the unveiling in connection with the Zhuhai Airshow 2026.",
+  "This exhibition was identified as China's first public introduction of a military humanoid robot.",
+  "Claim: The humanoid system could potentially enable human troops to carry out hazardous battlefield duties from a remote distance.",
+  "China updated its official military terminology handbook to reflect new-era combat concepts."
  ],
  "long_format": null,
- "format": "big question",
- "sources": [],
+ "format": "news",
+ "sources": [
+  {
+   "title": "China unveils life-size humanoid combat support robot",
+   "source": "South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmhUSWo4cGNaVWhqVHlIVXVlaTU3UGpYaS1kdUZBTTdVUHFXRExkYjdPdkJVWk9Xbk9ud05KajNQMVUxZ29pWVg4Z1J3cE9qY0liTHZrQWtfemxMTVZwdWktU1dhbURqVFFNcFpzTmRhbjVkUzZONF96SXhNZ2pDU2lhTGkzZVE1WF9OVzViRk52ZE1xMGhOaHpiM0pQcTN4U2daQ3VKd1JsaVBVZmsxZHI1ZDNlY0xUaFBNT2dR0gG-AUFVX3lxTE56RlZfNlhsM3VIbnNfMk5HZVFEQnBna2FoblVnWm5tb1g3ZFVNNVVGaDRkb0J1cVUwY1llWktFdDk2dm56bGV0NTBmYldZMnFkQ2dER21XQ2VwZlZNNkRIRUQxc1FyRjlxQVo2b3d5aW5UVUNrVGNhQk9iRzRnLThZVklwclNLQXVYdnBObS1oNnJFcG1ZbFJ0NjlHVWR1N3VvUlR5SXhqLTZ0ZXYxZkdieGVvdWhoLVF4cWFTcFE?oc=5"
+  }
+ ],
  "youtube_top": [
   {
-   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 106030929
+   "title": "Corner Twist VS Robot !",
+   "views": 16077013
   },
   {
-   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
-   "views": 102033977
+   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
+   "views": 14734375
   },
   {
-   "title": "Why Building React Differently To Earthquakes 😳",
-   "views": 101248096
+   "title": "I ripped off my IPhone Duo’s nanotexture film…",
+   "views": 12347914
   },
   {
-   "title": "Satisfying 3D Print ASMR You Can’t Look Away From! 🎧🤫 #shorts",
-   "views": 84866798
+   "title": "I tried to buy a PS5 PRO! 🥺❤️",
+   "views": 10114348
   },
   {
-   "title": "Build It, Go There!",
-   "views": 84610208
+   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
+   "views": 8196230
   },
   {
-   "title": "How Electrical Outlets Work 🤔",
-   "views": 79143569
+   "title": "New ROBOT for HOME 😍",
+   "views": 7807895
   },
   {
-   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 77958985
+   "title": "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
+   "views": 7642789
   },
   {
-   "title": "Flying A Plane With No Pilot 😱",
-   "views": 73348829
+   "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
+   "views": 7023814
   },
   {
-   "title": "The Closest Thing We Have to Alien Technology",
-   "views": 68793006
+   "title": "flying cars they said",
+   "views": 6909270
   },
   {
-   "title": "Do the buttons work? 😁 #drummergrant #game #playstation #play #letsgo",
-   "views": 66210558
+   "title": "The Gaming Controller That Switches Between Nintendo and Xbox Layouts",
+   "views": 6509491
   }
  ]
 }

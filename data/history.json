@@ -3589,6 +3589,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-04 22:31",
+   "type": "short",
+   "title": "How China's Combat Support Robot Actually Balances #shorts",
+   "topic": "How China's Life-Size Combat Support Robot Operates - A visual breakdown of the mechanical torque, AI combat-support design, and deployment mechanics of life-size military humanoid robots, focusing on engineering reality rather than sci-fi hype.",
+   "style": "Before vs now: how this used to work vs what just changed",
+   "youtube_id": "2dtmnhakEAA",
+   "voice": "Charon",
+   "seconds": 27.5,
+   "scene_times": [
+    [
+     0.0,
+     "China just revealed a life-size military humanoid."
+    ],
+    [
+     4.7,
+     "Hauling frontline gear once risked soldier lives."
+    ],
+    [
+     8.0,
+     "Now, high-torque electric joints balance it over rubble."
+    ],
+    [
+     12.8,
+     "Steadying that heavy load requires specialized stability control to prevent tipping."
+    ],
+    [
+     18.0,
+     "Norinco tested it alongside armed robot wolves."
+    ],
+    [
+     22.2,
+     "If military robotics fascinates you, Tomorrowly tracks what follows."
+    ]
+   ],
+   "format": "news",
+   "why": "Robot combat and military tech shorts consistently pull millions of views (e.g. Unitree and autonomous weapon videos reaching 2.6M+ to 5.7M+ views). This covers brand-new December 2026 defense technology while sidestepping overcrowded consumer tech.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.17,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.17,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4419,6 +4470,7 @@
   "pixabay-v-197525",
   "pixabay-v-141045",
   "pixabay-v-23215",
-  "pixabay-v-141044"
+  "pixabay-v-141044",
+  "pixabay-v-138115"
  ]
 }
