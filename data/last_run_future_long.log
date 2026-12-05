@@ -1,91 +1,98 @@
-[20:49:36] Channel: Tomorrowly (future, mode=facts)
-[20:49:36] Format today: big question
-[20:49:39] YouTube videos analysed: 59
-[20:52:39] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[20:54:18] Gemini OK (gemini-flash-latest)
-[20:54:18] Trend topic: How Aircraft Carriers Stop a 30-Ton Jet in 2 Seconds | why: Explainer videos breaking down extreme aviation and military mechanics regularly draw tens of millions of views (such as Zack D. Films' aviation explainers with over 32M views and carrier engineering breakdowns on mainstream channels). The topic is irresistible because landing while accelerating to full power violates basic driving intuition, presenting a mechanical paradox solved by hidden subterranean engineering.
-[20:57:19] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:00:19] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:03:44] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:06:44] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:10:09] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:13:09] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:13:19] Gemini OK (gemini-flash-lite-latest)
-[21:13:19] Script too short (434 words, target ~564) - rewriting longer
-[21:15:57] Gemini OK (gemini-3.8-flash)
-[21:15:57] Script length: 602 words
-[21:15:57] Uniqueness: 98% unique vs previous scripts
-[21:17:55] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:20:55] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:22:29] Gemini OK (gemini-3.8-flash)
-[21:22:29] Long script edited for flow (602 -> 505 words)
-[21:22:29] Script ready: How Aircraft Carriers Stop a 150 MPH Jet in 2 Seconds (19 scenes)
-[21:22:29] Chapters: The Full Throttle Paradox | The Submerged Engine | The Snapping Limit | The Electric Evolution
-[21:25:17] Gemini OK (gemini-3.8-flash)
-[21:25:17] Gate fact fix [10]: Aircraft carriers are ships at sea; the arresting machinery and hydraulic fluid are located below de
-[21:25:17] Gate fact fix [13]: Snapping carrier cables do not travel at supersonic speeds, and digital arresting gear still relies 
-[21:25:17] Gate fact fix [16]: The fact sheet explicitly notes hydraulic arresting engines provide a smooth, linear deceleration cu
-[21:25:17] Gate (script): {"graphics": 5, "own_share": 0.27, "own_math": true, "fact_fixes": 3, "source_overlap": 0.0, "script_ok": true, "problems": []}
-[21:25:17] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
-[21:25:39] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:25:42] Captions aligned to the voice (138 words)
-[21:26:05] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:26:08] Captions aligned to the voice (165 words)
-[21:26:30] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:26:33] Captions aligned to the voice (149 words)
-[21:26:42] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:26:43] Captions aligned to the voice (51 words)
-[21:27:02] Captions aligned to the voice (505 words)
-[21:27:02] Graphics theme: footage
-[21:28:07] Own graphics: 5
-[21:28:14] Picture editor: 92/98 previews loaded
-[21:31:14] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[21:31:20] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[21:31:48] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:31:56] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[21:32:22] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[21:32:22] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[21:32:25] Gemini OK (gemini-flash-lite-latest)
-[21:32:37] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:33:34] Gemini OK (gemini-flash-latest)
-[21:33:34] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[21:34:48] Gemini OK (gemini-flash-latest)
-[21:36:31] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:36:31] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[21:36:56] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[21:36:56] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[21:37:25] Gemini OK (gemini-flash-lite-latest)
-[21:37:29] Gemini OK (gemini-flash-lite-latest)
-[21:37:29] Footage check: kept 12 fitting clips, 6 scenes had nothing fitting
-[21:37:31] Second footage search for 6 scenes
-[21:37:31] Picture editor: 37/37 previews loaded
-[21:37:36] Gemini OK (gemini-flash-lite-latest)
-[21:37:42] Gemini OK (gemini-flash-lite-latest)
-[21:37:42] Footage check: kept 6 fitting clips, 2 scenes had nothing fitting
-[21:37:42] Download failed: 403 Client Error: Forbidden for url: https://live.staticflickr.com/6156/6139418523_f9f735e986_b.jpg
-[21:38:55] Download failed: 403 Client Error: Forbidden for url: https://live.staticflickr.com/4292/35293576314_f7f155cacc_b.jpg
-[21:38:58] Image HTTP 402 (try 1)
-[21:39:15] Image HTTP 402 (try 2)
-[21:40:07] Footage ready for 19 scenes
-[21:41:01] Gate (visuals): fit 100%, concept 11%, fallback 0
-[21:41:03] Freesound CC0 sound 'whoosh': Swoosh sound 4 (id 347549)
-[21:41:04] Freesound CC0 sound 'heartbeat': Faux Heartbeat Loop.wav (id 699948)
-[21:41:06] Freesound CC0 sound 'alarm': Alarm 1 (id 669792)
-[21:41:07] Freesound CC0 sound 'electric motor': Drill bit falling 03.wav (id 418488)
-[21:42:03] 44 clips rendered
-[21:42:03] Final render started
-[21:42:49] Freesound CC0 music: Orchestral Score - Violins.wav (id 621850)
-[21:44:04] Video ready: 20261128_2141_future_long.mp4 (211.9s)
-[21:44:05] Thumbnails for Test & Compare: thumbnails/20261128_2141_future_long/
-[21:44:06] Upload 9%
-[21:44:06] Upload 19%
-[21:44:06] Upload 29%
-[21:44:06] Upload 38%
-[21:44:06] Upload 48%
-[21:44:06] Upload 58%
-[21:44:07] Upload 68%
-[21:44:07] Upload 77%
-[21:44:07] Upload 87%
-[21:44:07] Upload 97%
-[21:44:07] Uploaded: https://youtu.be/X12k63CA0hw
-[21:44:09] Thumbnail set
+[21:13:06] Channel: Tomorrowly (future, mode=facts)
+[21:13:06] Format today: big question
+[21:13:10] YouTube videos analysed: 61
+[21:14:39] Gemini OK (gemini-3.8-flash)
+[21:14:39] Topic 'How Do Giant Cargo Ships Never Tip Over?' repeats recent video 'How Do Bridges Never Rust in Saltwater? - A massive steel structure si' - choosing again
+[21:16:03] Gemini OK (gemini-3.8-flash)
+[21:16:03] Topic 'Why Airplane Tires Don't Explode When Landing' repeats recent video 'How Aircraft Carriers Stop a 30-Ton Jet in 2 Seconds - A supersonic je' - choosing again
+[21:17:11] Gemini OK (gemini-3.8-flash)
+[21:17:11] Trend topic: Why Don't Bullet Trains Create Sonic Booms in Tunnels? | why: Engineering explainers on high-speed transport and aerodynamics consistently pull massive audiences, like subsea tunnel animations scoring over 22 million views and aerodynamic flight physics surpassing 70 million. The paradox of a train moving fast enough to trigger miniature atmospheric explosions inside everyday commuter tunnels hooks curious viewers worldwide.
+[21:19:18] Gemini OK (gemini-3.8-flash)
+[21:19:18] Script length: 607 words
+[21:19:18] Uniqueness: 100% unique vs previous scripts
+[21:20:39] Gemini OK (gemini-3.8-flash)
+[21:20:39] Script ready: Why Bullet Trains Don't Make Sonic Booms in Narrow Tunnels (23 scenes)
+[21:20:39] Chapters: The Piston Trap | The 400-Meter Alarm | The Kingfisher Solution | The Remaining Limits
+[21:21:34] Gemini OK (gemini-3.8-flash)
+[21:22:56] Gemini OK (gemini-3.8-flash)
+[21:22:56] Gate title fix: The phenomenon caused by high-speed trains entering tunnels is a tunnel boom rather than a sonic boo | Why Bullet Trains Don't Make Sonic Booms in Narrow Tunnels -> Why Bullet Trains Don't Make Tunnel Booms in Narrow Tunnels
+[21:22:56] Gate thumbnail_text fix: SONIC BOOM TRAP? -> TUNNEL BOOM TRAP?
+[21:22:56] Gate thumbnail_text_alt fix: HOW IT STAYS SILENT -> HOW IT STOPS BOOMS
+[21:22:56] Gate fact fix [1]: The phrase 'total silence' is an absolute exaggeration; bullet trains are not completely silent, as 
+[21:22:56] Gate fact fix [8]: The absolute word 'Every time' is unsupported by the fact sheet, and the fact sheet states the booms
+[21:22:56] Gate fact fix [9]: The fact sheet states environmental noise laws threatened high-speed rail expansion, not that they t
+[21:22:56] Gate fact fix [12]: The on-screen graphic uses the absolute word 'ZERO', whereas the fact sheet states the kingfisher di
+[21:22:56] Gate (script): {"graphics_added": 3, "graphics": 6, "own_share": 0.28, "own_math": true, "fact_fixes": 7, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[21:22:56] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[21:23:17] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[21:23:21] Captions aligned to the voice (164 words)
+[21:23:42] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[21:23:45] Captions aligned to the voice (151 words)
+[21:24:09] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[21:24:11] Captions aligned to the voice (160 words)
+[21:24:35] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[21:24:38] Captions aligned to the voice (145 words)
+[21:25:04] Captions aligned to the voice (631 words)
+[21:25:04] Graphics theme: navy
+[21:26:58] Own graphics: 6
+[21:27:11] Picture editor: 137/140 previews loaded
+[21:28:03] Gemini OK (gemini-3.8-flash)
+[21:28:41] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[21:29:28] Gemini OK (gemini-flash-latest)
+[21:30:31] Gemini OK (gemini-3.8-flash)
+[21:31:13] Gemini OK (gemini-3.8-flash)
+[21:31:20] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[21:31:25] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[21:32:01] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[21:32:40] Gemini OK (gemini-flash-latest)
+[21:33:53] Gemini OK (gemini-3.8-flash)
+[21:33:53] Footage check: kept 18 fitting clips, 5 scenes had nothing fitting
+[21:33:55] Second footage search for 5 scenes
+[21:33:56] Picture editor: 40/40 previews loaded
+[21:33:56] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:33:57] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:34:26] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[21:35:13] Gemini OK (gemini-flash-latest)
+[21:35:13] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:35:13] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:35:38] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:35:39] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:36:09] Gemini OK (gemini-flash-lite-latest)
+[21:36:09] Footage check: kept 1 fitting clips, 4 scenes had nothing fitting
+[21:36:54] Image HTTP 503 (try 1)
+[21:37:08] Image HTTP 402 (try 2)
+[21:37:24] Image HTTP 402 (try 3)
+[21:37:43] Image HTTP 503 (try 1)
+[21:37:56] Image HTTP 402 (try 2)
+[21:38:12] Image HTTP 402 (try 3)
+[21:38:52] Skipping chroma-key (green screen) clip
+[21:39:12] Image HTTP 402 (try 1)
+[21:39:28] Image HTTP 402 (try 2)
+[21:40:13] Footage ready for 23 scenes
+[21:40:13] Gate (visuals): fit 100%, concept 9%, fallback 0
+[21:40:15] Freesound CC0 sound 'whoosh': Whoosh to HIT 1.wav (id 434874)
+[21:40:16] Freesound CC0 sound 'whoosh': whoosh low (id 830856)
+[21:40:18] Freesound CC0 sound 'explosion distant': hit loud.aiff (id 109741)
+[21:40:19] Freesound CC0 sound 'electric motor': Electric Train Motor Idle - Loop (New Generation Rollingstock).wav (id 647663)
+[21:40:20] Freesound CC0 sound 'whoosh': ARCHERY flyby 2.wav (id 394181)
+[21:41:27] 55 clips rendered
+[21:41:27] Final render started
+[21:43:08] Freesound CC0 music: Dark Moody Rhythmic Orchestral Ambient Music (Obsidian) (id 789404)
+[21:44:41] Video ready: 20261205_2140_future_long.mp4 (267.5s)
+[21:44:41] Thumbnails for Test & Compare: thumbnails/20261205_2140_future_long/
+[21:44:43] Upload 6%
+[21:44:43] Upload 13%
+[21:44:43] Upload 20%
+[21:44:43] Upload 26%
+[21:44:43] Upload 33%
+[21:44:44] Upload 40%
+[21:44:44] Upload 46%
+[21:44:44] Upload 53%
+[21:44:44] Upload 60%
+[21:44:44] Upload 66%
+[21:44:44] Upload 73%
+[21:44:45] Upload 80%
+[21:44:45] Upload 86%
+[21:44:45] Upload 93%
+[21:44:45] Uploaded: https://youtu.be/Jr36BpHtMLc
+[21:44:48] Thumbnail set

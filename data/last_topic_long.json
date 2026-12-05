@@ -1,84 +1,84 @@
 {
- "topic": "How Aircraft Carriers Stop a 30-Ton Jet in 2 Seconds",
- "angle": "A supersonic jet lands at 150 miles per hour with its engines screaming at full throttle, yet a single steel wire stops it dead in 300 feet without tearing the plane in half.",
- "why": "Explainer videos breaking down extreme aviation and military mechanics regularly draw tens of millions of views (such as Zack D. Films' aviation explainers with over 32M views and carrier engineering breakdowns on mainstream channels). The topic is irresistible because landing while accelerating to full power violates basic driving intuition, presenting a mechanical paradox solved by hidden subterranean engineering.",
+ "topic": "Why Don't Bullet Trains Create Sonic Booms in Tunnels?",
+ "angle": "Slamming a 320 km/h train into a narrow concrete tube turns it into a giant piston that should produce an ear-shattering atmospheric explosion, yet it slips through in total silence.",
+ "why": "Engineering explainers on high-speed transport and aerodynamics consistently pull massive audiences, like subsea tunnel animations scoring over 22 million views and aerodynamic flight physics surpassing 70 million. The paradox of a train moving fast enough to trigger miniature atmospheric explosions inside everyday commuter tunnels hooks curious viewers worldwide.",
  "keywords": [
-  "how aircraft carriers stop planes",
-  "aircraft carrier arresting gear explained",
-  "why fighter jets land at full throttle",
-  "how arresting wire works aircraft carrier",
-  "aircraft carrier landing gear physics",
-  "how do jets stop on moving ships",
-  "fighter jet tailhook mechanism",
-  "aircraft carrier cable snap",
-  "advanced arresting gear ford class",
-  "mark 7 arresting gear cutaway",
-  "aircraft carrier bolter explained",
-  "how do planes land on aircraft carriers"
+  "why bullet trains don't make sonic booms",
+  "bullet train tunnel boom explained",
+  "how do bullet trains enter tunnels",
+  "shinkansen kingfisher beak engineering",
+  "bullet train piston effect physics",
+  "why do bullet trains have long noses",
+  "how high speed trains survive tunnels",
+  "tunnel micro pressure wave",
+  "bullet train aerodynamics explained",
+  "shinkansen tunnel sonic boom",
+  "how bullet trains travel so fast",
+  "bullet train biomimicry engineering"
  ],
  "facts": [
-  "A modern naval strike fighter like an F/A-18 Super Hornet or F-35C touches down on a carrier flight deck at speeds between 130 and 150 knots (roughly 150 to 170 mph or 240 to 270 km/h).",
-  "The total runway landing area on an angled carrier flight deck is typically under 350 feet (roughly 105 meters), compared to 8,000 to 10,000 feet on a standard commercial airfield runway.",
-  "The aircraft goes from full flight speed to a complete dead stop in roughly 2.0 to 2.5 seconds over a distance of around 300 feet.",
-  "Decelerating this fast exposes the pilot and airframe to rapid deceleration forces of 3 to 4 Gs, slamming the pilot forward against their restraint harness.",
-  "Instead of applying wheel brakes or throttling down on touchdown, carrier pilots slam the throttles forward to full military thrust or maximum afterburner the exact moment their wheels hit the steel deck.",
-  "Pilots throttle to full power to prepare for a 'bolter'—a scenario where the aircraft's tailhook misses all arresting wires, requiring immediate engine thrust to take off back into the air rather than rolling off the edge into the sea.",
-  "The aircraft is caught by an extendable steel tailhook forged from ultra-high-strength alloy, lowered from the rear underside of the jet to snag one of the deck wires.",
-  "Nimitz-class aircraft carriers typically feature three or four parallel arresting cables stretched across the angled deck, spaced roughly 40 feet (12 meters) apart, with pilots aiming specifically for the '3-wire'.",
-  "The exposed wire on the flight deck is called the cross-deck pendant, a flexible steel wire rope roughly 1.375 to 1.5 inches (35 to 38 millimeters) in diameter, built with an independent wire rope core to withstand extreme shock loads.",
-  "The deck wire does not directly absorb the impact itself; it is coupled at both ends to heavier 'purchase cables' that route through sheaves directly into massive mechanical machinery rooms located several decks below.",
-  "On conventional Nimitz-class carriers, kinetic energy is absorbed by the Mark 7 Mod 3 hydraulic arresting engine, which uses massive pistons inside pressurized hydraulic cylinders.",
-  "When the aircraft pulls the cable, it forces the hydraulic piston to stroke forward, pushing hydraulic fluid through a specialized mechanical metering valve called the Constant Runout Valve (CROV).",
-  "The Constant Runout Valve automatically adjusts fluid flow resistance based on the preset weight and speed of the incoming aircraft, converting roughly 30 to 45 million foot-pounds (approx. 40 to 60 megajoules) of kinetic energy into fluid pressure and heat.",
-  "By dynamically metering the fluid exit rate, the system produces a completely smooth, linear deceleration curve rather than an instantaneous jolt, preventing the tailhook from tearing out of the aircraft's titanium fuselage.",
-  "Once the jet comes to a stop and the pilot throttles down, the tailhook releases the wire, and an air-powered retraction system resets the entire purchase cable and cross-deck pendant in under 30 seconds for the next recovery.",
-  "Cross-deck pendant cables face extreme metal fatigue and are strictly retired and replaced after approximately 100 to 125 arrested landings (traps) to prevent catastrophic snapping under load.",
-  "On newer Gerald R. Ford-class supercarriers, mechanical hydraulic cylinders are replaced by the Advanced Arresting Gear (AAG), which uses rotary water twisters and high-torque electric motor-generators to digitally regulate braking resistance with millisecond precision.",
-  "Digital electric arresting gear allows carrier crews to land heavy manned fighters as well as lightweight, fragile unmanned combat drones that would be ripped apart by traditional hydraulic shock cables."
+  "When a high-speed train travels in open air, air molecules easily push aside above and around the train body.",
+  "When a train enters a narrow tunnel at over 250 km/h, the enclosed concrete walls prevent air from escaping sideways.",
+  "This creates the 'piston effect', where the front of the train compresses the air column ahead of it like a syringe plunger.",
+  "This trapped compressed air forms a steep shockwave called a 'micro-pressure wave' that races ahead of the train at the speed of sound, roughly 1,225 km/h.",
+  "When the compression wave exits the opposite tunnel portal, it suddenly expands outward into the open atmosphere, generating a low-frequency atmospheric explosion known as a 'tunnel boom'.",
+  "In the 1990s, Japan's high-speed Shinkansen trains running at 270 km/h were producing tunnel booms loud enough to shatter residential windows and wake residents 400 meters away.",
+  "Japanese environmental laws capped railway noise at 70 to 75 decibels in residential areas, threatening to halt high-speed rail expansion.",
+  "General manager and engineer Eiji Nakatsu, an avid birdwatcher, realized that the kingfisher bird dives from low-resistance air into high-density water at high speed with almost no splash.",
+  "The kingfisher's beak has a smooth, conical cross-section that parts water with an even, continuous pressure gradient rather than an abrupt blunt force.",
+  "Engineers redesigned the Shinkansen 500-series nose into a 15-meter-long aerodynamic wedge directly modeled on the kingfisher's beak geometry.",
+  "The elongated beak-shaped nose allowed the train to slice into the tunnel's stationary air mass gradually, reducing air resistance by 30% and eliminating the abrupt pressure spike.",
+  "The redesigned nose design reduced peak atmospheric pressure waves exiting tunnels by approximately 30%, making tunnel booms virtually imperceptible to surrounding towns.",
+  "The aerodynamic overhaul simultaneously reduced electricity consumption by 15% while allowing trains to boost top operational speeds from 270 km/h to 300 km/h.",
+  "High-speed trains also suffer extreme aerodynamic drag and noise from the pantograph—the overhead electric contact arm.",
+  "Engineers tackled pantograph noise by mimicking owl plumage, adding serrated vortex generators to the pantograph struts to break large turbulent sound vortices into silent micro-currents.",
+  "Civil engineers also modify the tunnels themselves by adding flared portal hoods with side vents and overhead slits at tunnel entrances.",
+  "These entrance slits allow trapped air to bleed out gradually during the first few seconds of entry, dampening the piston compression wave before it travels down the tube.",
+  "High-speed passenger cabins are hermetically sealed and equipped with active pressure valves to prevent passenger eardrums from painfully popping due to rapid cabin pressure differentials."
  ],
  "long_format": "big question",
  "format": "big question",
  "sources": [],
  "youtube_top": [
   {
+   "title": "Dave - Raindance (ft. Tems)",
+   "views": 327795147
+  },
+  {
    "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 124864480
+   "views": 127185826
+  },
+  {
+   "title": "Ariana Grande - hate that i made you love me (official music video)",
+   "views": 123703090
   },
   {
    "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 102665965
+   "views": 108046019
   },
   {
-   "title": "Can AI Build the Perfect Secret Room? Download Copilot! #CopilotPartner",
-   "views": 87315879
+   "title": "Why Building React Differently To Earthquakes 😳",
+   "views": 102623073
   },
   {
-   "title": "Satisfying 3D Print ASMR You Can’t Look Away From! 🎧🤫 #shorts",
-   "views": 83723512
+   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
+   "views": 102404040
   },
   {
    "title": "Build It, Go There!",
-   "views": 81582665
+   "views": 85861962
   },
   {
    "title": "How Electrical Outlets Work 🤔",
-   "views": 78943817
+   "views": 79213783
   },
   {
    "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 77512932
+   "views": 78148395
   },
   {
-   "title": "If You Build It, I'll Buy It!",
-   "views": 69412827
-  },
-  {
-   "title": "The Closest Thing We Have to Alien Technology",
-   "views": 67891312
-  },
-  {
-   "title": "What Happens When A Military Dog Breaks A Tooth 🤔",
-   "views": 62497131
+   "title": "Flying A Plane With No Pilot 😱",
+   "views": 73399013
   }
  ]
 }
