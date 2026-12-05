@@ -3793,6 +3793,57 @@
     "concept_share": 0.09,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-05 21:54",
+   "type": "short",
+   "title": "China's Magnetic Levitation Wind Turbine Generates Power in Low Wind #shorts",
+   "topic": "How China's New Magnetic Levitation Wind Turbine Generates Power in Zero Wind",
+   "style": "Explainer: one big question, answered step by step with a surprise at the end",
+   "youtube_id": "-0_O20uVFT4",
+   "voice": "Charon",
+   "seconds": 25.3,
+   "scene_times": [
+    [
+     0.0,
+     "This massive wind turbine spins smoothly in extremely gentle breezes."
+    ],
+    [
+     5.6,
+     "China uses magnets to eliminate friction."
+    ],
+    [
+     8.6,
+     "Blades catch very weak air currents."
+    ],
+    [
+     12.0,
+     "Traditional turbines waste twenty percent of their energy just overcoming axle drag."
+    ],
+    [
+     17.3,
+     "Maglev tech powers slow breezes."
+    ],
+    [
+     20.3,
+     "If maglev wind power caught your curiosity, Tomorrowly has plenty more like it."
+    ]
+   ],
+   "format": "news",
+   "why": "",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 2,
+    "own_share": 0.36,
+    "fact_fixes": 4,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4643,6 +4694,14 @@
   "pixabay-v-60131",
   "pixabay-v-202740",
   "pixabay-v-269084",
-  "pixabay-v-3593"
+  "pixabay-v-3593",
+  "pixabay-v-230545",
+  "pixabay-v-209180",
+  "pixabay-v-84617",
+  "pixabay-v-6644",
+  "pixabay-v-124208",
+  "pixabay-v-84623",
+  "pixabay-v-84625",
+  "pixabay-v-230545"
  ]
 }

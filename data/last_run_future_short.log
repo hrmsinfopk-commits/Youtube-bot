@@ -1,4 +1,54 @@
-[02:17:39] Channel: Tomorrowly (future, mode=facts)
-/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now = datetime.datetime.utcnow()
-[02:17:39] Back-up run: today's short is already up (How China's Combat Support Robot Actually Balances #shorts) - nothing to do
+[21:49:33] Channel: Tomorrowly (future, mode=facts)
+[21:49:33] Format today: news
+[21:49:43] News headlines collected: 161
+[21:49:46] YouTube videos analysed: 77
+[21:49:47] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:49:47] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:50:12] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:50:12] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:50:37] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[21:50:37] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[21:50:40] Gemini OK (gemini-flash-lite-latest)
+[21:50:40] Topic 'How Astronomers Found a 'Triple-Star' System That Should Not Exist' repeats recent video 'SpaceX's Plan to Put 1 Million Satellites in Orbit for Space Data Cent' - choosing again
+[21:50:42] Gemini OK (gemini-flash-lite-latest)
+[21:50:42] Topic 'How Quantum Computers Are Threatening the World's Encryption' repeats recent video 'SpaceX's Plan to Put 1 Million Satellites in Orbit for Space Data Cent' - choosing again
+[21:50:46] Gemini OK (gemini-flash-lite-latest)
+[21:50:46] Topic 'How the US Air Force's New Bipedal Robot Inspects Fighter Jets' repeats recent video 'How China's Life-Size Combat Support Robot Operates - A visual breakdo' - choosing again
+[21:50:46] Could not find a fresh topic - skipping this run instead of repeating
+[21:50:48] Gemini OK (gemini-flash-lite-latest)
+[21:50:48] Topic chosen: How China's New Magnetic Levitation Wind Turbine Generates Power in Zero Wind
+[21:50:48] Short length for 'news': 22 s
+[21:50:52] Gemini OK (gemini-flash-lite-latest)
+[21:50:52] Script too long (73 words, target ~45) - tightening
+[21:50:55] Gemini OK (gemini-flash-lite-latest)
+[21:50:55] Script length: 50 words
+[21:50:55] Uniqueness: 95% unique vs previous scripts
+[21:50:55] Script ready: China's Magnetic Levitation Wind Turbine Generates Power in Zero Wind (6 scenes)
+[21:50:57] Gemini OK (gemini-flash-lite-latest)
+[21:50:57] Gate title fix: 'Zero Wind' violates absolute word rules and physical laws; wind turbines cannot generate power with | China's Magnetic Levitation Wind Turbine Generates Power in Zero Wind -> China's Magnetic Levitation Wind Turbine Generates Power in Low Wind
+[21:50:57] Gate thumbnail_text fix: NO WIND POWER -> LOW WIND POWER
+[21:50:57] Gate fact fix [0]: A wind turbine cannot generate power with zero wind, as wind is the kinetic energy source.
+[21:50:57] Gate fact fix [2]: Air currents are not invisible (air is transparent, but currents can be detected, and claiming they 
+[21:50:57] Gate (script): {"graphics": 2, "own_share": 0.36, "fact_fixes": 4, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[21:50:57] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[21:51:07] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[21:51:09] Captions aligned to the voice (52 words)
+[21:51:14] Captions aligned to the voice (50 words)
+[21:51:14] Graphics theme: footage
+[21:51:31] Own graphics: 2
+[21:51:34] Picture editor: 34/34 previews loaded
+[21:51:52] Gemini OK (gemini-flash-lite-latest)
+[21:52:00] Gemini OK (gemini-flash-lite-latest)
+[21:52:00] Footage check: kept 5 fitting clips, 1 scenes had nothing fitting
+[21:52:00] Second footage search for 1 scenes
+[21:52:01] Picture editor: 12/12 previews loaded
+[21:52:05] Gemini OK (gemini-flash-lite-latest)
+[21:52:05] Footage check: kept 3 fitting clips, 0 scenes had nothing fitting
+[21:53:12] Footage ready for 6 scenes
+[21:53:25] Gate (visuals): fit 100%, concept 0%, fallback 0
+[21:53:38] 9 clips rendered
+[21:53:38] Final render started
+[21:54:24] Freesound CC0 music: Dark scifi soundtrack (id 880846)
+[21:54:47] Video ready: 20261205_2153_future_short.mp4 (25.3s)
+[21:54:49] Upload 62%
+[21:54:49] Uploaded: https://youtu.be/-0_O20uVFT4
