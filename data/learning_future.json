@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "channel": {
-  "subscribers": 45,
-  "total_views": 42016,
-  "videos": 57,
-  "watch_hours_12m": 131.7
+  "subscribers": 47,
+  "total_views": 42401,
+  "videos": 58,
+  "watch_hours_12m": 135.6
  },
  "style_scores": {
   "Future scenario: 'It's 2040...' - show how this changes everyday life": 0.99,
@@ -13,15 +13,15 @@
   "Shocking fact first: open with the most unbelievable detail, then explain why": 1.06,
   "Countdown: 3-5 surprising facts about it, the most shocking one last": 0.9,
   "Explainer: one big question, answered step by step with a surprise at the end": 0.78,
-  "Myth vs fact: what people assume vs what is actually true": 0.96,
+  "Myth vs fact: what people assume vs what is actually true": 0.97,
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news": 0.89
  },
  "format_scores": {
   "short: news": {
-   "videos": 35,
-   "score": 0.99,
-   "avg_views": 833,
-   "avg_pct": 74.6
+   "videos": 36,
+   "score": 1.0,
+   "avg_views": 845,
+   "avg_pct": 74.7
   },
   "short: big question": {
    "videos": 6,
@@ -32,14 +32,14 @@
   "short: teaser": {
    "videos": 6,
    "score": 0.96,
-   "avg_views": 1016,
-   "avg_pct": 65.2
+   "avg_views": 1017,
+   "avg_pct": 65.3
   },
   "long: deep dive": {
    "videos": 1,
-   "score": 1.05,
-   "avg_views": 219,
-   "avg_pct": 39.5
+   "score": 1.06,
+   "avg_views": 223,
+   "avg_pct": 40.0
   },
   "long: big question": {
    "videos": 6,
@@ -55,12 +55,13 @@
   }
  },
  "insights": [
-  "Shorts significantly outperform long-form videos on this channel, consistently generating hundreds to thousands of views compared to double-digit views for long-form content.",
-  "Shocking fact first and Myth vs fact content styles drive the highest average view percentages and scores among Shorts (e.g., NASA probe short achieved 154.78% retention and a 1.6 score).",
-  "Shorts with high view counts consistently suffer from zero comments, indicating that the current call-to-action or ending question fails to engage viewers for discussion.",
-  "Early drop-offs frequently occur between the 4.5s and 6.4s marks in Shorts, pointing to weak introductory hooks that need immediate tightening.",
-  "High average view percentages (over 100%) paired with low total views on specific titles like Voyager 1 or SpaceX satellites indicate that the topic or thumbnail lacks broad initial appeal despite strong retention for those who click.",
-  "Data for long-form videos is currently too thin, averaging fewer than 50 views, making it unreliable for deep optimization until sample size increases."
+  "The 'Shocking fact first' style is the channel's most reliable performer: 100% of Shorts using this hook surpassed 1,000 views, averaging over 1,230 views.",
+  "Space and cosmic phenomenon topics generate the channel's highest retention, with multiple videos exceeding 100% average view percentage (e.g., Europa at 154.8% and Quasar at 112.8%).",
+  "Branded outro plugs ('Tomorrowly tracks what comes...') cause steep viewer abandonment, triggering retention drops of up to 20.5% when delivered near the end.",
+  "A consistent viewer drop-off cliff occurs between 4.5 and 6.5 seconds across nearly all Shorts, indicating the transition from the opening hook to the premise explanation needs tighter pacing.",
+  "Abstract science, math, and medical topics (such as pancreatic cancer at 47 views and AI math proofs at 241 views) underperform physical machines, space missions, and military tech by 4x to 10x.",
+  "Long-form content is currently getting virtually no algorithmic feed traction (averaging under 40 views, peaked at 115), whereas Shorts consistently tap the feed for 1,000+ views.",
+  "Ending questions systematically fail to spark viewer discussion, resulting in zero comments on over 85% of videos; end screens require specific, polarizing prompts rather than passive wrap-ups."
  ],
  "videos": [
   {
@@ -81,7 +82,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 45,
+   "age_days": 46,
    "youtube_id": "J9O4qdiPSgk"
   },
   {
@@ -102,26 +103,26 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 45,
+   "age_days": 46,
    "youtube_id": "ujBL9LBgPHk"
   },
   {
    "title": "NASA's New Nuclear Spaceship: How SR-1 Freedom Changes Mars Travel",
    "type": "long",
    "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
-   "views": 219,
-   "averageViewPercentage": 39.46,
+   "views": 223,
+   "averageViewPercentage": 39.97,
    "likes": 2,
    "comments": 0,
    "shares": 5,
    "subscribersGained": 2,
    "format": "deep dive",
-   "score": 1.05,
+   "score": 1.06,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 44,
+   "age_days": 45,
    "youtube_id": "BZuC5VJ6kDM"
   },
   {
@@ -140,7 +141,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 44,
+   "age_days": 45,
    "youtube_id": "sWFi6T_3Kf8"
   },
   {
@@ -159,14 +160,14 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 43,
+   "age_days": 44,
    "youtube_id": "RFzD-PyILsQ"
   },
   {
    "title": "Unitree's Guardian Robot Can Lift Cars and Disarm Attackers #shorts",
    "type": "short",
    "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
-   "views": 1131,
+   "views": 1133,
    "averageViewPercentage": 64.65,
    "likes": 11,
    "comments": 0,
@@ -178,7 +179,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 42,
+   "age_days": 43,
    "youtube_id": "dck9ttHCJic"
   },
   {
@@ -197,7 +198,7 @@
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 41,
+   "age_days": 42,
    "youtube_id": "oGPOL4VkwGI"
   },
   {
@@ -214,7 +215,7 @@
    "score": 1.01,
    "notes": [],
    "traffic": null,
-   "age_days": 41,
+   "age_days": 42,
    "youtube_id": "5yhWmoUjmZY"
   },
   {
@@ -234,7 +235,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 40,
+   "age_days": 41,
    "youtube_id": "CH5p37icZXU"
   },
   {
@@ -251,7 +252,7 @@
    "score": 0.99,
    "notes": [],
    "traffic": null,
-   "age_days": 40,
+   "age_days": 41,
    "youtube_id": "-oX0q-L56PM"
   },
   {
@@ -271,7 +272,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 39,
+   "age_days": 40,
    "youtube_id": "Pcj4yIUFDWs"
   },
   {
@@ -290,7 +291,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 38,
+   "age_days": 39,
    "youtube_id": "ID7098rLP6g"
   },
   {
@@ -310,7 +311,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 37,
+   "age_days": 38,
    "youtube_id": "G3FJYX7Fjv4"
   },
   {
@@ -327,7 +328,7 @@
    "score": 1.29,
    "notes": [],
    "traffic": null,
-   "age_days": 37,
+   "age_days": 38,
    "youtube_id": "OlcO352mcP4"
   },
   {
@@ -346,7 +347,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 36,
+   "age_days": 37,
    "youtube_id": "L66lXYqmR7w"
   },
   {
@@ -360,18 +361,18 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.83,
+   "score": 0.82,
    "notes": [],
    "traffic": null,
-   "age_days": 35,
+   "age_days": 36,
    "youtube_id": "yrzcrm1vSLY"
   },
   {
    "title": "US Army Tests Autonomous Combat Robots That Hunt Targets #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 2008,
-   "averageViewPercentage": 62.1,
+   "views": 2010,
+   "averageViewPercentage": 62.07,
    "likes": 45,
    "comments": 2,
    "shares": 1,
@@ -382,7 +383,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 34,
+   "age_days": 35,
    "youtube_id": "1anbm_UHR-w"
   },
   {
@@ -399,7 +400,7 @@
    "score": 0.96,
    "notes": [],
    "traffic": null,
-   "age_days": 34,
+   "age_days": 35,
    "youtube_id": "xw8THeae5Ek"
   },
   {
@@ -418,14 +419,14 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 33,
+   "age_days": 34,
    "youtube_id": "-Rl6KWl7ygg"
   },
   {
    "title": "Japan's Single-Atom Quantum Computer Without Freezers? #shorts",
    "type": "short",
    "style": "Explainer: one big question, answered step by step with a surprise at the end",
-   "views": 1175,
+   "views": 1176,
    "averageViewPercentage": 64.48,
    "likes": 21,
    "comments": 1,
@@ -435,7 +436,7 @@
    "score": 0.97,
    "notes": [],
    "traffic": null,
-   "age_days": 31,
+   "age_days": 32,
    "youtube_id": "4nHakSyIjVQ"
   },
   {
@@ -454,7 +455,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 30,
+   "age_days": 31,
    "youtube_id": "H14KvU2GdL0"
   },
   {
@@ -473,7 +474,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 30,
+   "age_days": 31,
    "youtube_id": "8465fDr77aU"
   },
   {
@@ -493,7 +494,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 28,
+   "age_days": 29,
    "youtube_id": "ZEOAv5rj1Nk"
   },
   {
@@ -512,7 +513,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 28,
+   "age_days": 29,
    "youtube_id": "NLQTQQ15ct8"
   },
   {
@@ -531,7 +532,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 27,
+   "age_days": 28,
    "youtube_id": "P0BubbItsl0"
   },
   {
@@ -551,7 +552,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 27,
+   "age_days": 28,
    "youtube_id": "iGO1RErj8eE"
   },
   {
@@ -570,7 +571,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 26,
+   "age_days": 27,
    "youtube_id": "bKNYiG4DQPA"
   },
   {
@@ -589,7 +590,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 25,
+   "age_days": 26,
    "youtube_id": "NqQpUszWLWY"
   },
   {
@@ -606,14 +607,14 @@
    "score": 0.77,
    "notes": [],
    "traffic": null,
-   "age_days": 24,
+   "age_days": 25,
    "youtube_id": "7Fx6pMX3658"
   },
   {
    "title": "DARPA's Hypersonic Glider Bounces on Air #shorts",
    "type": "short",
    "style": "Myth vs fact: what people assume vs what is actually true",
-   "views": 514,
+   "views": 516,
    "averageViewPercentage": 65.3,
    "likes": 5,
    "comments": 0,
@@ -625,14 +626,14 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 23,
+   "age_days": 24,
    "youtube_id": "BVkvUKGWCnA"
   },
   {
    "title": "Boston Dynamics Atlas Robot Starts Real Factory Jobs #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 1040,
+   "views": 1041,
    "averageViewPercentage": 58.74,
    "likes": 17,
    "comments": 0,
@@ -644,15 +645,15 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 23,
+   "age_days": 24,
    "youtube_id": "826O8qnJi5Y"
   },
   {
    "title": "DARPA's New X-Plane Has No Moving Flaps #shorts",
    "type": "short",
    "style": "Myth vs fact: what people assume vs what is actually true",
-   "views": 1052,
-   "averageViewPercentage": 53.92,
+   "views": 1054,
+   "averageViewPercentage": 53.97,
    "likes": 14,
    "comments": 0,
    "shares": 0,
@@ -664,7 +665,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 22,
+   "age_days": 23,
    "youtube_id": "yxnz4y441t4"
   },
   {
@@ -681,18 +682,10 @@
    "score": 1.17,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
-    "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
-    "Sab se zyada log 22.3s par chhod gaye (3.3% gire) - wahan line thi: \"If distant robotic explorers amaze you, Tomorrowly has plenty more space discove\"."
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 0,
-    "YT_CHANNEL": 2,
-    "YT_SEARCH": 5,
-    "YT_OTHER_PAGE": 2,
-    "SHORTS": 90
-   },
-   "age_days": 21,
+   "traffic": null,
+   "age_days": 22,
    "youtube_id": "bciNKzWrsHk"
   },
   {
@@ -718,7 +711,7 @@
     "YT_SEARCH": 65,
     "RELATED_VIDEO": 10
    },
-   "age_days": 20,
+   "age_days": 21,
    "youtube_id": "74vcxIbIMTk"
   },
   {
@@ -734,7 +727,6 @@
    "format": "news",
    "score": 1.0,
    "notes": [
-    "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 5.2s par chhod gaye (5.1% gire) - wahan line thi: \"The Parker Solar Probe touches the Sun while enduring temperatures exceeding one\"."
    ],
@@ -746,7 +738,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 90
    },
-   "age_days": 20,
+   "age_days": 21,
    "youtube_id": "0U0O-P43MNQ"
   },
   {
@@ -772,7 +764,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 94
    },
-   "age_days": 19,
+   "age_days": 20,
    "youtube_id": "ReBCD46L--8"
   },
   {
@@ -799,14 +791,14 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 93
    },
-   "age_days": 18,
+   "age_days": 19,
    "youtube_id": "wdrn65HCe8w"
   },
   {
    "title": "How the EU Pancreatic Cancer Breakthrough Works #shorts",
    "type": "short",
    "style": "Explainer: one big question, answered step by step with a surprise at the end",
-   "views": 46,
+   "views": 47,
    "averageViewPercentage": 83.52,
    "likes": 1,
    "comments": 0,
@@ -820,12 +812,12 @@
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 7,
+    "YT_CHANNEL": 6,
     "YT_SEARCH": 57,
     "YT_OTHER_PAGE": 11,
     "SHORTS": 26
    },
-   "age_days": 17,
+   "age_days": 18,
    "youtube_id": "EE1rIW98gto"
   },
   {
@@ -851,7 +843,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 69
    },
-   "age_days": 16,
+   "age_days": 17,
    "youtube_id": "n-STASASC2k"
   },
   {
@@ -865,7 +857,7 @@
    "shares": 1,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.94,
+   "score": 0.93,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
     "Sab se zyada log 7.7s par chhod gaye (3.4% gire) - wahan line thi: \"Engineers once expected rapid cell decay.\"."
@@ -877,7 +869,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 88
    },
-   "age_days": 16,
+   "age_days": 17,
    "youtube_id": "7w9fmOy9IXQ"
   },
   {
@@ -904,7 +896,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 94
    },
-   "age_days": 15,
+   "age_days": 16,
    "youtube_id": "YZo2-LOkvr8"
   },
   {
@@ -929,7 +921,7 @@
     "YT_OTHER_PAGE": 4,
     "SHORTS": 58
    },
-   "age_days": 14,
+   "age_days": 15,
    "youtube_id": "kSZEC4J9GxE"
   },
   {
@@ -952,7 +944,7 @@
     "SUBSCRIBER": 92,
     "NOTIFICATION": 8
    },
-   "age_days": 13,
+   "age_days": 14,
    "youtube_id": "3mZqe5gm-0U"
   },
   {
@@ -979,7 +971,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 93
    },
-   "age_days": 13,
+   "age_days": 14,
    "youtube_id": "KU0Xa9nSKuw"
   },
   {
@@ -1004,7 +996,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 88
    },
-   "age_days": 12,
+   "age_days": 13,
    "youtube_id": "8DjpiDivwq8"
   },
   {
@@ -1030,7 +1022,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 93
    },
-   "age_days": 10,
+   "age_days": 11,
    "youtube_id": "klqqkSjZaIc"
   },
   {
@@ -1056,14 +1048,14 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 97
    },
-   "age_days": 10,
+   "age_days": 11,
    "youtube_id": "B-HlK9qN8Wg"
   },
   {
    "title": "Euclid Discovers the Universe's Oldest 'Impossible' Quasar #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 1001,
+   "views": 1002,
    "averageViewPercentage": 112.84999999999998,
    "likes": 24,
    "comments": 0,
@@ -1082,7 +1074,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 93
    },
-   "age_days": 9,
+   "age_days": 10,
    "youtube_id": "bGT2YcXt828"
   },
   {
@@ -1108,7 +1100,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 95
    },
-   "age_days": 9,
+   "age_days": 10,
    "youtube_id": "1SzVIK6qbkM"
   },
   {
@@ -1133,7 +1125,7 @@
     "NOTIFICATION": 0,
     "SHORTS": 95
    },
-   "age_days": 8,
+   "age_days": 9,
    "youtube_id": "map9npQrIeU"
   },
   {
@@ -1159,7 +1151,7 @@
     "YT_OTHER_PAGE": 3,
     "SHORTS": 55
    },
-   "age_days": 7,
+   "age_days": 8,
    "youtube_id": "ah9Hq2Ic4rs"
   },
   {
@@ -1181,7 +1173,7 @@
     "YT_CHANNEL": 7,
     "RELATED_VIDEO": 53
    },
-   "age_days": 6,
+   "age_days": 7,
    "youtube_id": "X12k63CA0hw"
   },
   {
@@ -1208,15 +1200,15 @@
     "YT_OTHER_PAGE": 5,
     "SHORTS": 85
    },
-   "age_days": 6,
+   "age_days": 7,
    "youtube_id": "M6_o_O4VzuU"
   },
   {
    "title": "Why Fighter Jets Land at Full Throttle on Aircraft Carriers #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 998,
-   "averageViewPercentage": 50,
+   "views": 1007,
+   "averageViewPercentage": 50.73,
    "likes": 8,
    "comments": 0,
    "shares": 0,
@@ -1226,7 +1218,7 @@
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
-    "Sab se zyada log 5.3s par chhod gaye (8.2% gire) - wahan line thi: \"Rushing in at one hundred fifty miles per hour, accelerating seems suicidal.\"."
+    "Sab se zyada log 5.3s par chhod gaye (8.1% gire) - wahan line thi: \"Rushing in at one hundred fifty miles per hour, accelerating seems suicidal.\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
@@ -1237,33 +1229,59 @@
     "PLAYLIST": 0,
     "SHORTS": 98
    },
-   "age_days": 5,
+   "age_days": 6,
    "youtube_id": "S4iVI69eId8"
   },
   {
    "title": "How Astronomers Found an Invincible Star That Survived a Supernova #shorts",
    "type": "short",
    "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
-   "views": 1140,
-   "averageViewPercentage": 80.16,
-   "likes": 10,
+   "views": 1145,
+   "averageViewPercentage": 80.08,
+   "likes": 11,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.08,
+   "score": 1.07,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
-    "Sab se zyada log 19.2s par chhod gaye (10.1% gire) - wahan line thi: \"Observations of this survivor provide new insights into stellar collapse.\"."
+    "Sab se zyada log 19.2s par chhod gaye (10.0% gire) - wahan line thi: \"Observations of this survivor provide new insights into stellar collapse.\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
+    "SUBSCRIBER": 0,
     "YT_SEARCH": 13,
     "YT_OTHER_PAGE": 2,
     "SHORTS": 85
    },
-   "age_days": 3,
+   "age_days": 4,
    "youtube_id": "Tbb_R0JpzV0"
+  },
+  {
+   "title": "How Robots Learn Skills Instantly With New MIT Memory #shorts",
+   "type": "short",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "views": 1241,
+   "averageViewPercentage": 79.06,
+   "likes": 18,
+   "comments": 0,
+   "shares": 1,
+   "subscribersGained": 1,
+   "format": "news",
+   "score": 1.07,
+   "notes": [
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
+    "Sab se zyada log 22.6s par chhod gaye (20.5% gire) - wahan line thi: \"If smarter machines amaze you, Tomorrowly has plenty more like it.\"."
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_SEARCH": 4,
+    "YT_OTHER_PAGE": 5,
+    "SHORTS": 91
+   },
+   "age_days": 3,
+   "youtube_id": "dI7ywqNlBX0"
   }
  ]
 }
