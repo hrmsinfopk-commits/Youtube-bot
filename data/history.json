@@ -3844,6 +3844,53 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-06 22:19",
+   "type": "short",
+   "title": "Why Bullet Trains Don't Make Tunnel Booms #shorts",
+   "topic": "Why Don't Bullet Trains Create Sonic Booms in Tunnels? - Slamming a 320 km/h train into a narrow concrete tube turns it into a giant piston that should produce an ear-shattering atmospheric explosion, yet it slips through in total silence. - short teaser of our full video",
+   "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
+   "youtube_id": "prPhjzYZoZY",
+   "voice": "Charon",
+   "seconds": 28.1,
+   "scene_times": [
+    [
+     0.0,
+     "Slamming a two hundred seventy kilometer per hour train into a narrow concrete tube create"
+    ],
+    [
+     7.6,
+     "The resulting boom was loud enough to shatter residential windows four hundred meters away"
+    ],
+    [
+     13.8,
+     "Then engineers copied a kingfisher bird diving into water with almost no splash."
+    ],
+    [
+     20.5,
+     "A beak-shaped nose lets the train slice through air gradually."
+    ],
+    [
+     24.5,
+     "How do they quiet down the overhead pantograph arm next?"
+    ]
+   ],
+   "format": "teaser",
+   "why": "Teaser for our newest long video",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.16,
+    "fact_fixes": 6,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.2,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4702,6 +4749,10 @@
   "pixabay-v-124208",
   "pixabay-v-84623",
   "pixabay-v-84625",
-  "pixabay-v-230545"
+  "pixabay-v-230545",
+  "pixabay-v-25392",
+  "pixabay-v-181549",
+  "pixabay-v-330090",
+  "pixabay-v-200741"
  ]
 }
