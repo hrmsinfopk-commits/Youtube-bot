@@ -1,204 +1,129 @@
 [
  {
+  "id": "Z7aUqz03TTY",
+  "title": "How A Tiny Bird Solved High Speed Bullet Train Physics #shorts",
+  "channel": "UltraMinds",
+  "channel_id": "UCUzsKOln1gQYkcuPFxpN5MA",
+  "views": 19913927,
+  "seconds": 113,
+  "published": "2026-11-16",
+  "analysis": {
+   "first_line": "40 kilometer prati ghante ki raftaar se paani mein girne ke bawajood, yeh parinda ek boond bhi cheenta kyon nahi udata?",
+   "seconds_until_topic_is_clear": 3,
+   "hook_type": "shocking number + visual shock + question",
+   "beats": [
+    "Hook: Kingfisher dives at 40 km/h without splashing water",
+    "Stakes: Water is 800x denser than air; splashing alerts fish prey",
+    "Anatomy breakdown: Streamlined aerodynamic body and needle-to-wedge beak geometry",
+    "Sensory adaptation: Overcoming underwater light refraction with third eyelid and brain computation",
+    "Biomimicry payoff: Japan's Shinkansen bullet train tunnel boom solved using kingfisher beak shape",
+    "Conclusion & CTA: Appreciation of natural engineering and prompt to subscribe"
+   ],
+   "length_seconds": 113,
+   "words_per_second": 2.4,
+   "key_number_and_how_it_is_made_feelable": "Water being 800 times denser than air, visualized side-by-side with dense molecular physics models and blunt impact shockwaves",
+   "what_the_viewer_learns": "How the kingfisher's beak eliminates hydro-acoustic noise and splash, how it corrects underwater optical refraction, and how engineers copied it for bullet trains",
+   "language_level": "medium",
+   "tone": "calm documentary",
+   "ending": "question asking viewers their thoughts + visual subscribe animation",
+   "visual_style": "mixed (ultra high-speed slow-motion nature footage paired with sleek 3D scientific CGI models and engineering wireframes)",
+   "cuts_per_10_seconds": 2.5,
+   "captions": "No full speech captions; uses embedded 3D HUD telemetry, labels, and text data callouts",
+   "sound": "Engaging documentary background synth music with polished foley sound effects (water splashes, air whooshes, HUD clicks, train whoosh)",
+   "why_it_works": [
+    "Incredible slow-motion visual hook that immediately poses a clear physical mystery",
+    "Seamless transition from high-speed nature footage to technical 3D fluid dynamics animations",
+    "Surprising real-world biomimicry connection (Shinkansen bullet train) providing a satisfying 'aha' moment"
+   ],
+   "weak_points": [
+    "Exceeds the optimal 60-second sweet spot for Shorts/Reels, which can hurt average percentage viewed",
+    "Absence of spoken text captions limits engagement for viewers watching with sound muted"
+   ]
+  }
+ },
+ {
   "id": "UzZPscegtFs",
   "title": "तेज़ बारिश में २५,०००V के खुले तार से Train में करंट क्यों नहीं फैलता? 😱 #shorts #shortsfeed",
   "channel": "FACT RADAR",
   "channel_id": "UCwJIZwjvkGdns6XfZVktS6g",
-  "views": 15987803,
+  "views": 18497531,
   "seconds": 168,
   "published": "2026-11-18",
   "analysis": {
-   "first_line": "Imagine a heavy downpour and 25,000 volts of bare electrical wires running just above a metal train.",
-   "seconds_until_topic_is_clear": 5,
-   "hook_type": "contradiction / question",
+   "first_line": "Socho yaar moosladhar baarish ho rahi hai aur ek lohe ki train ke theek sir ke upar 25,000 volt ka bilkul khula hua bijli ka taar chhu raha hai",
+   "seconds_until_topic_is_clear": 6,
+   "hook_type": "contradiction / hypothetical scenario",
    "beats": [
-    "hooks with 25000V bare wire in heavy rain",
-    "explains common misconception about wet metal and insulation",
-    "introduces the real danger: pantograph leak and umbrella disk insulators",
-    "reveals backup safety: Faraday cage and axle earthing brush",
-    "explains worst-case wire snap and distance protection relays",
-    "channel CTA"
+    "Hook: 25,000V bare overhead wire on a metal train in pouring rain",
+    "Paradox: 220V at home can kill, so why doesn't rain electrify the entire train?",
+    "Busting myths: Debunking rubber floors and non-conductive rainwater theories",
+    "Defense 1: Umbrella disc insulators that keep underside dry preventing water conduction path",
+    "Defense 2: Faraday cage effect and axle earthing copper brushes grounding current into rails",
+    "Extreme scenario: What if the live wire snaps and falls directly on the metal roof?",
+    "Defense 3: Distance protection relay and vacuum circuit breaker cutting power in 1/25th of a second",
+    "Outro & CTA: Praise for railway engineering and subscribe call"
    ],
-   "length_seconds": 167,
-   "words_per_second": 2.7,
-   "key_number_and_how_it_is_made_feelable": "25,000 volts compared to household 220V and explained through rain/dust conductivity tests",
-   "what_the_viewer_learns": "How electric trains stay safe during heavy rain through umbrella disk insulators, Faraday cages, earthing brushes, and fast relay breakers.",
-   "language_level": "medium",
+   "length_seconds": 168,
+   "words_per_second": 2.4,
+   "key_number_and_how_it_is_made_feelable": "25,000 volts compared to household 220 volts, and circuit breaker tripping in 1/25th of a second",
+   "what_the_viewer_learns": "How three layers of railway engineering (disc insulators, axle grounding brushes, and millisecond circuit breakers) prevent electrocution during heavy rain",
+   "language_level": "simple",
+   "tone": "dramatic educational",
+   "ending": "channel CTA",
+   "visual_style": "High-quality realistic video clips and AI-assisted b-roll closely illustrating every mentioned railway component in rain",
+   "cuts_per_10_seconds": 2.8,
+   "captions": "none",
+   "sound": "Dramatic cinematic background score with ambient rain, thunder, and electrical spark sound effects paired with clear voiceover",
+   "why_it_works": [
+    "Starts with an intuitive, relatable question about everyday train safety during monsoons",
+    "Breaks down complex engineering into 3 distinct, digestible visual layers of defense",
+    "Addresses the catastrophic 'what if' scenario near the end to maintain high narrative tension"
+   ],
+   "weak_points": [
+    "At nearly 3 minutes, it stretches typical YouTube Shorts retention limits unless watched as a long-form reel"
+   ]
+  }
+ },
+ {
+  "id": "YUdMA8ClhYU",
+  "title": "Kolkata Underwater Metro कैसे बनी? असली Engineering",
+  "channel": "resham info",
+  "channel_id": "UCnxq82RZ-2if0iD9kPFxU2w",
+  "views": 12972918,
+  "seconds": 168,
+  "published": "2026-11-20",
+  "analysis": {
+   "first_line": "सोचो, कोलकाता में एक मेट्रो ट्रेन हुगली नदी के ठीक नीचे दौड़ रही है...",
+   "seconds_until_topic_is_clear": 4,
+   "hook_type": "visual shock + intriguing imagination hook",
+   "beats": [
+    "Hook: Visualizing a metro running 32m directly under the Hooghly river",
+    "The Physics Problem: Muddy soil and 30 tons/sqm crushing water pressure",
+    "Mythbusting: River flow was never diverted or stopped during construction",
+    "Core Mechanism 1: Earth Pressure Balance Tunnel Boring Machines (TBMs)",
+    "Core Mechanism 2: Specialized concrete mix with fly ash and micro-silica",
+    "Core Mechanism 3: High-durability rubber gaskets (pressure cooker analogy)",
+    "Payoff & Channel CTA: Summary of the engineering feat and subscribe prompt"
+   ],
+   "length_seconds": 168,
+   "words_per_second": 2.2,
+   "key_number_and_how_it_is_made_feelable": "30 tons of pressure per square meter, visualized graphically by stacking several massive dump trucks on a 1m² floor tile.",
+   "what_the_viewer_learns": "How engineers excavated India's first underwater metro tunnel beneath the Hooghly river using Earth Pressure Balance TBMs, impermeable concrete, and compressed rubber gaskets.",
+   "language_level": "simple",
    "tone": "dramatic documentary",
    "ending": "channel CTA",
-   "visual_style": "mixed real footage, demonstrations, and close-ups closely matching narration",
-   "cuts_per_10_seconds": 2.1,
-   "captions": "medium size, Hindi, well-timed with key words highlighted",
-   "sound": "dramatic cinematic background music balanced well with clear voiceover, rain and electrical sound effects",
+   "visual_style": "mixed high-end 3D CGI animation and real-world footage, with precise 1:1 visual correspondence to the voiceover explanations",
+   "cuts_per_10_seconds": 2.7,
+   "captions": "No full voiceover captions; only occasional clean technical HUD labels and metric measurements in English",
+   "sound": "Dramatic cinematic background score kept below voiceover level, enriched with ambient water and mechanical sound design",
    "why_it_works": [
-    "strong curiosity gap about everyday train safety",
-    "clear visual demonstrations of electrical insulation principles",
-    "escalating tension from normal rain to worst-case wire snap scenario"
+    "Brilliant relatable everyday analogies like pushing against a door and a pressure cooker rubber gasket.",
+    "Superb 3D animation making complex geotechnical engineering mechanics instantly intuitive.",
+    "Clear narrative pacing structured around solving consecutive failure points (soil collapse, water seepage, joint leakage)."
    ],
    "weak_points": [
-    "video length is quite long for a typical short",
-    "some engineering terms might be complex for casual viewers"
-   ]
-  }
- },
- {
-  "id": "wQZPZCY30hQ",
-  "title": "Last Words Of Lady Pilot",
-  "channel": "Facts' Mine",
-  "channel_id": "UCC6gbNO098rkQKCU0ZaLITQ",
-  "views": 15248436,
-  "seconds": 63,
-  "published": "2026-11-05",
-  "analysis": {
-   "first_line": "1000 ki speed se plane seedha zameen se ja takraya",
-   "seconds_until_topic_is_clear": 2,
-   "hook_type": "shocking number + visual shock",
-   "beats": [
-    "Hook: 1000 km/h plane crash with dramatic dashcam explosion footage",
-    "Casuality count and chilling audio transmission tease",
-    "Flight context: takeoff from Texas, routine flight before sudden steep dive",
-    "Pilot's actual ATC distress call breakdown (10,000 ft/min descent, emergency declaration)",
-    "Escalation: Overspeed warning, descent reaches 20,000+ ft/min at 60-degree bank angle",
-    "Final horrifying cockpit moments and violent crash impact"
-   ],
-   "length_seconds": 62,
-   "words_per_second": 2.3,
-   "key_number_and_how_it_is_made_feelable": "1000 km/h and 20,000 ft/min descent speed, visualized with steep plane trajectory graphics and terrifying real cockpit recordings",
-   "what_the_viewer_learns": "The terrifying minute-by-minute progression and final words of a business jet crash descending uncontrollably at extreme speeds.",
-   "language_level": "simple",
-   "tone": "dramatic",
-   "ending": "abrupt crash explosion visual followed by aftermath photo",
-   "visual_style": "mixed (talking head, real dashcam crash footage, 2D map animation, 3D plane dive graphic, cockpit audio UI display)",
-   "cuts_per_10_seconds": 4.5,
-   "captions": "large bold font, centered, 2-4 words at a time, red highlight on key scary words",
-   "sound": "dark tense cinematic drone music, sharp impact whooshes, authentic crackly ATC cockpit audio recordings",
-   "why_it_works": [
-    "Alternates between engaging narrator storytelling and authentic, spine-chilling real cockpit voice recordings",
-    "Visualizes the descent numbers (10,000 ft/min, 20,000 ft/min) with clear motion graphics to make the danger palpable",
-    "Immediate high-stakes visual hook showing an actual fireball crash in the first two seconds"
-   ],
-   "weak_points": [
-    "Abruptly cuts to black at the end without a summary, source mention, or clear call to action"
-   ]
-  }
- },
- {
-  "id": "CWiJcimMA4Q",
-  "title": "Your Flashlight vs. Voyager 1",
-  "channel": "Past the Blue",
-  "channel_id": "UC3efatI8kxybfYZWC_2pM6w",
-  "views": 14360190,
-  "seconds": 66,
-  "published": "2026-11-16",
-  "analysis": {
-   "first_line": "On November 17th, NASA wants you to aim a flashlight at the sky...",
-   "seconds_until_topic_is_clear": 7,
-   "hook_type": "named subject + surprising action + curiosity",
-   "beats": [
-    "hook: NASA wants you to shine a flashlight into space on Nov 17",
-    "introduces Voyager 1 and its distance/communication delay in 2023",
-    "explains the dead memory chip problem and how engineers fixed it",
-    "compares travel time of light vs Voyager's distance (1 light-day)",
-    "visualizes flashing a light from Earth reaching Voyager in 1 day"
-   ],
-   "length_seconds": 65,
-   "words_per_second": 3.1,
-   "key_number_and_how_it_is_made_feelable": "1 light-day distance, shown visually by comparing the time it takes light to pass the Moon, Jupiter, Neptune, and finally Voyager",
-   "what_the_viewer_learns": "Voyager 1 is so far away that signals take ~24 hours to reach it, engineers fixed a 1970s computer remotely, and its distance is now 1 light-day",
-   "language_level": "simple",
-   "tone": "dramatic documentary",
-   "ending": "sense of scale and awe about Voyager's distance and 49 years of flying",
-   "visual_style": "3D animation matching the narrative perfectly",
-   "cuts_per_10_seconds": 1.5,
-   "captions": "medium size, ALL CAPS, white with highlighted words in yellow",
-   "sound": "cinematic space ambient music, clear voiceover, subtle sci-fi sound effects",
-   "why_it_works": [
-    "Mind-blowing scale comparison (1 light-day vs 49 years of travel)",
-    "Engaging problem-solving narrative (the dead memory chip fix)",
-    "High-end 3D visual storytelling that makes abstract distances concrete"
-   ],
-   "weak_points": [
-    "November 17 date hook feels a bit arbitrary without context until the end payoff"
-   ]
-  }
- },
- {
-  "id": "G2Ap5SGjGjQ",
-  "title": "ASMR New Tooth Filling ! Restoration #satisfying",
-  "channel": "Passion Dentistry",
-  "channel_id": "UC_h-MQDUZuSGGMHr8wjnxOQ",
-  "views": 12804646,
-  "seconds": 64,
-  "published": "2026-11-07",
-  "analysis": {
-   "first_line": "Tooth Cavity",
-   "seconds_until_topic_is_clear": 1,
-   "hook_type": "visual shock",
-   "beats": [
-    "showing tooth cavity inspection",
-    "taking duplication mold of the tooth",
-    "cleaning and drilling out the cavity",
-    "etching, applying adhesive and composite filling",
-    "finishing, polishing and staining for a natural look"
-   ],
-   "length_seconds": 63,
-   "words_per_second": 0.2,
-   "key_number_and_how_it_is_made_feelable": "none",
-   "what_the_viewer_learns": "the step-by-step process of repairing a decayed tooth with composite filling",
-   "language_level": "simple",
-   "tone": "calm documentary",
-   "ending": "shows the final polished tooth result",
-   "visual_style": "real macro footage of dental model work, excellent match to step labels",
-   "cuts_per_10_seconds": 1.4,
-   "captions": "medium size, all caps, yellow color with black border, 1-2 words at a time",
-   "sound": "satisfying ASMR dental procedure sounds with light background music",
-   "why_it_works": [
-    "satisfying ASMR dental sounds",
-    "clear step-by-step visual progression",
-    "high quality macro cinematography"
-   ],
-   "weak_points": [
-    "lack of voiceover explanation makes it less educational for complete beginners"
-   ]
-  }
- },
- {
-  "id": "ccuLAcaY4V4",
-  "title": "How a Sky Rocket Works!",
-  "channel": "The Fact Baaz",
-  "channel_id": "UCB0-JDvUG9NaCJnRmKQ_FQA",
-  "views": 11326080,
-  "seconds": 22,
-  "published": "2026-11-05",
-  "analysis": {
-   "first_line": "Jaise hi rocket ka fuse jalaya jaata hai...",
-   "seconds_until_topic_is_clear": 3,
-   "hook_type": "visual shock + question",
-   "beats": [
-    "Igniting rocket fuse on ground",
-    "Fuse burning up inside the rocket tube",
-    "Explosion pushing the shell into the air",
-    "Shell ascending with burning fuse",
-    "Fuse reaching inner core and detonating colorful fireworks"
-   ],
-   "length_seconds": 22,
-   "words_per_second": 3.4,
-   "key_number_and_how_it_is_made_feelable": "none",
-   "what_the_viewer_learns": "The internal mechanism of a firework rocket and how it explodes in stages",
-   "language_level": "simple",
-   "tone": "calm documentary",
-   "ending": "dramatic firework burst without explicit CTA",
-   "visual_style": "3D animation matching the voiceover explanation very closely",
-   "cuts_per_10_seconds": 0.5,
-   "captions": "medium size, lowercase white text with dark background blur, 3-5 words at once",
-   "sound": "gentle background music with prominent firework sound effects (crackling, explosion)",
-   "why_it_works": [
-    "Clear 3D cutaway visualization of an everyday mystery",
-    "Pacing matches the fuse burning and rocket ascent",
-    "Satisfying visual payoff at the end"
-   ],
-   "weak_points": [
-    "Lacks a clear channel subscribe call to action at the end"
+    "Lacks burnt-in subtitles/captions, reducing retention for sound-off mobile viewers.",
+    "At 2 minutes 48 seconds, it pushes past typical YouTube Shorts completion rate sweet spots."
    ]
   }
  },
@@ -207,243 +132,41 @@
   "title": "४५°C की धूप में बिना Gap वाली Train की पटरी टेढ़ी क्यों नहीं होती? 😱 #shorts #shortsfeed",
   "channel": "FACT RADAR",
   "channel_id": "UCwJIZwjvkGdns6XfZVktS6g",
-  "views": 9313456,
+  "views": 11931818,
   "seconds": 167,
   "published": "2026-11-15",
   "analysis": {
-   "first_line": "We used to learn in school science that gaps are left between railway tracks for heat expansion...",
-   "seconds_until_topic_is_clear": 10,
-   "hook_type": "question + paradox (textbooks say gaps exist, but modern 10km tracks have no gaps)",
+   "first_line": "Socho yaar, bachpan mein humne school ki science kitab mein padha tha ki rail ki do patriyon ke beech hamesha thoda gap chhoda jaata hai",
+   "seconds_until_topic_is_clear": 5,
+   "hook_type": "contradiction",
    "beats": [
-    "hook: textbook knowledge vs modern reality of continuous welded rail",
-    "problem: physics says summer heat would buckle continuous tracks like a snake",
-    "historical context: old tracks had 30-foot gaps causing noise and wear, unusable at 130 km/h",
-    "mechanics: extreme summer heat makes 1km steel expand into 2.5 extra feet",
-    "solution part 1: hydraulic tension machines pre-stretch cold rails to match summer length",
-    "solution part 2: concrete sleepers and pandrol clips lock rails with 1000kg pressure to prevent outward buckling",
-    "solution part 3: expansion joints (breather switches) cut at angles to handle thermal movement safely",
-    "payoff: engineering magic keeps high-speed trains straight in all seasons"
+    "Hook: Childhood science fact about track gaps vs modern 10km gapless rails",
+    "Problem setup: Why heat causes extreme track buckling (sun kinks)",
+    "Evolution: Why old gap tracks worked but are dangerous for high-speed trains",
+    "Secret 1: Hydraulic rail tensers pre-stretching cold steel with 70 tons of force",
+    "Secret 2: 300kg concrete sleepers and 1000kg Pandrol elastic clips",
+    "Twist & Secret 3: Breather switches preventing winter contraction snaps",
+    "Summary payoff and channel subscription CTA"
    ],
-   "length_seconds": 167,
+   "length_seconds": 166,
    "words_per_second": 2.5,
-   "key_number_and_how_it_is_made_feelable": "1 km of steel expanding by 2.5 feet in summer heat, illustrated with rubber band and pin analogy",
-   "what_the_viewer_learns": "How Long Welded Rails (LWR) prevent thermal buckling without needing traditional expansion gaps every 30 feet.",
+   "key_number_and_how_it_is_made_feelable": "A 1 km rail expands up to 2.5 feet under 45°C heat, visualised as buckling into snake-like bends if unrestrained.",
+   "what_the_viewer_learns": "How modern continuous welded rails withstand extreme summer expansion and winter contraction without gaps using prestressing, clamping, and breather expansion joints.",
    "language_level": "simple",
-   "tone": "energetic documentary",
-   "ending": "channel CTA ('Subscribe to FactRadar')",
-   "visual_style": "mixed - real footage of railway maintenance, 3D animations explaining physics, and analogies",
-   "cuts_per_10_seconds": 2.1,
-   "captions": "large, yellow highlights on key words, 2-4 words at a time",
-   "sound": "upbeat documentary music, clear Hindi voiceover, subtle mechanical sound effects (hammering, grinding, train wheels)",
+   "tone": "informative",
+   "ending": "channel CTA",
+   "visual_style": "mixed - high-quality railway field maintenance clips, practical physical analogies (rubber band, sliding hands), perfectly matched to narration",
+   "cuts_per_10_seconds": 2.8,
+   "captions": "none",
+   "sound": "crisp, engaging Hindi voiceover accompanied by subtle dramatic background music and rich mechanical Foley sound effects",
    "why_it_works": [
-    "strong curiosity gap challenging common childhood knowledge",
-    "fantastic tactile analogy using a rubber band and pins",
-    "seamless blend of real worker footage and clean 3D physics animations"
+    "Challenges a universally taught childhood science fact immediately creating cognitive dissonance",
+    "Uses simple tactile analogies like stretching a rubber band and angled hands sliding to explain complex engineering",
+    "High visual interest from actual track maintenance, rail buckling, and hydraulic equipment footage"
    ],
    "weak_points": [
-    "video length (almost 3 minutes) is very long for standard Shorts retention"
-   ]
-  }
- },
- {
-  "id": "nVRrtW7EsqY",
-  "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
-  "channel": "FactTechz",
-  "channel_id": "UCGdPm5Aq081vVD7ih9jZf6Q",
-  "views": 8462118,
-  "seconds": 52,
-  "published": "2026-11-22",
-  "analysis": {
-   "first_line": "All scientists like Albert Einstein and Stephen Hawking must be crying in heaven today...",
-   "seconds_until_topic_is_clear": 8,
-   "hook_type": "named subject + shocking claim about historical scientists",
-   "beats": [
-    "scientists crying because NASA made history",
-    "Voyager 1 launched in 1977 and sent far away",
-    "November 2026 record: first man-made object reaching the edge of the universe",
-    "math and distance explained (25 billion+ km / 1 light day)",
-    "making distance feelable compared to Earth-Moon distance",
-    "took 50 years to get there, click channel for more"
-   ],
-   "length_seconds": 52,
-   "words_per_second": 3.1,
-   "key_number_and_how_it_is_made_feelable": "25,902,068,371 km — made feelable as '1 light day' and '70,000 times Earth-to-Moon distance'",
-   "what_the_viewer_learns": "Voyager 1 reached a distance of 1 light day (approx 26 billion km) from Earth after 50 years.",
-   "language_level": "simple",
-   "tone": "energetic",
-   "ending": "channel CTA to click and watch more videos",
-   "visual_style": "mixed talking head + stock space/NASA footage + space animations, perfectly matches narration",
-   "cuts_per_10_seconds": 3.5,
-   "captions": "medium size, ALL CAPS, yellow/white highlights on key words, 2-4 words at once",
-   "sound": "dramatic sci-fi background music matching the space theme, voice loud and clear above music",
-   "why_it_works": [
-    "strong curiosity hook involving famous historical figures",
-    "massive scale numbers broken down into relatable comparisons (Earth-Moon distance)",
-    "high energy delivery with rapid visual pacing"
-   ],
-   "weak_points": [
-    "November 2026 date mentioned as a past/record fact feels slightly confusing for a video likely published earlier"
-   ]
-  }
- },
- {
-  "id": "yPhu-2Jp1JU",
-  "title": "India Tried to Stamp Its Emblem on the Moon. The Moon Said No.",
-  "channel": "Space Unmasked",
-  "channel_id": "UCJotcwhDAuH4PK_-BD41tlA",
-  "views": 8435944,
-  "seconds": 72,
-  "published": "2026-11-18",
-  "analysis": {
-   "first_line": "India landed on the moon with the national emblem cut into its rover's wheels",
-   "seconds_until_topic_is_clear": 2,
-   "hook_type": "visual shock + named subject",
-   "beats": [
-    "India's rover wheels stamped with national emblem",
-    "Previous crash in 2019, successful landing in 2023 near south pole",
-    "Engineering upgrades: tougher legs, bigger zone, smarter software",
-    "Rover Pragyan rolls out, finds sulphur, Vikram hops 40cm",
-    "Night falls, mission complete, National Space Day established"
-   ],
-   "length_seconds": 71,
-   "words_per_second": 3.0,
-   "key_number_and_how_it_is_made_feelable": "26 kg rover compared to a big suitcase",
-   "what_the_viewer_learns": "How Chandrayaan-3 successfully landed near the moon's south pole and what it discovered",
-   "language_level": "simple",
-   "tone": "calm documentary",
-   "ending": "question to the viewer",
-   "visual_style": "3D animation matching the narration precisely",
-   "cuts_per_10_seconds": 2.5,
-   "captions": "medium size, uppercase, white with yellow highlights, 2-4 words at once",
-   "sound": "cinematic documentary music, clear voiceover, subtle sound effects",
-   "why_it_works": [
-    "Strong 3D visualization of complex space missions",
-    "Clear narrative arc from failure to success",
-    "Relatable comparisons like suitcase size"
-   ],
-   "weak_points": [
-    "Slightly dense pacing in the middle scientific section"
-   ]
-  }
- },
- {
-  "id": "x9syArZ2gJk",
-  "title": "100 Floor Wali Vishaal Building Ko Kaise Bachaya Gaya? 😱 | Engineering Secrets #shorts",
-  "channel": "Undekhi Cheezein",
-  "channel_id": "UCgpD90_m4KkECNMhQ-zzWFw",
-  "views": 7484503,
-  "seconds": 139,
-  "published": "2026-11-03",
-  "analysis": {
-   "first_line": "Imagine a skyscraper leaning heavily to one side, risking collapse.",
-   "seconds_until_topic_is_clear": 8,
-   "hook_type": "visual shock + question",
-   "beats": [
-    "hook: leaning skyscraper with emergency services",
-    "explains the cause (uneven soil, sinking foundation)",
-    "step-by-step engineering solution (micropiles, jacking, steel supports)",
-    "result and ongoing safety",
-    "channel CTA"
-   ],
-   "length_seconds": 137,
-   "words_per_second": 2.2,
-   "key_number_and_how_it_is_made_feelable": "1.72 degree tilt illustrated with graphics and real-world scale comparison",
-   "what_the_viewer_learns": "How engineers stabilize and lift leaning buildings using micropiles and hydraulic jacks",
-   "language_level": "simple",
-   "tone": "dramatic documentary",
-   "ending": "channel CTA with subscribe button",
-   "visual_style": "mixed real footage and 3D architectural animations that perfectly match the narration",
-   "cuts_per_10_seconds": 0.5,
-   "captions": "medium size, sentence case, white text with yellow highlights, 3-5 words at once",
-   "sound": "suspenseful documentary background music, balanced voiceover, subtle construction sound effects",
-   "why_it_works": [
-    "high stakes hook with real emergency vibe",
-    "clear step-by-step 3D animations explaining complex engineering",
-    "satisfying transformation and resolution"
-   ],
-   "weak_points": [
-    "slightly repetitive pacing in the middle engineering phases"
-   ]
-  }
- },
- {
-  "id": "NFsLFx0I264",
-  "title": "How submarine works #science #fun #shorts #entertainment",
-  "channel": "Vigyan Recharge",
-  "channel_id": "UCLverqV6G5MER0YXM4LienQ",
-  "views": 6973358,
-  "seconds": 43,
-  "published": "2026-11-18",
-  "analysis": {
-   "first_line": "ek lohe ka drum lekar aap pani me kood gaye",
-   "seconds_until_topic_is_clear": 3,
-   "hook_type": "visual shock + narrative challenge (turning a drum into a submarine)",
-   "beats": [
-    "hook: drum sub sinks, gets destroyed by enemy ship",
-    "adds ballast tanks and engine",
-    "explains oxygen and battery limits",
-    "shows AIP (Air Independent Propulsion) upgrade",
-    "payoff: modern submarine"
-   ],
-   "length_seconds": 42,
-   "words_per_second": 3.8,
-   "key_number_and_how_it_is_made_feelable": "113 m depth shown with water pressure crushing the makeshift submarine",
-   "what_the_viewer_learns": "how submarines work, ballast tanks, and AIP systems",
-   "language_level": "simple",
-   "tone": "energetic",
-   "ending": "shows final modern submarine model",
-   "visual_style": "3D animation matching the voiceover story step by step",
-   "cuts_per_10_seconds": 3.5,
-   "captions": "medium size, uppercase/mixed, white text with black outline, 1-3 words at a time",
-   "sound": "upbeat background music with sound effects for water, explosions, and machinery",
-   "why_it_works": [
-    "creative progressive engineering narrative",
-    "clear visual transformation at every step",
-    "high engagement through enemy threat elements"
-   ],
-   "weak_points": [
-    "enemy ship attacks feel slightly random and cartoonish"
-   ]
-  }
- },
- {
-  "id": "8dX6_q5kT_Y",
-  "title": "Tetanus Kya Sach Me Jang Se Hota Hai? #shorts #ytshorts  #science #facts #documentary",
-  "channel": "Meanwhile Mayank",
-  "channel_id": "UCuMRFSSOF6kx0ZYN-gF6-Aw",
-  "views": 6484908,
-  "seconds": 130,
-  "published": "2026-11-05",
-  "analysis": {
-   "first_line": "If a rusty nail pricks you, does it mean you get tetanus? But the truth is, tetanus doesn't come from rust",
-   "seconds_until_topic_is_clear": 8,
-   "hook_type": "question + visual shock",
-   "beats": [
-    "hooks with rusty nail myth",
-    "introduces Clostridium tetani and spore mechanism",
-    "explains toxin potency and how it affects nervous system",
-    "shows severe symptoms and mortality rate",
-    "explains why immunity doesn't work and vaccine mechanism",
-    "concludes with key takeaway: fear the soil, not rust"
-   ],
-   "length_seconds": 130,
-   "words_per_second": 2.4,
-   "key_number_and_how_it_is_made_feelable": "1/10,00,000 gram of toxin is enough to kill a human",
-   "what_the_viewer_learns": "Tetanus is caused by soil bacteria spores entering deep wounds, not by rust itself.",
-   "language_level": "simple",
-   "tone": "dramatic documentary",
-   "ending": "question to viewers to comment",
-   "visual_style": "3D animation matching the narration precisely",
-   "cuts_per_10_seconds": 1.2,
-   "captions": "large, uppercase, yellow and white with highlighted words",
-   "sound": "mysterious documentary music with clear sound effects",
-   "why_it_works": [
-    "debunks a widespread myth immediately",
-    "high quality 3D animations visualize microscopic bacteria and body reactions",
-    "engaging pacing with strong visual metaphors"
-   ],
-   "weak_points": [
-    "slightly repetitive pacing in the middle sections"
+    "Very long for a short-form video (nearly 3 minutes), which may affect full completion rates",
+    "No on-screen subtitles/captions, reducing retention for silent scrollers"
    ]
   }
  },
@@ -452,39 +175,244 @@
   "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
   "channel": "VisionX Lab",
   "channel_id": "UCVCa-_J1CLBzpT52EwuZ3yQ",
-  "views": 6432648,
+  "views": 9347808,
   "seconds": 67,
   "published": "2026-11-17",
   "analysis": {
-   "first_line": "Nvidia just revealed something insane, 5,000 cables, 72 GPUs, insane performance.",
+   "first_line": "Nvidia just revealed something insane with 5000 cables and 72 GPUs.",
    "seconds_until_topic_is_clear": 3,
-   "hook_type": "named subject (NVIDIA/Elon Musk clip) + shocking number + visual shock",
+   "hook_type": "named subject + shocking number + visual shock",
    "beats": [
-    "hook with Musk and Nvidia CEO intro + big specs teaser",
-    "CEO introduces world's fastest switch (7.2 TB/s)",
-    "explains NVLink spine with 5,000 cables connecting 72 GPUs",
-    "compares bandwidth to the entire internet (peak traffic comparison)",
-    "calls it a miracle and concludes"
+    "Hook with high-profile figures shaking hands and massive numbers tease",
+    "Introduce the world's fastest switch and its bandwidth",
+    "Show the NVLink spine with 5,000 cables connecting 72 GPUs",
+    "Scale the performance against the entire internet's peak traffic",
+    "Conclude with the 'miracle' engineering achievement"
    ],
    "length_seconds": 66,
-   "words_per_second": 2.7,
-   "key_number_and_how_it_is_made_feelable": "5,000 cables / 2 miles of cable / 130 terabytes/sec compared to the entire internet traffic (900 terabits/sec / 8), showing it moves more traffic than the internet.",
-   "what_the_viewer_learns": "Nvidia's new Grace Blackwell NVL72 architecture uses 5,000 cables and 72 GPUs connected by NVLink switches to achieve extreme networking bandwidth surpassing internet scale traffic.",
+   "words_per_second": 2.5,
+   "key_number_and_how_it_is_made_feelable": "5,000 cables and 130 terabytes/sec compared directly to the entire internet's peak traffic of 900 terabits/sec.",
+   "what_the_viewer_learns": "Nvidia's NVLink spine architecture uses 5,000 coax cables to connect 72 GPUs, achieving bandwidth surpassing the entire internet.",
    "language_level": "technical",
    "tone": "energetic",
-   "ending": "ends on a strong concluding statement ('this is the miracle') without explicit CTA",
-   "visual_style": "mixed (viral celeb clip intro into stage presentation with physical hardware display), high picture-word match",
+   "ending": "abrupt stop on the word 'miracle', creating a natural loop potential.",
+   "visual_style": "mixed - real footage of Jensen Huang on stage presenting hardware, plus B-roll of Elon Musk",
    "cuts_per_10_seconds": 0.5,
-   "captions": "medium size, ALL CAPS / mixed, white with yellow/green highlights on key terms (NVIDIA, INSANE, 5,000 CABLES), 2-5 words at once",
-   "sound": "upbeat tech documentary background music, clear voiceover, moderate sound level mixing",
+   "captions": "large, uppercase, yellow and white with black outlines, 2-5 words at a time, highlighted key words",
+   "sound": "epic tech-presentation background music, clear voiceover",
    "why_it_works": [
-    "starts with strong hook featuring recognizable tech figures (Elon Musk and Jensen Huang)",
-    "uses mind-blowing hardware comparisons (moving more traffic than the entire internet)",
-    "uses physical prop demonstrations on stage to anchor abstract data specs"
+    "Combines a globally recognizable figure (Elon Musk) in the hook with cutting-edge tech hardware",
+    "Breaks down complex enterprise hardware using a physical prop and relatable comparison to the internet",
+    "High energy delivery and fast visual pacing keep retention high"
    ],
    "weak_points": [
-    "audio quality in the very first clip (Musk handshake) is lower than the stage presentation",
-    "some technical numbers and analogies fly by very fast for non-technical viewers"
+    "Some technical numbers like terabytes vs terabits per second are slightly dizzying for casual viewers",
+    "Audio cuts abruptly at the end"
+   ]
+  }
+ },
+ {
+  "id": "xHkT7JwOiUY",
+  "title": "This New Cast Technology Looks Incredible! 🔥",
+  "channel": "Tech Flicker",
+  "channel_id": "UCgGh9USpukFuWmjF0eHFbRw",
+  "views": 9290159,
+  "seconds": 25,
+  "published": "2026-12-01",
+  "analysis": {
+   "first_line": "Patient has a broken arm, doctor fills it with liquid resin",
+   "seconds_until_topic_is_clear": 2,
+   "hook_type": "visual shock + new medical technology demonstration",
+   "beats": [
+    "Shows new type of cast being filled with liquid resin on a patient's arm",
+    "Demonstrates how the sleeve changes color and hardens",
+    "Compares with bulky traditional cast that needs a saw",
+    "Highlights benefits: airflow, waterproof, reduces itching and odor",
+    "Shows real-life usage: showering, swimming at the beach",
+    "Shows how it is removed easily and protects the bones"
+   ],
+   "length_seconds": 24,
+   "words_per_second": 3.2,
+   "key_number_and_how_it_is_made_feelable": "",
+   "what_the_viewer_learns": "There is a new lightweight, waterproof, breathable mesh alternative to traditional heavy plaster casts for broken bones.",
+   "language_level": "simple",
+   "tone": "energetic / informative",
+   "ending": "clapping hands emoji over the cured cast as a satisfying payoff",
+   "visual_style": "real footage showing application, curing, and real-world testing of the modern cast",
+   "cuts_per_10_seconds": 9.5,
+   "captions": "medium size, ALL CAPS, white text with black outline, 2-4 words at once with asterisk highlights for action verbs and key features",
+   "sound": "upbeat trending pop song with clear lyrics, moderate volume balancing music and voiceover/captions",
+   "why_it_works": [
+    "Strong visual transformation hook showing high-tech medical procedure",
+    "Direct comparison to universally disliked traditional casts",
+    "Shows extreme use cases like swimming and showering that prove practicality"
+   ],
+   "weak_points": [
+    "Rapid cutting speed can feel slightly overwhelming",
+    "Lacks explanation of how the resin actually cures or safety details"
+   ]
+  }
+ },
+ {
+  "id": "sYOTAsA5PMU",
+  "title": "Underwater Bridge Pillar का ये Secret 99% लोग नहीं जानते! 😱🌉 #shorts #facts",
+  "channel": "Fact Tech X",
+  "channel_id": "UC1JGIel_Om7YWLFLr8KXQXg",
+  "views": 8814639,
+  "seconds": 77,
+  "published": "2026-12-01",
+  "analysis": {
+   "first_line": "If you pour concrete directly into a fast-flowing river, the water will wash it away immediately.",
+   "seconds_until_topic_is_clear": 10,
+   "hook_type": "question",
+   "beats": [
+    "raises problem of pouring concrete into rushing water",
+    "introduces steel sheet pile cofferdam technique",
+    "explains pressure challenges and reinforcement struts",
+    "shows groundwater boiling risk and underwater base layer solution",
+    "pumps water out, builds concrete pillar, removes steel wall",
+    "shows final strong bridge standing over the river"
+   ],
+   "length_seconds": 77,
+   "words_per_second": 2.7,
+   "key_number_and_how_it_is_made_feelable": "10 meters deep water, made concrete by explaining underwater pressure forces",
+   "what_the_viewer_learns": "How engineers use cofferdams, underwater concrete layers, and steel sheet piles to build bridge pillars in deep water.",
+   "language_level": "simple",
+   "tone": "calm documentary",
+   "ending": "summary of the finished bridge",
+   "visual_style": "3D animation, perfectly matches the explanatory narration",
+   "cuts_per_10_seconds": 0.6,
+   "captions": "medium size, ALL CAPS, white text with red/black background boxes, 3-5 words at a time, highlighted words",
+   "sound": "dramatic documentary background music, clear voiceover, subtle water and construction sound effects",
+   "why_it_works": [
+    "clear 3D visual explanation of a complex engineering process",
+    "engaging hook addressing a counter-intuitive problem",
+    "step-by-step breakdown from challenge to solution"
+   ],
+   "weak_points": [
+    "slightly slow pacing in the middle technical section"
+   ]
+  }
+ },
+ {
+  "id": "qEhiTlEWh6I",
+  "title": "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
+  "channel": "UNIVERSIA",
+  "channel_id": "UC3pXa_APcAuZC0tYZ0gqu1g",
+  "views": 8780542,
+  "seconds": 9,
+  "published": "2026-12-01",
+  "analysis": {
+   "first_line": "For decades, pilots who claimed they saw giant red flashes above thunderstorms were told they were hallucinating until the ISS caught it on camera",
+   "seconds_until_topic_is_clear": 3,
+   "hook_type": "contradiction / shocking visual proof",
+   "beats": [
+    "hook: pilots claimed red flashes above thunderstorms for decades",
+    "conflict: dismissed as hallucinations by authorities",
+    "proof: ISS camera captures the phenomenon on video",
+    "payoff: visual confirmation of gigantic red sprite flashes"
+   ],
+   "length_seconds": 8,
+   "words_per_second": 3.7,
+   "key_number_and_how_it_is_made_feelable": "Decades of disbelief contrasted with sudden camera proof",
+   "what_the_viewer_learns": "Giant red flashes (sprites) above thunderstorms actually exist and were captured by the ISS after being dismissed for decades",
+   "language_level": "simple",
+   "tone": "dramatic documentary",
+   "ending": "visual payoff showing the red flash",
+   "visual_style": "real space footage (ISS) matching the narration directly",
+   "cuts_per_10_seconds": 1.2,
+   "captions": "medium size, sentence case, white text on dark background with header overlay",
+   "sound": "mysterious ambient music with dramatic whoosh sound effect on flash",
+   "why_it_works": [
+    "strong hook about pilots being disbelieved",
+    "fascinating space footage as concrete proof",
+    "short, punchy runtime under 10 seconds"
+   ],
+   "weak_points": [
+    "could explain the scientific name (sprites) for more educational value"
+   ]
+  }
+ },
+ {
+  "id": "nVRrtW7EsqY",
+  "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+  "channel": "FactTechz",
+  "channel_id": "UCGdPm5Aq081vVD7ih9jZf6Q",
+  "views": 8609048,
+  "seconds": 52,
+  "published": "2026-11-22",
+  "analysis": {
+   "first_line": "All scientists like Albert Einstein and Stephen Hawking must be crying in heaven today...",
+   "seconds_until_topic_is_clear": 8,
+   "hook_type": "named subject (Einstein/Hawking) + shocking/surprising claim about NASA",
+   "beats": [
+    "hook: famous scientists crying because NASA did something historic",
+    "introduces Voyager 1 launched in 1977 and sent away from Earth",
+    "builds tension toward November 18, 2026 record: first man-made object reaching 1 light-day distance",
+    "gives the huge number: ~25.9 billion km",
+    "explains what '1 light-day' means by comparing it to Earth-Moon distance times 70,000",
+    "notes it took 50 years to get there",
+    "channel CTA pointing below"
+   ],
+   "length_seconds": 52,
+   "words_per_second": 3.4,
+   "key_number_and_how_it_is_made_feelable": "25,902,068,371 km - made feelable as '1 light day' (how long light takes to travel) and ~70,000 times the distance from Earth to Moon.",
+   "what_the_viewer_learns": "Voyager 1 reached a distance of 1 light-day from Earth, taking 50 years to travel ~25.9 billion kilometers.",
+   "language_level": "simple",
+   "tone": "energetic / dramatic",
+   "ending": "channel CTA pointing to channel name and other videos",
+   "visual_style": "mixed: talking head in lower half, space animations and stock in upper half; picture matches words well",
+   "cuts_per_10_seconds": 3.5,
+   "captions": "medium size, ALL CAPS, white text with highlight on key terms, 1-4 words at once",
+   "sound": "upbeat documentary background music, moderate loudness below clear voice, sound effect hits on key moments",
+   "why_it_works": [
+    "strong hook combining beloved scientists and NASA",
+    "split screen keeps visual engagement high with constant space animations above talking head",
+    "complex astronomical distance made relatable with light-time and Earth-Moon comparisons"
+   ],
+   "weak_points": [
+    "Year mentioned (2026) is in the future, which is slightly confusing since Voyager 1 launched in 1977 and is currently active"
+   ]
+  }
+ },
+ {
+  "id": "MYhRPbloqkE",
+  "title": "Train coupling #science #fun #shorts #entertainment",
+  "channel": "Vigyan Recharge",
+  "channel_id": "UCLverqV6G5MER0YXM4LienQ",
+  "views": 7840890,
+  "seconds": 48,
+  "published": "2026-11-10",
+  "analysis": {
+   "first_line": "duniya ke sabse pehle train ke dibbe ko aapas mein chain ki madad se joda jata tha",
+   "seconds_until_topic_is_clear": 3,
+   "hook_type": "historical evolution story with visual demonstration of train couplers",
+   "beats": [
+    "shows primitive train wagons connected by chains and their problems",
+    "introduces screw couplers and spring buffers",
+    "shows historical footage of manual yard work with buffers and chains",
+    "transitions to automatic couplers that lock iron claws",
+    "highlights the flaw of automatic couplers when wagons shift vertically",
+    "explains tight lock couplers and how modern trains use them"
+   ],
+   "length_seconds": 47,
+   "words_per_second": 3.2,
+   "key_number_and_how_it_is_made_feelable": "1971 Swiss footage showing historical manual coupling work",
+   "what_the_viewer_learns": "how train car coupling systems evolved from loose chains to screw couplings, automatic couplers, and tight-lock systems",
+   "language_level": "simple",
+   "tone": "energetic dramatic documentary",
+   "ending": "observational question about current train systems",
+   "visual_style": "mixed 3D animation and historical/modern real footage, matching words closely",
+   "cuts_per_10_seconds": 2.5,
+   "captions": "medium size, sentence case, white text with black outline, 3-6 words at a time",
+   "sound": "upbeat engaging background music, balanced well with voiceover, sound effects included for impacts",
+   "why_it_works": [
+    "fascinating engineering evolution explained visually",
+    "strong contrast between dangerous old methods and safe modern tech",
+    "high pacing with smooth transitions between 3D animations and real clips"
+   ],
+   "weak_points": [
+    "slightly exaggerated crash animation for dramatic effect"
    ]
   }
  }

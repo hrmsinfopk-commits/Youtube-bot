@@ -1,86 +1,78 @@
 {
  "shorts_rules": [
-  "Name the core subject, exact numbers, or a shocking contrast within the very first sentence to capture attention immediately.",
-  "Clear up any ambiguity and make the central topic fully understandable within the first 3 to 5 seconds.",
-  "Never load the first 5 seconds with heavy technical definitions, dry background context, or dense engineering jargon.",
-  "Translate abstract metrics like speed, voltage, or distance into tangible, easy-to-visualize comparisons.",
-  "Structure the narrative as a progressive problem-solving journey or escalating mystery rather than a flat list of facts.",
-  "End every Short with a natural, unrepeated voice-over sign-off or engagement question mentioning Tomorrowly using fresh phrasing.",
-  "Keep sentences punchy and dynamic, maintaining an energetic or dramatic documentary tone throughout the script."
+  "Name the core subject and state the primary mystery, contradiction, or shocking number within the first 3 seconds.",
+  "Keep the topic crystal clear before 5 seconds pass to prevent immediate viewer drop-off.",
+  "Make abstract numbers feelable by immediately comparing them to everyday objects, distances, or familiar forces.",
+  "Break down complex engineering or science concepts into 3 distinct, progressive logical layers or defense steps.",
+  "Never use generic brand-drop sign-offs or formulaic subscriber lines in the middle or final call to action.",
+  "Conclude every Short with a fresh, organic sign-off that naturally mentions Tomorrowly and leaves an open-ended thought.",
+  "Avoid dry, corporate exposition; frame the narrative around solving consecutive failure points or physical paradoxes.",
+  "Maintain a fast-paced word delivery of 2.5 to 3.2 words per second to keep viewer engagement consistently high."
  ],
  "visual_sound_notes": [
-  "Use high-impact visual hooks or shocking demonstrations right at the start to complement the opening line.",
-  "Synchronize cutaways closely with the narration, aiming for a consistent visual change every 2 to 4 seconds to maintain retention.",
-  "Display medium-sized, bold captions with highlighted keywords in yellow or white, showing 2 to 4 words at a time.",
-  "Mix dramatic cinematic background music with crisp voice-overs and subtle, authentic sound effects that match the visuals."
+  "Pair every technical claim instantly with a 1:1 corresponding 3D CGI graphic, NASA element, or real stock footage clip.",
+  "Keep cuts frequent (2.5 to 3.5 cuts per 10 seconds) to maintain dynamic visual momentum on screen.",
+  "Use large, high-contrast captions highlighting key action verbs and vital numbers in 2 to 4-word bursts.",
+  "Layer background tracks with subtle mechanical, fluid, or electrical foley sound effects matching the exact on-screen action.",
+  "Keep background music dramatic or energetic, always balanced cleanly beneath the main voiceover track."
  ],
  "typical": {
-  "seconds": 55,
+  "seconds": 32,
   "words_per_second": 2.8,
-  "cuts_per_10_seconds": 2.5
+  "cuts_per_10_seconds": 3.0
  },
- "summary_roman_urdu": "Is mahine ke viral Shorts se yeh pata chalta hai ke shuru ke 3 se 5 seconds mein hi bada hook ya shocking number dena behad zaroori hai, warna viewers jaldi chhor kar chale jaate hain. Humari pichli videos mein drop-off aksar tab hua jab shuru mein koi dry technical line ya lamba context aa gaya. Hamein apni script ke aaghaz mein mushkil definitions ke bajaye seedha bada sawal ya visual challenge rakhna chahiye. Iske sath hi, har video ke akhir mein Tomorrowly ka zikr karte hue ek naya aur natural sign-off dena hoga taake audience engagement behtar ho sake.",
- "updated": "2026-11-30",
+ "summary_roman_urdu": "Is mahine viral Shorts mein yeh baat samne aayi hai ke shuru ke teen se paanch sinton mein asal topic ya hairan kun sawaal wazeh ho jana chahiye, warna log foran video chhod dete hain. Hamari apni videos mein bhi yahi masla dekha gaya hai jahan pehlay paanch sinton mein drop-off sab se zyada hota hai. Hamein apnay hooks ko mazeed mazboot aur taqatwar banana hoga taake viewer shuru mein hi bandh jaye. Is ke ilawa, aakhri hissay mein jo generic sign-offs hum use kar rahe hain, un ki jagah bilkul fresh aur qudrati alfaaz istemal karne honge jo Tomorrowly ka zikr karein. Visuals ke sath exact 1:1 matching aur fast cutting rakhnay se hamari retention mazeed behtar ho gi.",
+ "updated": "2026-12-07",
  "studied": [
   {
+   "title": "How A Tiny Bird Solved High Speed Bullet Train Physics #shorts",
+   "views": 19913927,
+   "id": "Z7aUqz03TTY"
+  },
+  {
    "title": "तेज़ बारिश में २५,०००V के खुले तार से Train में करंट क्यों नहीं फैलता? 😱 #shorts #shortsfeed",
-   "views": 15987803,
+   "views": 18497531,
    "id": "UzZPscegtFs"
   },
   {
-   "title": "Last Words Of Lady Pilot",
-   "views": 15248436,
-   "id": "wQZPZCY30hQ"
-  },
-  {
-   "title": "Your Flashlight vs. Voyager 1",
-   "views": 14360190,
-   "id": "CWiJcimMA4Q"
-  },
-  {
-   "title": "ASMR New Tooth Filling ! Restoration #satisfying",
-   "views": 12804646,
-   "id": "G2Ap5SGjGjQ"
-  },
-  {
-   "title": "How a Sky Rocket Works!",
-   "views": 11326080,
-   "id": "ccuLAcaY4V4"
+   "title": "Kolkata Underwater Metro कैसे बनी? असली Engineering",
+   "views": 12972918,
+   "id": "YUdMA8ClhYU"
   },
   {
    "title": "४५°C की धूप में बिना Gap वाली Train की पटरी टेढ़ी क्यों नहीं होती? 😱 #shorts #shortsfeed",
-   "views": 9313456,
+   "views": 11931818,
    "id": "JMgoqu7H89k"
   },
   {
+   "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
+   "views": 9347808,
+   "id": "Z-HYbC9sfGQ"
+  },
+  {
+   "title": "This New Cast Technology Looks Incredible! 🔥",
+   "views": 9290159,
+   "id": "xHkT7JwOiUY"
+  },
+  {
+   "title": "Underwater Bridge Pillar का ये Secret 99% लोग नहीं जानते! 😱🌉 #shorts #facts",
+   "views": 8814639,
+   "id": "sYOTAsA5PMU"
+  },
+  {
+   "title": "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
+   "views": 8780542,
+   "id": "qEhiTlEWh6I"
+  },
+  {
    "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
-   "views": 8462118,
+   "views": 8609048,
    "id": "nVRrtW7EsqY"
   },
   {
-   "title": "India Tried to Stamp Its Emblem on the Moon. The Moon Said No.",
-   "views": 8435944,
-   "id": "yPhu-2Jp1JU"
-  },
-  {
-   "title": "100 Floor Wali Vishaal Building Ko Kaise Bachaya Gaya? 😱 | Engineering Secrets #shorts",
-   "views": 7484503,
-   "id": "x9syArZ2gJk"
-  },
-  {
-   "title": "How submarine works #science #fun #shorts #entertainment",
-   "views": 6973358,
-   "id": "NFsLFx0I264"
-  },
-  {
-   "title": "Tetanus Kya Sach Me Jang Se Hota Hai? #shorts #ytshorts  #science #facts #documentary",
-   "views": 6484908,
-   "id": "8dX6_q5kT_Y"
-  },
-  {
-   "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
-   "views": 6432648,
-   "id": "Z-HYbC9sfGQ"
+   "title": "Train coupling #science #fun #shorts #entertainment",
+   "views": 7840890,
+   "id": "MYhRPbloqkE"
   }
  ]
 }
