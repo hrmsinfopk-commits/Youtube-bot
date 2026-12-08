@@ -3891,6 +3891,58 @@
     "concept_share": 0.2,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-08 03:32",
+   "type": "short",
+   "title": "How NASA's New Space Telescope Cancels Blinding Starlight #shorts",
+   "topic": "How NASA's New Space Telescope Masks the Glare of Alien Stars - A visual explainer focusing on the coronagraph technology that allows NASA's Nancy Grace Roman Space Telescope to completely cancel out the blinding starlight of nearby stars to hunt for hidden planets.",
+   "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
+   "youtube_id": "XgnX8L1FzTg",
+   "voice": "Charon",
+   "seconds": 21.5,
+   "scene_times": [
+    [
+     0.0,
+     "Starlight blinds telescopes to planets."
+    ],
+    [
+     3.5,
+     "NASA tackled this with a coronagraph."
+    ],
+    [
+     6.3,
+     "It masks glare from Beta Carinae."
+    ],
+    [
+     8.9,
+     "That clears views to find hidden worlds."
+    ],
+    [
+     12.8,
+     "The Roman Space Telescope maps cosmic expanses."
+    ],
+    [
+     16.7,
+     "If cosmic optics amaze you, Tomorrowly has plenty more like it."
+    ]
+   ],
+   "format": "news",
+   "why": "Space exploration and NASA missions consistently pull millions of views on YouTube (e.g., Dr Ben Miles's recent NASA videos gaining over 1.4M views). This topic leverages brand-new imagery released this week by NASA while providing a visually compelling breakdown of starlight suppression that hasn't been overdone by massive channels yet.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics_added": 1,
+    "graphics": 1,
+    "own_share": 0.15,
+    "fact_fixes": 3,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4753,6 +4805,11 @@
   "pixabay-v-25392",
   "pixabay-v-181549",
   "pixabay-v-330090",
-  "pixabay-v-200741"
+  "pixabay-v-200741",
+  "pixabay-v-3374",
+  "nasa-v-ksc_031704_sedna",
+  "pixabay-v-205776",
+  "nasa-v-15081- Roman Mission Trailer - Long",
+  "pixabay-v-199692"
  ]
 }

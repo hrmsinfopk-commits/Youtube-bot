@@ -1,89 +1,88 @@
 {
- "topic": "How China's Life-Size Combat Support Robot Operates",
- "angle": "A visual breakdown of the mechanical torque, AI combat-support design, and deployment mechanics of life-size military humanoid robots, focusing on engineering reality rather than sci-fi hype.",
- "why": "Robot combat and military tech shorts consistently pull millions of views (e.g. Unitree and autonomous weapon videos reaching 2.6M+ to 5.7M+ views). This covers brand-new December 2026 defense technology while sidestepping overcrowded consumer tech.",
+ "topic": "How NASA's New Space Telescope Masks the Glare of Alien Stars",
+ "angle": "A visual explainer focusing on the coronagraph technology that allows NASA's Nancy Grace Roman Space Telescope to completely cancel out the blinding starlight of nearby stars to hunt for hidden planets.",
+ "why": "Space exploration and NASA missions consistently pull millions of views on YouTube (e.g., Dr Ben Miles's recent NASA videos gaining over 1.4M views). This topic leverages brand-new imagery released this week by NASA while providing a visually compelling breakdown of starlight suppression that hasn't been overdone by massive channels yet.",
  "keywords": [
-  "combat support robot",
-  "military robot",
-  "humanoid robot",
-  "China combat robot",
-  "future technology",
-  "defense tech",
-  "autonomous weapons",
-  "robotics",
-  "army robot",
-  "tech news 2026",
-  "mechanical engineering",
-  "military innovation"
+  "NASA",
+  "Nancy Grace Roman Space Telescope",
+  "space news",
+  "starlight suppression",
+  "coronagraph",
+  "telescope technology",
+  "astronomy",
+  "space exploration",
+  "beta carinae",
+  "space discoveries",
+  "universe",
+  "stargazing"
  ],
  "facts": [
-  "China recently unveiled a life-size humanoid combat support robot designed for military and tactical operations.",
-  "[Claimed] The system is engineered to provide logistics, support, and operational assistance directly in the field.",
-  "Modern military robotics integrate advanced AI vision and heavy-duty electric actuators to navigate rough terrain.",
-  "Global defense budgets and tech investments in humanoid military platforms have surged significantly through 2026.",
-  "Humanoid combat support systems are designed to carry heavy gear, supplies, and ammunition across dangerous environments.",
-  "Deploying bipeds in military logistics aims to reduce direct risk to human soldiers during high-threat operations.",
-  "The mechanical design requires immense torque and specialized stability control to prevent tipping under heavy loads.",
-  "[Claimed] Ongoing developments in military robotics point toward increasingly autonomous support units on future battlefields.",
-  "China presented an armored, full-scale humanoid machine designed for battlefield support.",
-  "Defense manufacturer Norinco is identified as the developer of the humanoid robot.",
-  "The humanoid robot demonstrated collaborative operations with 'robot wolves' on a testing ground.",
-  "The accompanying robot wolves are described as being armed with explosives.",
-  "The military robotics demonstrations were publicized ahead of or during the Zhuhai Airshow.",
-  "One report references the unveiling in connection with the Zhuhai Airshow 2026.",
-  "This exhibition was identified as China's first public introduction of a military humanoid robot.",
-  "Claim: The humanoid system could potentially enable human troops to carry out hazardous battlefield duties from a remote distance.",
-  "China updated its official military terminology handbook to reflect new-era combat concepts."
+  "NASA recently unveiled the first stunning images and capabilities of the Nancy Grace Roman Space Telescope.",
+  "The telescope successfully demonstrated its advanced starlight-suppressing prowess using a specialized Coronagraph Instrument.",
+  "Astronomers used the coronagraph to cancel out nearly all of the blinding light from the nearby star Beta Carinae.",
+  "Suppressing bright stellar glare is a crucial engineering challenge when trying to spot faint orbiting planets or disks of material around distant stars.",
+  "The Roman Space Telescope extends high-resolution viewing windows across wide cosmic expanses to map complex stellar nurseries and galaxy clusters.",
+  "The mission is designed to capture sweeping snapshots of the universe to help scientists understand cosmic evolution and dark energy."
  ],
  "long_format": null,
  "format": "news",
  "sources": [
   {
-   "title": "China unveils life-size humanoid combat support robot",
-   "source": "South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmhUSWo4cGNaVWhqVHlIVXVlaTU3UGpYaS1kdUZBTTdVUHFXRExkYjdPdkJVWk9Xbk9ud05KajNQMVUxZ29pWVg4Z1J3cE9qY0liTHZrQWtfemxMTVZwdWktU1dhbURqVFFNcFpzTmRhbjVkUzZONF96SXhNZ2pDU2lhTGkzZVE1WF9OVzViRk52ZE1xMGhOaHpiM0pQcTN4U2daQ3VKd1JsaVBVZmsxZHI1ZDNlY0xUaFBNT2dR0gG-AUFVX3lxTE56RlZfNlhsM3VIbnNfMk5HZVFEQnBna2FoblVnWm5tb1g3ZFVNNVVGaDRkb0J1cVUwY1llWktFdDk2dm56bGV0NTBmYldZMnFkQ2dER21XQ2VwZlZNNkRIRUQxc1FyRjlxQVo2b3d5aW5UVUNrVGNhQk9iRzRnLThZVklwclNLQXVYdnBObS1oNnJFcG1ZbFJ0NjlHVWR1N3VvUlR5SXhqLTZ0ZXYxZkdieGVvdWhoLVF4cWFTcFE?oc=5"
+   "title": "NASA’s Roman Successfully Masks Glare of Nearby Star Beta Carinae",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-successfully-masks-glare-of-nearby-star-beta-carinae/"
+  },
+  {
+   "title": "What Is the Nancy Grace Roman Space Telescope?",
+   "source": "NASA (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdFFsZ2h6OXJyZ2JvUDc5azJadDdWc2RWZ2V3MkNqaC1YNDBDZjBpcTVFM0sxT0ZoQWxfY3p0OER5aE1OQno0ODZ0LUdUYUJyajNMS0MzWld3NTZhN1pDVUFUSlFMMHQyWGxoSWNsNEV5VExxWGZKWGVKdmpJNEZnOTlPRy1zcW1teUZqWXhwMlo0cGtkay10RFN5N1M2cS1mcl9PTjFxSnhlVVBI?oc=5"
+  },
+  {
+   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+   "source": "NASA Science (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbXJ5ei1iVEtjV0JINWJfNDdoaTNlU18teWZPOXNscVpVN3NhQUV2V0hZNXJHX2tpcGJpTGhjcEJjbm9Hb2lHUTA0MVREX1hDMjExZ2U0RS1leHFiTXQ1b3R3UXNNQ2t4RnlBdmhfbWVkTDJnQlluM3ZENG5FQ2x3b2V6X3ZPSTFrQ1FaZzZYcHdLbGhUNGpmM0J1aXFONDVsSzVOb0RvZUZ6bGF5SEYtV2RhSVpfaFQ3?oc=5"
   }
  ],
  "youtube_top": [
   {
-   "title": "Corner Twist VS Robot !",
-   "views": 16077013
-  },
-  {
-   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
-   "views": 14734375
-  },
-  {
-   "title": "I ripped off my IPhone Duo’s nanotexture film…",
-   "views": 12347914
-  },
-  {
    "title": "I tried to buy a PS5 PRO! 🥺❤️",
-   "views": 10114348
+   "views": 10646108
+  },
+  {
+   "title": "I turned my keyboard into art!",
+   "views": 10055247
+  },
+  {
+   "title": "Real Steel (2011) | 🔥 Never Underestimate This Old Robot!🤖#shorts #movierecap",
+   "views": 9921625
   },
   {
    "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
-   "views": 8196230
+   "views": 9765455
+  },
+  {
+   "title": "New Android Drop: Tap to share, video maker, 3D emoji",
+   "views": 9711804
+  },
+  {
+   "title": "This New Cast Technology Looks Incredible! 🔥",
+   "views": 9439539
   },
   {
    "title": "New ROBOT for HOME 😍",
-   "views": 7807895
+   "views": 8423368
   },
   {
-   "title": "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
-   "views": 7642789
-  },
-  {
-   "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
-   "views": 7023814
-  },
-  {
-   "title": "flying cars they said",
-   "views": 6909270
+   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
+   "views": 7735115
   },
   {
    "title": "The Gaming Controller That Switches Between Nintendo and Xbox Layouts",
-   "views": 6509491
+   "views": 7411909
+  },
+  {
+   "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show",
+   "views": 6499544
   }
  ]
 }
