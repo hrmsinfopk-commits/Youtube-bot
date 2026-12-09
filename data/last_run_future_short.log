@@ -1,4 +1,4 @@
-[02:17:37] Channel: Tomorrowly (future, mode=facts)
+[04:34:32] Channel: Tomorrowly (future, mode=facts)
 /home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   now = datetime.datetime.utcnow()
-[02:17:37] Back-up run: today's short is already up (How We Reach Alpha Centauri in 20 Years Instead of 75,000 #shorts) - nothing to do
+[04:34:32] Back-up run: today's short is already up (How We Reach Alpha Centauri in 20 Years Instead of 75,000 #shorts) - nothing to do
