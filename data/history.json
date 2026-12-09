@@ -3943,6 +3943,53 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-09 00:47",
+   "type": "short",
+   "title": "How We Reach Alpha Centauri in 20 Years Instead of 75,000 #shorts",
+   "topic": "How We Could Reach Another Star in 20 Years - Contrast the shocking 75,000-year journey of conventional spacecraft to our nearest star against a breakthrough laser-sail nanomaterial that can accelerate a probe to 20% the speed of light.",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "eDWdfNXKDN4",
+   "voice": "Charon",
+   "seconds": 23.8,
+   "scene_times": [
+    [
+     0.0,
+     "Rockets take seventy-five thousand years to reach Alpha Centauri."
+    ],
+    [
+     4.9,
+     "Engineers built a light craft thinner than hair."
+    ],
+    [
+     8.3,
+     "Beaming lasers accelerates it without onboard fuel."
+    ],
+    [
+     12.5,
+     "Hitting sixty thousand kilometers per second slashes travel to twenty years."
+    ],
+    [
+     18.5,
+     "If reaching alien stars excites you, Tomorrowly tracks what launches next."
+    ]
+   ],
+   "format": "news",
+   "why": "Space exploration topics consistently score our channel's highest retention (>1.1) and space-scale Shorts currently rack up 1.5M to 3.7M views on YouTube. While other channels focus on fictional warp drives, breaking down the actual physics of relativistic laser propulsion offers a grounded, mind-bending explainer on fresh December 2026 science.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 2,
+    "own_share": 0.39,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4810,6 +4857,12 @@
   "nasa-v-ksc_031704_sedna",
   "pixabay-v-205776",
   "nasa-v-15081- Roman Mission Trailer - Long",
-  "pixabay-v-199692"
+  "pixabay-v-199692",
+  "pixabay-v-20042",
+  "pixabay-v-20580",
+  "pixabay-v-279935",
+  "pixabay-v-223165",
+  "pixabay-v-29342",
+  "pixabay-v-192937"
  ]
 }
