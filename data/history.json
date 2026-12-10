@@ -4045,6 +4045,62 @@
     "concept_share": 0.14,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-10 10:28",
+   "type": "short",
+   "title": "Why Looking at Stars is Literally Looking Back in Time #shorts",
+   "topic": "How Do Telescopes See Back in Time? - We are looking at starlight that left distant galaxies millions of years ago, meaning every time we gaze into the night sky, we are literally viewing history rather than the present.",
+   "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
+   "youtube_id": "zhMgwb4GJ74",
+   "voice": "Charon",
+   "seconds": 31.3,
+   "scene_times": [
+    [
+     0.0,
+     "Starlight takes time to reach our eyes."
+    ],
+    [
+     3.2,
+     "Light moves at a finite speed across the universe."
+    ],
+    [
+     6.2,
+     "When you look at the Sun, you see it as it was over eight minutes ago."
+    ],
+    [
+     10.7,
+     "Our closest neighboring star system is over four light-years away."
+    ],
+    [
+     15.5,
+     "Photons from Andromeda began traveling to Earth two and a half million years ago."
+    ],
+    [
+     21.5,
+     "Looking out into space is mathematically identical to looking backward in time."
+    ],
+    [
+     27.7,
+     "Follow Tomorrowly for tomorrow's tech, today."
+    ]
+   ],
+   "format": "big question",
+   "why": "Space and cosmic science topics consistently outperform all other formats on our channel, with prior space shorts driving massive view counts and high retention. This question triggers an innate sense of wonder by presenting a mind-bending cosmic contradiction that is grounded in the established, easily visualizable physics of light speed.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics_added": 1,
+    "graphics": 1,
+    "own_share": 0.12,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4925,6 +4981,22 @@
   "nasa-v-KSC-20251023-MH-CNV01-0001-Sentinel_6B_MLI_Operations_Astrotech_VSFB-M17398",
   "pixabay-v-323788",
   "pixabay-v-323792",
-  "pixabay-v-52922"
+  "pixabay-v-52922",
+  "pixabay-v-174750",
+  "nasa-v-GSFC_20160426_SDO_m12224_SolarFlare_4K",
+  "pixabay-v-56995",
+  "pixabay-v-144769",
+  "pixabay-v-2619",
+  "pixabay-v-53982",
+  "pixabay-v-11",
+  "pixabay-v-19641",
+  "pixabay-v-369565",
+  "pixabay-v-218826",
+  "pixabay-v-134308",
+  "pixabay-v-11",
+  "pixabay-v-18741",
+  "pixabay-v-240973",
+  "nasa-v-Marshall Night Stars",
+  "pixabay-v-368458"
  ]
 }

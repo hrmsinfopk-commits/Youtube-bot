@@ -1,39 +1,44 @@
 {
- "topic": "Why Do Satellites Overheat in Freezing Space?",
- "angle": "Space is minus 270 degrees Celsius, but without air to carry heat away, satellites act like giant thermos bottles and will cook themselves from the inside.",
- "why": "Recent cosmic explainers on space survival mechanisms command tens of millions of views (such as KnowYourUniverse's 58M Short on floating in space), while channel data confirms space physics drives Tomorrowly's highest retention (exceeding 150%). The idea that the freezing void of space actually causes overheating immediately challenges common sense and forces the viewer to watch to understand the physics.",
+ "topic": "How Do Telescopes See Back in Time?",
+ "angle": "We are looking at starlight that left distant galaxies millions of years ago, meaning every time we gaze into the night sky, we are literally viewing history rather than the present.",
+ "why": "Space and cosmic science topics consistently outperform all other formats on our channel, with prior space shorts driving massive view counts and high retention. This question triggers an innate sense of wonder by presenting a mind-bending cosmic contradiction that is grounded in the established, easily visualizable physics of light speed.",
  "keywords": [
-  "how do satellites cool down",
-  "spacecraft cooling system",
-  "why satellites overheat",
-  "how does heat travel in space",
-  "cooling down in a vacuum",
-  "international space station radiators",
-  "thermal radiation in space",
-  "space suit cooling system",
-  "spacecraft thermal management",
-  "heat transfer in vacuum",
-  "why is space cold but spaceships hot",
-  "ammonia cooling loops space"
+  "how telescopes see back in time",
+  "speed of light space astronomy",
+  "looking into the past with telescopes",
+  "how do we see ancient stars",
+  "light years explained simply",
+  "James Webb space telescope history",
+  "how light travels through space",
+  "can we see the early universe",
+  "astronomy facts space time",
+  "why looking at stars is looking at the past",
+  "how fast does light travel",
+  "deep space imaging physics"
  ],
  "facts": [
-  "Deep space has an ambient background temperature of 2.7 Kelvin, or roughly minus 270 degrees Celsius (minus 455 degrees Fahrenheit).",
-  "In direct sunlight in Earth orbit, the sunlit side of a satellite can simultaneously bake at over 120 degrees Celsius (250 degrees Fahrenheit).",
-  "On Earth, heat moves through three mechanisms: conduction, convection, and thermal radiation.",
-  "Convection and conduction both require physical particles—like air molecules or water—to physically absorb and carry heat away.",
-  "Space is a near-perfect vacuum, meaning convection and conduction are physically impossible outside the spacecraft.",
-  "A spacecraft in orbit behaves like an ultra-efficient thermos bottle: any heat trapped inside cannot blow away with the wind.",
-  "Onboard computers, radio transmitters, avionics, and human bodies continuously generate hundreds to thousands of watts of waste heat.",
-  "Standard computer fans cannot cool a satellite because blowing air inside a sealed cabin only redistributes heat in circles without venting it.",
-  "Without an active cooling system, satellite electronics would overheat, melt solder joints, and fail within hours of operation.",
-  "The only physical way to release energy into a vacuum is thermal radiation, shedding heat as electromagnetic infrared light.",
-  "Spacecraft circulate liquid ammonia through closed-loop metal heat pipes to absorb heat from internal electronics.",
-  "The heated ammonia vaporizes, flows to exterior radiator panels, condenses as it dumps thermal energy, and pumps back into the spacecraft.",
-  "The International Space Station relies on giant folding white radiator panels covering roughly 2,400 square feet (223 square meters) to radiate heat away.",
-  "Spacecraft radiator surfaces are coated with specialized white paints or silver-quartz mirrors that reflect solar light while maximally emitting infrared.",
-  "The gold and silver foil wrapped around satellites (called Multi-Layer Insulation, or MLI) consists of up to 40 reflective plastic sheets designed to bounce solar radiation away before it penetrates the hull.",
-  "Spacesuits use a liquid cooling garment lined with over 90 meters (300 feet) of plastic tubing carrying chilled water directly against the astronaut's skin.",
-  "To dump heat from a spacesuit, NASA uses a sublimator: excess water is exposed to the vacuum of space through a porous metal plate, where it freezes into ice and vaporizes directly into gas, carrying astronaut body heat into space."
+  "Light does not instantly teleport across the universe; it travels at a fixed, finite speed of approximately 299,792 kilometers per second.",
+  "Because of this travel speed, the light we see from the Sun left its surface about 8 minutes and 20 seconds ago.",
+  "If the Sun were to suddenly vanish right now, we on Earth would not know or feel its absence until more than 8 minutes later.",
+  "When we look at the Moon, we are seeing it as it was roughly 1.3 seconds ago.",
+  "Proxima Centauri, our closest neighboring star system, is about 4.2 light-years away from Earth.",
+  "This means the light reaching our eyes from Proxima Centauri started its journey over four years ago.",
+  "When amateur astronomers view the Andromeda Galaxy, they are capturing photons that began traveling toward Earth roughly 2.5 million years ago.",
+  "Human ancestors were walking the Earth around the exact time the light currently hitting our telescopes from Andromeda first left the galaxy.",
+  "Powerful space instruments like the James Webb Space Telescope can peer even deeper into the cosmos, capturing light from galaxies that formed over 13 billion years ago.",
+  "This allows scientists to directly observe the infant universe and watch how the very first stars and galaxies assembled.",
+  "Because light takes time to bridge vast cosmic distances, looking out into deep space is mathematically identical to looking backward in time.",
+  "If an alien civilization 65 million light-years away pointed a powerful enough telescope at Earth right now, they would see dinosaurs roaming the planet.",
+  "No matter how advanced our technology becomes, we can never see the present state of a distant star or galaxy because we are always bound by the travel time of its light.",
+  "University of North Carolina at Chapel Hill sources state that images from the Webb telescope demonstrate the massive amount of hidden details yet to be discovered.",
+  "Time Magazine reports that recent pictures captured by a new NASA space observatory provide a brilliant view of both our own galaxy and distant regions.",
+  "NASA has officially published the inaugural photographs captured by the Nancy Grace Roman Space Telescope.",
+  "Science News and NBC News covered the release of the long-awaited initial visual data from the Roman observatory.",
+  "Social media updates from NASA note that the observatory, which was sent into orbit in August, has transmitted pictures that have the potential to completely transform astronomical knowledge.",
+  "NPR highlights that the debut pictures taken by the Roman Space Telescope portray the cosmos in a completely novel way.",
+  "Tri-City Herald provided coverage regarding the inner workings of the Nancy Grace Roman observatory prior to the publication of its opening photo set.",
+  "Spaceflight Now details that the initial imagery from the Roman observatory displays unprecedented levels of clarity regarding the universe.",
+  "Central Oregon Daily describes the first public reveal of the universe through the lens of NASA's Roman Space Telescope as breathtaking."
  ],
  "long_format": null,
  "format": "big question",
@@ -41,43 +46,43 @@
  "youtube_top": [
   {
    "title": "Dave - Raindance (ft. Tems)",
-   "views": 331421006
+   "views": 331570107
   },
   {
    "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 128624933
+   "views": 128676544
   },
   {
    "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 125405509
+   "views": 125490635
   },
   {
    "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 111487236
+   "views": 111592059
   },
   {
    "title": "Why Building React Differently To Earthquakes 😳",
-   "views": 104682899
+   "views": 104771617
   },
   {
    "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
-   "views": 103529751
+   "views": 103703546
   },
   {
    "title": "How We Build an Alien Pool — Full Process Revealed #poolbuild #luxurypool  #satisfying #poolhacks",
-   "views": 95427612
+   "views": 95457578
   },
   {
    "title": "Build It, Go There!",
-   "views": 88272997
+   "views": 88349473
   },
   {
    "title": "How Electrical Outlets Work 🤔",
-   "views": 79299609
+   "views": 79302841
   },
   {
    "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 78514813
+   "views": 78530199
   }
  ]
 }
