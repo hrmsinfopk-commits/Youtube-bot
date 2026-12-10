@@ -1,93 +1,83 @@
 {
- "topic": "How We Could Reach Another Star in 20 Years",
- "angle": "Contrast the shocking 75,000-year journey of conventional spacecraft to our nearest star against a breakthrough laser-sail nanomaterial that can accelerate a probe to 20% the speed of light.",
- "why": "Space exploration topics consistently score our channel's highest retention (>1.1) and space-scale Shorts currently rack up 1.5M to 3.7M views on YouTube. While other channels focus on fictional warp drives, breaking down the actual physics of relativistic laser propulsion offers a grounded, mind-bending explainer on fresh December 2026 science.",
+ "topic": "Why Do Satellites Overheat in Freezing Space?",
+ "angle": "Space is minus 270 degrees Celsius, but without air to carry heat away, satellites act like giant thermos bottles and will cook themselves from the inside.",
+ "why": "Recent cosmic explainers on space survival mechanisms command tens of millions of views (such as KnowYourUniverse's 58M Short on floating in space), while channel data confirms space physics drives Tomorrowly's highest retention (exceeding 150%). The idea that the freezing void of space actually causes overheating immediately challenges common sense and forces the viewer to watch to understand the physics.",
  "keywords": [
-  "interstellar travel",
-  "space news",
-  "alpha centauri",
-  "speed of light",
-  "light sail",
-  "laser propulsion",
-  "breakthrough starshot",
-  "voyager 1",
-  "nasa space exploration",
-  "future space travel",
-  "interstellar probe",
-  "alien star system",
-  "space tech",
-  "deep space mission"
+  "how do satellites cool down",
+  "spacecraft cooling system",
+  "why satellites overheat",
+  "how does heat travel in space",
+  "cooling down in a vacuum",
+  "international space station radiators",
+  "thermal radiation in space",
+  "space suit cooling system",
+  "spacecraft thermal management",
+  "heat transfer in vacuum",
+  "why is space cold but spaceships hot",
+  "ammonia cooling loops space"
  ],
  "facts": [
-  "Our nearest neighboring star system, Alpha Centauri, sits roughly 4.24 to 4.37 light-years away from Earth.",
-  "Using conventional chemical rocket propulsion like Voyager 1, reaching Alpha Centauri would take between 75,000 and 80,000 years.",
-  "A chemical rocket would require more fuel than the mass of the known universe to accelerate a spacecraft to relativistic interstellar speeds.",
-  "The new scientific breakthrough focuses on directed-energy laser propulsion to slash that travel time down to roughly 20 years.",
-  "To make the journey in 20 years, an interstellar craft must travel at roughly 20% the speed of light, which is approximately 60,000 kilometers per second (134 million mph).",
-  "Instead of carrying heavy fuel tanks, the probe relies on an Earth- or Moon-based gigawatt-scale laser array beaming light directly at its sail in space.",
-  "Photons carry momentum, and when trillions of them bounce off a reflective sail, their radiation pressure creates continuous acceleration without any onboard engine.",
-  "Under focused laser beams, the micro-probe experiences tens of thousands of Gs of acceleration, reaching its cruising velocity in just a few minutes.",
-  "The core material breakthrough solves sail vaporization: the new nanomaterial reflects over 99.999% of incoming laser light so it does not absorb heat and melt.",
-  "The breakthrough also introduces curved, self-centering photonic crystal sails that dynamically balance themselves inside the laser beam to avoid veering off course.",
-  "The payload itself is a 'StarChip'—a microscopic wafer weighing only a single gram that carries cameras, power systems, navigation, and transmitters.",
-  "Once the probe reaches the Alpha Centauri system, its radio signals transmitting images of potentially habitable exoplanets like Proxima b will take roughly 4.2 years to beam back to Earth.",
-  "A scientific breakthrough is reported as having the potential to reduce the time needed for interstellar travel to 20 years.",
-  "Engineers at Texas A&M have constructed a craft propelled by light.",
-  "The light-propelled craft produced by Texas A&M engineers is thinner than a human hair.",
-  "Engineers at Texas A&M estimate that such a vessel could reach Alpha Centauri in approximately 20 years.",
-  "American engineers have developed light-powered spacecraft smaller than a human hair.",
-  "The spacecraft built by American engineers do not carry any onboard fuel.",
-  "The spacecraft designed by American engineers function without onboard engines."
+  "Deep space has an ambient background temperature of 2.7 Kelvin, or roughly minus 270 degrees Celsius (minus 455 degrees Fahrenheit).",
+  "In direct sunlight in Earth orbit, the sunlit side of a satellite can simultaneously bake at over 120 degrees Celsius (250 degrees Fahrenheit).",
+  "On Earth, heat moves through three mechanisms: conduction, convection, and thermal radiation.",
+  "Convection and conduction both require physical particles—like air molecules or water—to physically absorb and carry heat away.",
+  "Space is a near-perfect vacuum, meaning convection and conduction are physically impossible outside the spacecraft.",
+  "A spacecraft in orbit behaves like an ultra-efficient thermos bottle: any heat trapped inside cannot blow away with the wind.",
+  "Onboard computers, radio transmitters, avionics, and human bodies continuously generate hundreds to thousands of watts of waste heat.",
+  "Standard computer fans cannot cool a satellite because blowing air inside a sealed cabin only redistributes heat in circles without venting it.",
+  "Without an active cooling system, satellite electronics would overheat, melt solder joints, and fail within hours of operation.",
+  "The only physical way to release energy into a vacuum is thermal radiation, shedding heat as electromagnetic infrared light.",
+  "Spacecraft circulate liquid ammonia through closed-loop metal heat pipes to absorb heat from internal electronics.",
+  "The heated ammonia vaporizes, flows to exterior radiator panels, condenses as it dumps thermal energy, and pumps back into the spacecraft.",
+  "The International Space Station relies on giant folding white radiator panels covering roughly 2,400 square feet (223 square meters) to radiate heat away.",
+  "Spacecraft radiator surfaces are coated with specialized white paints or silver-quartz mirrors that reflect solar light while maximally emitting infrared.",
+  "The gold and silver foil wrapped around satellites (called Multi-Layer Insulation, or MLI) consists of up to 40 reflective plastic sheets designed to bounce solar radiation away before it penetrates the hull.",
+  "Spacesuits use a liquid cooling garment lined with over 90 meters (300 feet) of plastic tubing carrying chilled water directly against the astronaut's skin.",
+  "To dump heat from a spacesuit, NASA uses a sublimator: excess water is exposed to the vacuum of space through a porous metal plate, where it freezes into ice and vaporizes directly into gas, carrying astronaut body heat into space."
  ],
  "long_format": null,
- "format": "news",
- "sources": [
-  {
-   "title": "Scientific Breakthrough Could Slash Interstellar Travel to 20 Years",
-   "source": "Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb29pM3FSZjJRZFBNajRtVWQ5MDg3aWlfaW5QWHY1alpKMnF6Zm9WaEdjSW5JM2tNRG9jNmJlQnJIOEdIVTQxeGdJLUlreTJjTzVUOERnSG9yTThtR3BSZzlWTTRVX2VYSDB6RHFLUjBIVGRTQ05OUHRjd0tOVE5iZlVGanpjaFFUUVpIaHFzb0poM3kzeVJWMW9XQVZISzY1SXF3?oc=5"
-  }
- ],
+ "format": "big question",
+ "sources": [],
  "youtube_top": [
   {
-   "title": "Corner Twist VS Robot !",
-   "views": 11476318
+   "title": "Dave - Raindance (ft. Tems)",
+   "views": 331421006
   },
   {
-   "title": "I turned my keyboard into art!",
-   "views": 10794061
+   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
+   "views": 128624933
   },
   {
-   "title": "I tried to buy a PS5 PRO! 🥺❤️",
-   "views": 10687393
+   "title": "Ariana Grande - hate that i made you love me (official music video)",
+   "views": 125405509
   },
   {
-   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
-   "views": 10014628
+   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
+   "views": 111487236
   },
   {
-   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
-   "views": 8826879
+   "title": "Why Building React Differently To Earthquakes 😳",
+   "views": 104682899
   },
   {
-   "title": "New ROBOT for HOME 😍",
-   "views": 8505981
+   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
+   "views": 103529751
   },
   {
-   "title": "CR7 VS ROBOT ☠️ #cr7 #ia #futbol #robot",
-   "views": 7797379
+   "title": "How We Build an Alien Pool — Full Process Revealed #poolbuild #luxurypool  #satisfying #poolhacks",
+   "views": 95427612
   },
   {
-   "title": "This Robot Grows Like a Plant 🤖",
-   "views": 5012251
+   "title": "Build It, Go There!",
+   "views": 88272997
   },
   {
-   "title": "EXIDE 100 battery repairing full video #battery #restoration #exdebattery",
-   "views": 4978258
+   "title": "How Electrical Outlets Work 🤔",
+   "views": 79299609
   },
   {
-   "title": "They Swapped More Than SIM Trays! 😳",
-   "views": 4853749
+   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
+   "views": 78514813
   }
  ]
 }

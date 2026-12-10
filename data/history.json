@@ -3990,6 +3990,61 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-10 05:20",
+   "type": "short",
+   "title": "Why Satellites Overheat in Minus 270 Degree Space #shorts",
+   "topic": "Why Do Satellites Overheat in Freezing Space? - Space is minus 270 degrees Celsius, but without air to carry heat away, satellites act like giant thermos bottles and will cook themselves from the inside.",
+   "style": "Explainer: one big question, answered step by step with a surprise at the end",
+   "youtube_id": "nn-gJ9F0XqI",
+   "voice": "Charon",
+   "seconds": 35.6,
+   "scene_times": [
+    [
+     0.0,
+     "Space is minus 270 degrees, yet satellites cook themselves."
+    ],
+    [
+     6.0,
+     "Without air in orbit, heat cannot blow away."
+    ],
+    [
+     9.5,
+     "Every spacecraft essentially becomes an ultra-efficient thermos."
+    ],
+    [
+     14.2,
+     "Standard fans fail because trapped heat has nowhere to go."
+    ],
+    [
+     18.1,
+     "Instead, liquid ammonia loops pump thermal energy out to radiators."
+    ],
+    [
+     24.3,
+     "These specialized panels beam infrared light out into the void."
+    ],
+    [
+     28.6,
+     "If orbital physics surprises you, Tomorrowly unpacks the tech surviving space."
+    ]
+   ],
+   "format": "big question",
+   "why": "Recent cosmic explainers on space survival mechanisms command tens of millions of views (such as KnowYourUniverse's 58M Short on floating in space), while channel data confirms space physics drives Tomorrowly's highest retention (exceeding 150%). The idea that the freezing void of space actually causes overheating immediately challenges common sense and forces the viewer to watch to understand the physics.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.15,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.14,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4863,6 +4918,13 @@
   "pixabay-v-279935",
   "pixabay-v-223165",
   "pixabay-v-29342",
-  "pixabay-v-192937"
+  "pixabay-v-192937",
+  "pixabay-v-4",
+  "nasa-v-GSFC_20171031_Landsat_m12754_pushbroom",
+  "pixabay-v-238",
+  "nasa-v-KSC-20251023-MH-CNV01-0001-Sentinel_6B_MLI_Operations_Astrotech_VSFB-M17398",
+  "pixabay-v-323788",
+  "pixabay-v-323792",
+  "pixabay-v-52922"
  ]
 }
