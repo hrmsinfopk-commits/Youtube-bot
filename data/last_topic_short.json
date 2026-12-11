@@ -1,88 +1,96 @@
 {
- "topic": "How Do Telescopes See Back in Time?",
- "angle": "We are looking at starlight that left distant galaxies millions of years ago, meaning every time we gaze into the night sky, we are literally viewing history rather than the present.",
- "why": "Space and cosmic science topics consistently outperform all other formats on our channel, with prior space shorts driving massive view counts and high retention. This question triggers an innate sense of wonder by presenting a mind-bending cosmic contradiction that is grounded in the established, easily visualizable physics of light speed.",
+ "topic": "Could a Quantum Computer Crack Bitcoin in 21 Seconds?",
+ "angle": "Google researchers calculated that 13 quantum computers could break a Bitcoin private key in 21 seconds—fast enough to hijack a transaction in the 10-minute mempool window—revealing the real physics race between quantum scale and cryptographic upgrades.",
+ "why": "Quantum cybersecurity threats consistently drive millions of views (such as CBC's recent 2.5M-view quantum threat explainer), and Google's fresh paper provides a concrete, viral benchmark (21 seconds) that bridges futuristic physics and digital finance without repeating recent space topics.",
  "keywords": [
-  "how telescopes see back in time",
-  "speed of light space astronomy",
-  "looking into the past with telescopes",
-  "how do we see ancient stars",
-  "light years explained simply",
-  "James Webb space telescope history",
-  "how light travels through space",
-  "can we see the early universe",
-  "astronomy facts space time",
-  "why looking at stars is looking at the past",
-  "how fast does light travel",
-  "deep space imaging physics"
+  "quantum computer bitcoin",
+  "google quantum computer",
+  "can quantum computers hack bitcoin",
+  "shor's algorithm explained",
+  "quantum computing vs cryptography",
+  "bitcoin encryption cracked",
+  "future technology",
+  "quantum threat",
+  "quantum computing 2026",
+  "cryptography explained"
  ],
  "facts": [
-  "Light does not instantly teleport across the universe; it travels at a fixed, finite speed of approximately 299,792 kilometers per second.",
-  "Because of this travel speed, the light we see from the Sun left its surface about 8 minutes and 20 seconds ago.",
-  "If the Sun were to suddenly vanish right now, we on Earth would not know or feel its absence until more than 8 minutes later.",
-  "When we look at the Moon, we are seeing it as it was roughly 1.3 seconds ago.",
-  "Proxima Centauri, our closest neighboring star system, is about 4.2 light-years away from Earth.",
-  "This means the light reaching our eyes from Proxima Centauri started its journey over four years ago.",
-  "When amateur astronomers view the Andromeda Galaxy, they are capturing photons that began traveling toward Earth roughly 2.5 million years ago.",
-  "Human ancestors were walking the Earth around the exact time the light currently hitting our telescopes from Andromeda first left the galaxy.",
-  "Powerful space instruments like the James Webb Space Telescope can peer even deeper into the cosmos, capturing light from galaxies that formed over 13 billion years ago.",
-  "This allows scientists to directly observe the infant universe and watch how the very first stars and galaxies assembled.",
-  "Because light takes time to bridge vast cosmic distances, looking out into deep space is mathematically identical to looking backward in time.",
-  "If an alien civilization 65 million light-years away pointed a powerful enough telescope at Earth right now, they would see dinosaurs roaming the planet.",
-  "No matter how advanced our technology becomes, we can never see the present state of a distant star or galaxy because we are always bound by the travel time of its light.",
-  "University of North Carolina at Chapel Hill sources state that images from the Webb telescope demonstrate the massive amount of hidden details yet to be discovered.",
-  "Time Magazine reports that recent pictures captured by a new NASA space observatory provide a brilliant view of both our own galaxy and distant regions.",
-  "NASA has officially published the inaugural photographs captured by the Nancy Grace Roman Space Telescope.",
-  "Science News and NBC News covered the release of the long-awaited initial visual data from the Roman observatory.",
-  "Social media updates from NASA note that the observatory, which was sent into orbit in August, has transmitted pictures that have the potential to completely transform astronomical knowledge.",
-  "NPR highlights that the debut pictures taken by the Roman Space Telescope portray the cosmos in a completely novel way.",
-  "Tri-City Herald provided coverage regarding the inner workings of the Nancy Grace Roman observatory prior to the publication of its opening photo set.",
-  "Spaceflight Now details that the initial imagery from the Roman observatory displays unprecedented levels of clarity regarding the universe.",
-  "Central Oregon Daily describes the first public reveal of the universe through the lens of NASA's Roman Space Telescope as breathtaking."
+  "Google researchers published a study modeling how an array of quantum computers could target Bitcoin's cryptographic security.",
+  "The study calculated that 13 coordinated quantum computers could calculate a private key from an exposed public key in just 21 seconds.",
+  "The attack targets Bitcoin's elliptic curve digital signature algorithm (ECDSA, specifically the secp256k1 curve) using Shor's algorithm.",
+  "The 21-second timeframe is critical because pending Bitcoin transactions wait in a staging area called the mempool, usually for 10 to 60 minutes before being confirmed into a block.",
+  "If a quantum adversary can crack the key in 21 seconds, they could theoretically front-run the transaction by submitting a fraudulent replacement with higher fees to steal the funds.",
+  "However, this modeled attack relies on fault-tolerant, error-corrected quantum machines that do not yet exist.",
+  "Today's cutting-edge quantum processors operate with roughly 1,000 noisy, physical qubits, whereas cracking Bitcoin requires millions of physical qubits to generate thousands of stable logical qubits.",
+  "Researchers and cryptographers estimate that quantum computers of this scale are still at least 10 to 20 years away.",
+  "Bitcoin and global banking networks are already preparing post-quantum cryptographic algorithms (such as lattice-based cryptography) that quantum computers cannot easily solve.",
+  "Google published a study discussing quantum computing and Bitcoin keys.",
+  "The research paper states that a network of 13 quantum computers could potentially break a Bitcoin key in 21 seconds.",
+  "Currently, the quantum machines required to execute this attack do not actually exist.",
+  "The timing of when these necessary quantum computers might become a reality remains uncertain.",
+  "A recent Google report helped reduce market anxieties regarding quantum computing threats.",
+  "Cryptocurrency stocks experienced a price increase following the release of the Google report.",
+  "Bitcoin's market price recovered to reach $50,000 after these fears were eased."
  ],
  "long_format": null,
- "format": "big question",
- "sources": [],
+ "format": "news",
+ "sources": [
+  {
+   "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRXNRTW9QN1JwdFdWcFR5N1Mzd1dPaG45SVhEb1huZ0s2ZzVYSWZOdEp4ZGIyWHFIOEhyMnBLdF9TXzkwTXhoay1YUHFLekowS0xyYW1OZG1kNUIzVlpZZkhpMWY0WFltM2xOZm80S2Jqb1NDemV2NGdSVk5RLXJXcnZzT1dZVkxkTElXck5YZDV2cG1nSlMxQXdMZTVDajB3TGhMaGtjSnRIRC1sVmMzcnNWLTZla01FQXhwSi03OWpEVWsyRmxCdDU0RzVDZzFvX1BZR2J4eFpVYWJlZGdPaHc0Z0gtSi1CWlFqSFpmQ3Ixc3M2SGRnZ2Y0SnQ1VnR5MjB2SWRvN18?oc=5"
+  },
+  {
+   "title": "Google researchers model 21-second BTC key attack with quantum computers not yet built",
+   "source": "CoinDesk",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVEUxTDlFei15bllSaU5DQ0lOWE9oN1RiQ2V1ZFJzOE5GRkZJOWlXeXhTQV9QaW5fNXgzRGVwNXIyRmZTSXE0RjgzU09BN2Y5VjFKOGh5ZjFKQnZsSGMxSmxoQXJnaHpjQ0VhYXVfMlpwUnl1MkhpRDhkS01UV1Vnd3h5dnBDWkphN1lSVXpFbUM5LVoteVVsNDZtUVkyTmxtOHQwRHctcEsxaHJUc3dxc2tpMWJ4eWhPTWVOV296ZlNxcEVmNHZWYkJNMVB2bm0tRHluQV9KZTlSVUd4?oc=5"
+  },
+  {
+   "title": "Watch Bitcoin’s Security Faces a Test From New Technology",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGtjMG9hSTRfV1R0T3cxQVllNm5DZzBqSTBPTVB0Y2d0OU9NTFpGd2liekNneHFiX3VSeXRhNFZWWFdOWnJkS0sxcEFpXzREVldVMDhLSVU0a0xwakF0a2xISFVFQ2RNQ2NvZWFXNmp6RHRkZ0YwZTBuWXVxeC1zaEdKbVJPUlZJaEZrRGFleHhsRUEzbXdIUFdYbmptNVIxdmZQVTVsQW5Tdw?oc=5"
+  }
+ ],
  "youtube_top": [
   {
-   "title": "Dave - Raindance (ft. Tems)",
-   "views": 331570107
+   "title": "I turned my keyboard into art!",
+   "views": 11834010
   },
   {
-   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 128676544
+   "title": "This is a robot you have to pay to use.",
+   "views": 10864277
   },
   {
-   "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 125490635
+   "title": "I tried to buy a PS5 PRO! 🥺❤️",
+   "views": 10837661
   },
   {
-   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 111592059
+   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
+   "views": 10440131
   },
   {
-   "title": "Why Building React Differently To Earthquakes 😳",
-   "views": 104771617
+   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
+   "views": 10065958
   },
   {
-   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
-   "views": 103703546
+   "title": "The Future of Military Technology! Aman Sharma",
+   "views": 9436919
   },
   {
-   "title": "How We Build an Alien Pool — Full Process Revealed #poolbuild #luxurypool  #satisfying #poolhacks",
-   "views": 95457578
+   "title": "CR7 VS ROBOT ☠️ #cr7 #ia #futbol #robot",
+   "views": 8627265
   },
   {
-   "title": "Build It, Go There!",
-   "views": 88349473
+   "title": "Yiheng Wang VS Robot 🤖! #harizazizan #rubik #malaysia #indonesia #yihengwang",
+   "views": 7963256
   },
   {
-   "title": "How Electrical Outlets Work 🤔",
-   "views": 79302841
+   "title": "😁 BONBON avec the Watch une Emo Robot Mo-Chain IA oled ! #short",
+   "views": 6727536
   },
   {
-   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 78530199
+   "title": "iPhone VS Keys..",
+   "views": 6078696
   }
  ]
 }

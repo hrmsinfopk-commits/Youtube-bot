@@ -4101,6 +4101,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-11 07:09",
+   "type": "short",
+   "title": "How a Quantum Computer Could Crack Bitcoin in 21 Seconds #shorts",
+   "topic": "Could a Quantum Computer Crack Bitcoin in 21 Seconds? - Google researchers calculated that 13 quantum computers could break a Bitcoin private key in 21 seconds—fast enough to hijack a transaction in the 10-minute mempool window—revealing the real physics race between quantum scale and cryptographic upgrades.",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "dswXfWe5Loo",
+   "voice": "Charon",
+   "seconds": 28.8,
+   "scene_times": [
+    [
+     0.0,
+     "Quantum computers could theoretically crack Bitcoin in twenty-one seconds."
+    ],
+    [
+     6.3,
+     "Google calculated thirteen machines could hijack pending transfers."
+    ],
+    [
+     11.5,
+     "Since transfers wait ten minutes, twenty-one seconds wins."
+    ],
+    [
+     16.7,
+     "Still, that attack demands millions of stable qubits."
+    ],
+    [
+     21.1,
+     "Today's hardware holds barely one thousand."
+    ],
+    [
+     23.5,
+     "If quantum tech intrigues you, Tomorrowly tracks the truth."
+    ]
+   ],
+   "format": "news",
+   "why": "Quantum cybersecurity threats consistently drive millions of views (such as CBC's recent 2.5M-view quantum threat explainer), and Google's fresh paper provides a concrete, viral benchmark (21 seconds) that bridges futuristic physics and digital finance without repeating recent space topics.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.13,
+    "fact_fixes": 2,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -4997,6 +5048,11 @@
   "pixabay-v-18741",
   "pixabay-v-240973",
   "nasa-v-Marshall Night Stars",
-  "pixabay-v-368458"
+  "pixabay-v-368458",
+  "pixabay-v-385110",
+  "wm-109155711",
+  "pixabay-v-43613",
+  "pixabay-v-181248",
+  "pixabay-v-9789"
  ]
 }
