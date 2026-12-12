@@ -1,96 +1,104 @@
 {
- "topic": "Could a Quantum Computer Crack Bitcoin in 21 Seconds?",
- "angle": "Google researchers calculated that 13 quantum computers could break a Bitcoin private key in 21 seconds—fast enough to hijack a transaction in the 10-minute mempool window—revealing the real physics race between quantum scale and cryptographic upgrades.",
- "why": "Quantum cybersecurity threats consistently drive millions of views (such as CBC's recent 2.5M-view quantum threat explainer), and Google's fresh paper provides a concrete, viral benchmark (21 seconds) that bridges futuristic physics and digital finance without repeating recent space topics.",
+ "topic": "How This Flying Car Turns Sideways to Fly",
+ "angle": "Explaining the bizarre physics of the Alef Model A: instead of using clumsy folding wings, the street-legal car takes off vertically and then rolls its entire mesh body 90 degrees sideways to become a biplane while a gyroscopic cabin keeps passengers level.",
+ "why": "Flying car content is exploding on YouTube Shorts with recent clips topping 3.3M and 2.7M views, driven by audience fascination with real-world personal flight. Alef Aeronautics just logged over 1,000 test flights and crossed $1 billion in pre-orders, providing a timely news peg while our physics-first breakdown sidesteps generic hype.",
  "keywords": [
-  "quantum computer bitcoin",
-  "google quantum computer",
-  "can quantum computers hack bitcoin",
-  "shor's algorithm explained",
-  "quantum computing vs cryptography",
-  "bitcoin encryption cracked",
+  "flying car",
+  "Alef Aeronautics",
+  "Alef Model A",
+  "electric flying car",
+  "eVTOL technology",
+  "future transport",
+  "flying car test flight",
+  "how flying cars work",
   "future technology",
-  "quantum threat",
-  "quantum computing 2026",
-  "cryptography explained"
+  "Alef flying car",
+  "vertical takeoff car",
+  "personal aircraft"
  ],
  "facts": [
-  "Google researchers published a study modeling how an array of quantum computers could target Bitcoin's cryptographic security.",
-  "The study calculated that 13 coordinated quantum computers could calculate a private key from an exposed public key in just 21 seconds.",
-  "The attack targets Bitcoin's elliptic curve digital signature algorithm (ECDSA, specifically the secp256k1 curve) using Shor's algorithm.",
-  "The 21-second timeframe is critical because pending Bitcoin transactions wait in a staging area called the mempool, usually for 10 to 60 minutes before being confirmed into a block.",
-  "If a quantum adversary can crack the key in 21 seconds, they could theoretically front-run the transaction by submitting a fraudulent replacement with higher fees to steal the funds.",
-  "However, this modeled attack relies on fault-tolerant, error-corrected quantum machines that do not yet exist.",
-  "Today's cutting-edge quantum processors operate with roughly 1,000 noisy, physical qubits, whereas cracking Bitcoin requires millions of physical qubits to generate thousands of stable logical qubits.",
-  "Researchers and cryptographers estimate that quantum computers of this scale are still at least 10 to 20 years away.",
-  "Bitcoin and global banking networks are already preparing post-quantum cryptographic algorithms (such as lattice-based cryptography) that quantum computers cannot easily solve.",
-  "Google published a study discussing quantum computing and Bitcoin keys.",
-  "The research paper states that a network of 13 quantum computers could potentially break a Bitcoin key in 21 seconds.",
-  "Currently, the quantum machines required to execute this attack do not actually exist.",
-  "The timing of when these necessary quantum computers might become a reality remains uncertain.",
-  "A recent Google report helped reduce market anxieties regarding quantum computing threats.",
-  "Cryptocurrency stocks experienced a price increase following the release of the Google report.",
-  "Bitcoin's market price recovered to reach $50,000 after these fears were eased."
+  "Alef Aeronautics is a California startup developing a 100% electric, street-legal flying car called the Model A.",
+  "The company announced it has logged over 1,000 test flights and amassed over $1 billion in commercial pre-orders.",
+  "Most flying car designs fail commercially because folding wings make them too wide for normal lanes and too heavy for efficient flight.",
+  "The Model A looks like a conventional passenger coupe on the outside, fitting into standard parking spaces and driving on public roads.",
+  "Instead of solid metal panels, the exterior shell is made from an ultralight carbon-fiber mesh skeleton.",
+  "Hidden directly inside the vehicle's body are eight distributed electric propeller fans positioned beneath the mesh.",
+  "For liftoff, the eight internal propellers blow air downward through the porous mesh body, allowing the car to take off vertically without a runway.",
+  "Once at altitude, the vehicle performs a radical 90-degree roll: the entire car body turns completely on its side.",
+  "In this sideways orientation, the driver's side and passenger side panels transform into the top and bottom wings of a biplane.",
+  "Air passes through the mesh body, generating aerodynamic lift that allows the vehicle to cruise horizontally at higher speeds and lower energy consumption.",
+  "To keep passengers from flipping sideways, the two-person cabin is suspended on an internal two-axis gimbal that rotates independently to remain upright.",
+  "On the ground, it functions as a low-speed neighborhood electric vehicle capped around 25 to 35 mph, while claimed air range reaches up to 110 miles.",
+  "The Model A previously received a Special Airworthiness Certificate from the FAA for flight testing purposes.",
+  "Safety systems claimed by the CEO include redundant powertrain computing (up to octupole redundancy for critical components), glide capability, and a full-vehicle ballistic parachute.",
+  "The publication BGR released a review of a device called the HoverAir Versa.",
+  "The HoverAir Versa is described as a dual-purpose filming apparatus.",
+  "The outlet claims that the device demonstrates exceptional capability."
  ],
  "long_format": null,
  "format": "news",
  "sources": [
   {
-   "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
+   "title": "Flying Car Startup Trolls Tesla After 1,000 Flights [2026]",
+   "source": "shattered.io",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5kbWhIdzJSOWk2LU9qVXBQMG5wM3RyR3VZYTBIaWw1Q3o3YWpJSXhvMmJQOEl5bGdqRE5TYmdFeFVkWDlzblNoQ0pmZlRnXzBfdEhPa0hqZlBQWndEcVk1eTJPWWJvSmdmbGYxUmNJc1NZMUpZMXdIQzYwWQ?oc=5"
+  },
+  {
+   "title": "Alef Aeronautics CEO breaks down the safety tech inside his flying car",
    "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRXNRTW9QN1JwdFdWcFR5N1Mzd1dPaG45SVhEb1huZ0s2ZzVYSWZOdEp4ZGIyWHFIOEhyMnBLdF9TXzkwTXhoay1YUHFLekowS0xyYW1OZG1kNUIzVlpZZkhpMWY0WFltM2xOZm80S2Jqb1NDemV2NGdSVk5RLXJXcnZzT1dZVkxkTElXck5YZDV2cG1nSlMxQXdMZTVDajB3TGhMaGtjSnRIRC1sVmMzcnNWLTZla01FQXhwSi03OWpEVWsyRmxCdDU0RzVDZzFvX1BZR2J4eFpVYWJlZGdPaHc0Z0gtSi1CWlFqSFpmQ3Ixc3M2SGRnZ2Y0SnQ1VnR5MjB2SWRvN18?oc=5"
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOT2dGa21QMVlMUlVWdS1HMlU2TU9DYkZDcEhjamlQaUs5UTBhZ3ltTmtDNnBYN0VHRVlIQkZKSnF6NmNTX2VuZlFZc0gtOTNBWDExZGI5SnRpOUxxYnNiUlB3eGo1M2k1NEFOcGY1a0lSM2YyN3JwR3EyOVRvVG9ON3gtTFBYQQ?oc=5"
   },
   {
-   "title": "Google researchers model 21-second BTC key attack with quantum computers not yet built",
-   "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVEUxTDlFei15bllSaU5DQ0lOWE9oN1RiQ2V1ZFJzOE5GRkZJOWlXeXhTQV9QaW5fNXgzRGVwNXIyRmZTSXE0RjgzU09BN2Y5VjFKOGh5ZjFKQnZsSGMxSmxoQXJnaHpjQ0VhYXVfMlpwUnl1MkhpRDhkS01UV1Vnd3h5dnBDWkphN1lSVXpFbUM5LVoteVVsNDZtUVkyTmxtOHQwRHctcEsxaHJUc3dxc2tpMWJ4eWhPTWVOV296ZlNxcEVmNHZWYkJNMVB2bm0tRHluQV9KZTlSVUd4?oc=5"
+   "title": "Alef Aeronautics CEO Cites Over $1 Billion in Flying Car Pre-Orders, Stresses Safety",
+   "source": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TXzVwa1dXcUNQWkxWeExzZk85RUNvOUwtbnpIRmUtQndiRjlJaEEtQ2ZUanFfUmJoM25zTFVJREl5NjFIYXRheUpCVkZvaVBQMHlvYUpuRTI1cTlMdlphZy1ONVBzSkVSai0weHB0bFVjaXM?oc=5"
   },
   {
-   "title": "Watch Bitcoin’s Security Faces a Test From New Technology",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGtjMG9hSTRfV1R0T3cxQVllNm5DZzBqSTBPTVB0Y2d0OU9NTFpGd2liekNneHFiX3VSeXRhNFZWWFdOWnJkS0sxcEFpXzREVldVMDhLSVU0a0xwakF0a2xISFVFQ2RNQ2NvZWFXNmp6RHRkZ0YwZTBuWXVxeC1zaEdKbVJPUlZJaEZrRGFleHhsRUEzbXdIUFdYbmptNVIxdmZQVTVsQW5Tdw?oc=5"
+   "title": "Flying car CEO touts $1B in pre-orders and weighs in on Tesla’s Roadster",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbFprSndGRFNVMjc2Tkx4NlNBZnRDVUJYZm0wbHBzSS1CbWFJTFljdGdoRmY4SUQxb25BR0FCQjJ6V0xfam1wc1FHSGVTYmRXSGZWU2tkQ2FfTGpMeVpXc2hvWmozSHpCazRJQ0JLVFJJWUtHY2FaXzZpSjdLaDA2VVZXMWZPd0k0dlctenp2QXVJdy1rZjdEOGFQbFBSX1960gGmAUFVX3lxTE9xVWNQUjVVQzNuUmJiMGZORC1MV3FWNHM4OFl2Zzh1UDl3OHM4VmI2WTl6MURGY1c2WTRseEJsckE1TEZER0tnOEozUXdjdXpnVVJHV3hIZ184NndyN05UMTd3WnEyRE9KOTM4dm9UaDh0bUxpVlV1N25odk5mdkpOcDhiWkVwTzAyd2txdFV5Q2t6aFRYR1VjZ3hSZFY3X25GT3BNenc?oc=5"
   }
  ],
  "youtube_top": [
   {
-   "title": "I turned my keyboard into art!",
-   "views": 11834010
-  },
-  {
-   "title": "This is a robot you have to pay to use.",
-   "views": 10864277
-  },
-  {
-   "title": "I tried to buy a PS5 PRO! 🥺❤️",
-   "views": 10837661
-  },
-  {
-   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
-   "views": 10440131
-  },
-  {
-   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
-   "views": 10065958
+   "title": "iShowSpeed LIVES OUT Real Steel With A Copycat Robot In Shenzhen!",
+   "views": 13236671
   },
   {
    "title": "The Future of Military Technology! Aman Sharma",
-   "views": 9436919
+   "views": 12571182
   },
   {
-   "title": "CR7 VS ROBOT ☠️ #cr7 #ia #futbol #robot",
-   "views": 8627265
+   "title": "I turned my keyboard into art!",
+   "views": 12210706
   },
   {
    "title": "Yiheng Wang VS Robot 🤖! #harizazizan #rubik #malaysia #indonesia #yihengwang",
-   "views": 7963256
+   "views": 11551929
+  },
+  {
+   "title": "I tried to buy a PS5 PRO! 🥺❤️",
+   "views": 10943884
+  },
+  {
+   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
+   "views": 10593349
+  },
+  {
+   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
+   "views": 10258953
+  },
+  {
+   "title": "I CHALLENGED A ROBOT TO A JUMPING CONTEST",
+   "views": 9964251
   },
   {
    "title": "😁 BONBON avec the Watch une Emo Robot Mo-Chain IA oled ! #short",
-   "views": 6727536
+   "views": 7861117
   },
   {
-   "title": "iPhone VS Keys..",
-   "views": 6078696
+   "title": "HUMAN OUTSMARTS ROBOT 😳🤖",
+   "views": 7146797
   }
  ]
 }

@@ -1,4 +1,48 @@
-[10:00:06] Channel: Tomorrowly (future, mode=facts)
-/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now = datetime.datetime.utcnow()
-[10:00:06] Back-up run: today's short is already up (How a Quantum Computer Could Crack Bitcoin in 21 Seconds #shorts) - nothing to do
+[06:59:56] Channel: Tomorrowly (future, mode=facts)
+[06:59:56] Format today: news
+[07:00:07] News headlines collected: 173
+[07:00:10] YouTube videos analysed: 79
+[07:00:52] Gemini OK (gemini-3.8-flash)
+[07:00:52] Topic 'How James Webb Found the First Moons Outside Our Solar System' repeats recent video 'How NASA's New Space Telescope Masks the Glare of Alien Stars - A visu' - choosing again
+[07:02:00] Gemini OK (gemini-3.8-flash)
+[07:02:18] Gemini OK (gemini-3.8-flash)
+[07:02:18] Trend topic: How This Flying Car Turns Sideways to Fly | why: Flying car content is exploding on YouTube Shorts with recent clips topping 3.3M and 2.7M views, driven by audience fascination with real-world personal flight. Alef Aeronautics just logged over 1,000 test flights and crossed $1 billion in pre-orders, providing a timely news peg while our physics-first breakdown sidesteps generic hype.
+[07:02:18] Short length for 'news': 22 s
+[07:03:29] Gemini OK (gemini-3.8-flash)
+[07:03:29] Script length: 47 words
+[07:03:29] Uniqueness: 98% unique vs previous scripts
+[07:03:29] Script ready: Why Alef's Electric Flying Car Flips Sideways to Fly (6 scenes)
+[07:03:29] Chapters: The Hook | Past Designs | Vertical Lift | The Sideways Transformation | The Cabin | Sign-off
+[07:03:43] Gemini OK (gemini-3.8-flash)
+[07:03:43] Gate fact fix [4]: The claim of 'four hours of saved driving' is invented and unsupported by the fact sheet, which stat
+[07:03:43] Gate (script): {"graphics": 1, "own_share": 0.13, "fact_fixes": 1, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[07:03:43] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[07:04:15] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[07:04:17] Captions aligned to the voice (50 words)
+[07:04:20] Captions aligned to the voice (50 words)
+[07:04:20] Graphics theme: blueprint
+[07:04:23] Own graphics: 1
+[07:04:29] Picture editor: 52/58 previews loaded
+[07:05:01] Gemini OK (gemini-3.8-flash)
+[07:05:26] Gemini OK (gemini-3.8-flash)
+[07:05:26] Footage check: kept 4 fitting clips, 3 scenes had nothing fitting
+[07:05:26] Second footage search for 3 scenes
+[07:05:27] Picture editor: 27/27 previews loaded
+[07:06:33] Gemini OK (gemini-3.8-flash)
+[07:06:33] Footage check: kept 0 fitting clips, 3 scenes had nothing fitting
+[07:06:33] Download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common
+[07:06:33] Download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common
+[07:06:33] Download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common
+[07:06:57] Download failed: file too big (1411 MB)
+[07:06:57] Download failed: file too big (74 MB)
+[07:06:57] Scene 0: no footage of its own - using scene 1's footage
+[07:06:57] Footage ready for 6 scenes
+[07:06:57] Gate (visuals): fit 67%, concept 17%, fallback 2
+[07:06:59] Freesound CC0 sound 'electric motor': Electric Train Motor Idle - Loop (Queensland Rail InterCity Express).wav (id 700034)
+[07:07:01] Freesound CC0 sound 'whoosh': Ukulele Whoosh 3.wav (id 391449)
+[07:07:06] 9 clips rendered
+[07:07:06] Final render started
+[07:07:21] Freesound CC0 music: Orchestral Score 2 - Mastered NO Stereo Imaging.wav (id 621292)
+[07:07:34] Video ready: 20261212_0707_future_short.mp4 (23.8s)
+[07:07:35] Upload 72%
+[07:07:36] Uploaded: https://youtu.be/TD_c_lKHuRo

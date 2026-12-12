@@ -4152,6 +4152,60 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-12 07:07",
+   "type": "short",
+   "title": "Why Alef's Electric Flying Car Flips Sideways to Fly #shorts",
+   "topic": "How This Flying Car Turns Sideways to Fly - Explaining the bizarre physics of the Alef Model A: instead of using clumsy folding wings, the street-legal car takes off vertically and then rolls its entire mesh body 90 degrees sideways to become a biplane while a gyroscopic cabin keeps passengers level.",
+   "style": "Before vs now: how this used to work vs what just changed",
+   "youtube_id": "TD_c_lKHuRo",
+   "voice": "Charon",
+   "seconds": 23.8,
+   "scene_times": [
+    [
+     0.0,
+     "Alef’s electric car lifts vertically, then flips sideways."
+    ],
+    [
+     4.5,
+     "Old flying cars carried clumsy folding wings."
+    ],
+    [
+     7.8,
+     "Eight hidden fans blow through carbon mesh."
+    ],
+    [
+     11.3,
+     "Midair, it rolls into biplane wings."
+    ],
+    [
+     14.4,
+     "An internal gimbal keeps you upright across its 110-mile flight range."
+    ],
+    [
+     19.4,
+     "If radical flight excites you, Tomorrowly tracks what’s next."
+    ]
+   ],
+   "format": "news",
+   "why": "Flying car content is exploding on YouTube Shorts with recent clips topping 3.3M and 2.7M views, driven by audience fascination with real-world personal flight. Alef Aeronautics just logged over 1,000 test flights and crossed $1 billion in pre-orders, providing a timely news peg while our physics-first breakdown sidesteps generic hype.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.13,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 0.67,
+    "concept_share": 0.17,
+    "fallback_scenes": 2,
+    "warnings": [
+     "only 67% of scenes have fitting pictures"
+    ]
+   }
   }
  ],
  "used_media": [
@@ -5053,6 +5107,11 @@
   "wm-109155711",
   "pixabay-v-43613",
   "pixabay-v-181248",
-  "pixabay-v-9789"
+  "pixabay-v-9789",
+  "pixabay-v-133077",
+  "pixabay-v-116679",
+  "pixabay-v-81665",
+  "pixabay-v-276161",
+  "pixabay-v-51821"
  ]
 }
