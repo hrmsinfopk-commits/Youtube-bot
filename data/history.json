@@ -4206,6 +4206,148 @@
      "only 67% of scenes have fitting pictures"
     ]
    }
+  },
+  {
+   "date": "2026-12-13 05:24",
+   "type": "long",
+   "title": "Did James Webb Spot the First Moons Outside Our Solar System?",
+   "topic": "How James Webb Found the First Moons Outside Our Solar System - Explaining the physics of how James Webb overcame the 'impossible' detection barrier to spot tiny moons orbiting distant exoplanets, and why these alien moons may be far more likely to harbor life than the planets they orbit.",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "youtube_id": "zslPTbApMeY",
+   "voice": "Charon",
+   "seconds": 227.0,
+   "scene_times": [
+    [
+     0.0,
+     "What if the first alien life we find isn't on a distant planet, but on a moon orbiting rig"
+    ],
+    [
+     7.9,
+     "Across 5,500 confirmed exoplanets, we have never verified a single exomoon—raising the cen"
+    ],
+    [
+     23.8,
+     "Spotting an exomoon is an engineering nightmare because a tiny moon's transit silhouette i"
+    ],
+    [
+     33.9,
+     "Kepler and Hubble previously chased hints like Kepler-1625b-I, but noisy sensor data spark"
+    ],
+    [
+     44.8,
+     "To grasp this scale, a giant exoplanet dims its star by 1 percent, while a companion moon "
+    ],
+    [
+     56.0,
+     "That is like spotting a mosquito drifting across a high-beam headlight five miles away—so "
+    ],
+    [
+     67.5,
+     "Webb beat the barrier by operating 1 million miles from Earth, deep in the frozen vacuum o"
+    ],
+    [
+     76.3,
+     "Its ultra-cold NIRSpec and MIRI instruments monitor infrared light drops with unprecedente"
+    ],
+    [
+     88.9,
+     "The physics relies on Transit Timing Variations: while a solo planet crosses its star on a"
+    ],
+    [
+     101.6,
+     "By timing those split-second gravitational delays, Webb detected an invisible companion pu"
+    ],
+    [
+     112.9,
+     "Deep in the stellar nursery of Orion's Sword, Webb's data unveiled 3 candidate exomoons th"
+    ],
+    [
+     122.3,
+     "These are not tiny rocky balls like our Moon; scientific reports describe them as bizarre "
+    ],
+    [
+     132.8,
+     "Located in an active star-forming hub, these candidate objects appear to be newborn moons,"
+    ],
+    [
+     143.9,
+     "Finding puffy moon candidates this immense rewires planetary models, but could such exotic"
+    ],
+    [
+     154.4,
+     "Before celebrating, here is the honest catch: these 3 detections remain unverified candida"
+    ],
+    [
+     164.3,
+     "Even with Webb's infrared precision, 1 false signal from stellar flares or sunspots can mi"
+    ],
+    [
+     174.1,
+     "Yet if confirmed, the astrobiology payoff is revolutionary, because countless gas giants o"
+    ],
+    [
+     186.1,
+     "Our own solar system harbors multiple ocean moons, including Europa, Enceladus, and Titan,"
+    ],
+    [
+     198.1,
+     "On our hype meter, we rate this discovery a 6 out of 10: Webb showed how transit timing mi"
+    ],
+    [
+     211.7,
+     "Will this alter your daily life tomorrow? Not yet, but proving moons exist outside our sol"
+    ]
+   ],
+   "format": "news",
+   "why": "Space telescope breakthroughs command massive YouTube interest right now, with recent NASA telescope deep-dives generating 1.3M to 3.5M views, perfectly matching our channel's strongest performing niche. This fresh discovery provides a genuine cosmic first without the market saturation of routine rocket launches.",
+   "facts": [
+    "Astronomers analyzing new data from the James Webb Space Telescope have identified candidate exomoons orbiting worlds beyond our solar system.",
+    "While humanity has confirmed more than 5,500 exoplanets across the Milky Way, not a single exomoon had been definitively verified before this detection.",
+    "Spotting an exomoon is extraordinarily difficult because moons are much smaller than planets and their faint transit signals are overwhelmed by the host star's glare.",
+    "JWST utilizes ultra-sensitive infrared instruments, including NIRSpec and MIRI, capable of measuring minuscule dips in light when an object crosses in front of a star.",
+    "Telescopes detect exomoons using Transit Timing Variations (TTVs), tracking gravitational wobbles that tug a planet slightly off its expected transit schedule.",
+    "In our own solar system, moons like Europa, Enceladus, and Titan harbor subsurface liquid oceans and organic molecules, making moons prime targets in astrobiology.",
+    "Many discovered gas giant exoplanets orbit inside their host stars' habitable zones; while gas giants lack solid surfaces, rocky moons orbiting them could sustain liquid water and life.",
+    "Earlier tentative exomoon candidates observed by Kepler and Hubble, such as Kepler-1625b-I, sparked fierce scientific debate due to noisy and marginal data.",
+    "JWST orbits roughly 1 million miles from Earth at the Second Sun-Earth Lagrange point (L2), isolating it from Earth's atmospheric distortion and thermal radiation.",
+    "Confirmed exomoon discoveries will allow astronomers to test planetary formation models and determine whether moon systems are common or rare throughout the galaxy.",
+    "It is claimed that the James Webb Space Telescope may have detected the first known moons located outside of our solar system.",
+    "Multiple reports state that there are three potential exomoon candidates identified in the observations.",
+    "The detected candidate moons are reported to be larger in size than Earth.",
+    "One report characterizes these candidate moons as having a 'puffy' physical nature.",
+    "The potential moons were reportedly observed in the celestial area known as the Sword of Orion.",
+    "A report describes the findings as evidence of newly formed or 'newborn' moons.",
+    "The candidates are noted to be located in what is referred to as Orion's 'jewel'.",
+    "Scientific reporting characterizes the three candidates as unusual or 'weird'.",
+    "NASA is credited as potentially being responsible for the discovery of these moons.",
+    "One source asserts that the telescope discovered moons orbiting a planet outside our solar system."
+   ],
+   "keywords": [
+    "James Webb Space Telescope",
+    "JWST discovery",
+    "exomoon discovery",
+    "first alien moon",
+    "JWST exoplanet",
+    "space news 2026",
+    "NASA deep space",
+    "habitable exomoons",
+    "how telescopes find planets",
+    "JWST NIRSpec",
+    "astronomy breakthrough",
+    "alien life space"
+   ],
+   "gate": {
+    "graphics": 4,
+    "own_share": 0.26,
+    "own_math": true,
+    "fact_fixes": 3,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5112,6 +5254,29 @@
   "pixabay-v-116679",
   "pixabay-v-81665",
   "pixabay-v-276161",
-  "pixabay-v-51821"
+  "pixabay-v-51821",
+  "pixabay-v-106311",
+  "pixabay-v-223763",
+  "pixabay-v-222962",
+  "pixabay-v-215694",
+  "nasa-v-GSFC_20160426_SDO_m12224_SolarFlare",
+  "pixabay-v-216848",
+  "wm-73369715",
+  "pixabay-v-9618",
+  "pixabay-v-100718",
+  "nasa-v-Mission_Overview_MASTER-h264",
+  "pixabay-v-120381",
+  "pixabay-v-308739",
+  "pixabay-v-151907",
+  "pixabay-v-30326",
+  "pixabay-v-217932",
+  "pixabay-v-154779",
+  "pixabay-v-8731",
+  "pixabay-v-14",
+  "pixabay-v-290111",
+  "pixabay-v-147239",
+  "pixabay-v-216036",
+  "pixabay-v-197850",
+  "pixabay-v-132365"
  ]
 }

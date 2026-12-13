@@ -1,98 +1,75 @@
-[21:13:06] Channel: Tomorrowly (future, mode=facts)
-[21:13:06] Format today: big question
-[21:13:10] YouTube videos analysed: 61
-[21:14:39] Gemini OK (gemini-3.8-flash)
-[21:14:39] Topic 'How Do Giant Cargo Ships Never Tip Over?' repeats recent video 'How Do Bridges Never Rust in Saltwater? - A massive steel structure si' - choosing again
-[21:16:03] Gemini OK (gemini-3.8-flash)
-[21:16:03] Topic 'Why Airplane Tires Don't Explode When Landing' repeats recent video 'How Aircraft Carriers Stop a 30-Ton Jet in 2 Seconds - A supersonic je' - choosing again
-[21:17:11] Gemini OK (gemini-3.8-flash)
-[21:17:11] Trend topic: Why Don't Bullet Trains Create Sonic Booms in Tunnels? | why: Engineering explainers on high-speed transport and aerodynamics consistently pull massive audiences, like subsea tunnel animations scoring over 22 million views and aerodynamic flight physics surpassing 70 million. The paradox of a train moving fast enough to trigger miniature atmospheric explosions inside everyday commuter tunnels hooks curious viewers worldwide.
-[21:19:18] Gemini OK (gemini-3.8-flash)
-[21:19:18] Script length: 607 words
-[21:19:18] Uniqueness: 100% unique vs previous scripts
-[21:20:39] Gemini OK (gemini-3.8-flash)
-[21:20:39] Script ready: Why Bullet Trains Don't Make Sonic Booms in Narrow Tunnels (23 scenes)
-[21:20:39] Chapters: The Piston Trap | The 400-Meter Alarm | The Kingfisher Solution | The Remaining Limits
-[21:21:34] Gemini OK (gemini-3.8-flash)
-[21:22:56] Gemini OK (gemini-3.8-flash)
-[21:22:56] Gate title fix: The phenomenon caused by high-speed trains entering tunnels is a tunnel boom rather than a sonic boo | Why Bullet Trains Don't Make Sonic Booms in Narrow Tunnels -> Why Bullet Trains Don't Make Tunnel Booms in Narrow Tunnels
-[21:22:56] Gate thumbnail_text fix: SONIC BOOM TRAP? -> TUNNEL BOOM TRAP?
-[21:22:56] Gate thumbnail_text_alt fix: HOW IT STAYS SILENT -> HOW IT STOPS BOOMS
-[21:22:56] Gate fact fix [1]: The phrase 'total silence' is an absolute exaggeration; bullet trains are not completely silent, as 
-[21:22:56] Gate fact fix [8]: The absolute word 'Every time' is unsupported by the fact sheet, and the fact sheet states the booms
-[21:22:56] Gate fact fix [9]: The fact sheet states environmental noise laws threatened high-speed rail expansion, not that they t
-[21:22:56] Gate fact fix [12]: The on-screen graphic uses the absolute word 'ZERO', whereas the fact sheet states the kingfisher di
-[21:22:56] Gate (script): {"graphics_added": 3, "graphics": 6, "own_share": 0.28, "own_math": true, "fact_fixes": 7, "source_overlap": 0.0, "script_ok": true, "problems": []}
-[21:22:56] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
-[21:23:17] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:23:21] Captions aligned to the voice (164 words)
-[21:23:42] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:23:45] Captions aligned to the voice (151 words)
-[21:24:09] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:24:11] Captions aligned to the voice (160 words)
-[21:24:35] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[21:24:38] Captions aligned to the voice (145 words)
-[21:25:04] Captions aligned to the voice (631 words)
-[21:25:04] Graphics theme: navy
-[21:26:58] Own graphics: 6
-[21:27:11] Picture editor: 137/140 previews loaded
-[21:28:03] Gemini OK (gemini-3.8-flash)
-[21:28:41] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:29:28] Gemini OK (gemini-flash-latest)
-[21:30:31] Gemini OK (gemini-3.8-flash)
-[21:31:13] Gemini OK (gemini-3.8-flash)
-[21:31:20] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:31:25] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[21:32:01] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:32:40] Gemini OK (gemini-flash-latest)
-[21:33:53] Gemini OK (gemini-3.8-flash)
-[21:33:53] Footage check: kept 18 fitting clips, 5 scenes had nothing fitting
-[21:33:55] Second footage search for 5 scenes
-[21:33:56] Picture editor: 40/40 previews loaded
-[21:33:56] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[21:33:57] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[21:34:26] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[21:35:13] Gemini OK (gemini-flash-latest)
-[21:35:13] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[21:35:13] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[21:35:38] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[21:35:39] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[21:36:09] Gemini OK (gemini-flash-lite-latest)
-[21:36:09] Footage check: kept 1 fitting clips, 4 scenes had nothing fitting
-[21:36:54] Image HTTP 503 (try 1)
-[21:37:08] Image HTTP 402 (try 2)
-[21:37:24] Image HTTP 402 (try 3)
-[21:37:43] Image HTTP 503 (try 1)
-[21:37:56] Image HTTP 402 (try 2)
-[21:38:12] Image HTTP 402 (try 3)
-[21:38:52] Skipping chroma-key (green screen) clip
-[21:39:12] Image HTTP 402 (try 1)
-[21:39:28] Image HTTP 402 (try 2)
-[21:40:13] Footage ready for 23 scenes
-[21:40:13] Gate (visuals): fit 100%, concept 9%, fallback 0
-[21:40:15] Freesound CC0 sound 'whoosh': Whoosh to HIT 1.wav (id 434874)
-[21:40:16] Freesound CC0 sound 'whoosh': whoosh low (id 830856)
-[21:40:18] Freesound CC0 sound 'explosion distant': hit loud.aiff (id 109741)
-[21:40:19] Freesound CC0 sound 'electric motor': Electric Train Motor Idle - Loop (New Generation Rollingstock).wav (id 647663)
-[21:40:20] Freesound CC0 sound 'whoosh': ARCHERY flyby 2.wav (id 394181)
-[21:41:27] 55 clips rendered
-[21:41:27] Final render started
-[21:43:08] Freesound CC0 music: Dark Moody Rhythmic Orchestral Ambient Music (Obsidian) (id 789404)
-[21:44:41] Video ready: 20261205_2140_future_long.mp4 (267.5s)
-[21:44:41] Thumbnails for Test & Compare: thumbnails/20261205_2140_future_long/
-[21:44:43] Upload 6%
-[21:44:43] Upload 13%
-[21:44:43] Upload 20%
-[21:44:43] Upload 26%
-[21:44:43] Upload 33%
-[21:44:44] Upload 40%
-[21:44:44] Upload 46%
-[21:44:44] Upload 53%
-[21:44:44] Upload 60%
-[21:44:44] Upload 66%
-[21:44:44] Upload 73%
-[21:44:45] Upload 80%
-[21:44:45] Upload 86%
-[21:44:45] Upload 93%
-[21:44:45] Uploaded: https://youtu.be/Jr36BpHtMLc
-[21:44:48] Thumbnail set
+[05:07:32] Channel: Tomorrowly (future, mode=facts)
+[05:07:32] Format today: news
+[05:07:42] News headlines collected: 166
+[05:07:45] YouTube videos analysed: 76
+[05:08:16] Gemini OK (gemini-3.8-flash)
+[05:08:16] Topic 'Why NASA Found a Moving Structure at the Edge of Our Solar System' repeats recent video 'How Astronomers Found an 'Invincible' Star That Survived Its Own Super' - choosing again
+[05:08:40] Gemini OK (gemini-3.8-flash)
+[05:08:48] Gemini OK (gemini-3.8-flash)
+[05:08:48] Trend topic: How James Webb Found the First Moons Outside Our Solar System | why: Space telescope breakthroughs command massive YouTube interest right now, with recent NASA telescope deep-dives generating 1.3M to 3.5M views, perfectly matching our channel's strongest performing niche. This fresh discovery provides a genuine cosmic first without the market saturation of routine rocket launches.
+[05:09:51] Gemini OK (gemini-3.8-flash)
+[05:09:51] Script length: 597 words
+[05:09:51] Uniqueness: 98% unique vs previous scripts
+[05:10:50] Gemini OK (gemini-3.8-flash)
+[05:10:50] Long script edited for flow (597 -> 485 words)
+[05:10:50] Script ready: How James Webb Detected the First Moons Outside Our Solar System (20 scenes)
+[05:10:50] Chapters: The Glare Barrier | The Infrared Wobble | The Orion Jewels | The Life Question | Verdict
+[05:12:22] Gemini OK (gemini-3.8-flash)
+[05:12:22] Gate title fix: The title asserts as fact that Webb detected the first exomoons, but these objects are unverified ca | How James Webb Detected the First Moons Outside Our Solar System -> Did James Webb Spot the First Moons Outside Our Solar System?
+[05:12:22] Gate fact fix [17]: The script states that our solar system harbors only 3 ocean moons, but the fact sheet lists these a
+[05:12:22] Gate fact fix [18]: The narration claims Webb answered the central question and proved exomoons can be detected, present
+[05:12:22] Gate (script): {"graphics": 4, "own_share": 0.26, "own_math": true, "fact_fixes": 3, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[05:12:22] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[05:12:43] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[05:12:47] Captions aligned to the voice (145 words)
+[05:13:09] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[05:13:11] Captions aligned to the voice (144 words)
+[05:13:34] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[05:13:36] Captions aligned to the voice (142 words)
+[05:13:47] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[05:13:48] Captions aligned to the voice (68 words)
+[05:14:09] Captions aligned to the voice (503 words)
+[05:14:09] Graphics theme: footage
+[05:14:49] Own graphics: 4
+[05:15:26] Picture editor: 192/201 previews loaded
+[05:15:49] Gemini OK (gemini-3.8-flash)
+[05:16:07] Gemini OK (gemini-3.8-flash)
+[05:16:32] Gemini OK (gemini-3.8-flash)
+[05:16:46] Gemini OK (gemini-3.8-flash)
+[05:17:05] Gemini OK (gemini-3.8-flash)
+[05:17:28] Gemini OK (gemini-3.8-flash)
+[05:17:35] Gemini OK (gemini-3.8-flash)
+[05:17:35] Footage check: kept 18 fitting clips, 6 scenes had nothing fitting
+[05:17:43] Second footage search for 6 scenes
+[05:17:44] Picture editor: 64/67 previews loaded
+[05:18:16] Gemini OK (gemini-3.8-flash)
+[05:18:35] Gemini OK (gemini-3.8-flash)
+[05:19:00] Gemini OK (gemini-3.8-flash)
+[05:19:00] Footage check: kept 7 fitting clips, 1 scenes had nothing fitting
+[05:19:30] Download failed: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/51413202793_17b718f050_b.jp
+[05:19:30] Download failed: 403 Client Error: Forbidden for url: https://live.staticflickr.com/6005/5961539163_cf8ea52753_b.jpg
+[05:19:56] Image HTTP 503 (try 1)
+[05:20:11] Image HTTP 402 (try 2)
+[05:20:27] Image HTTP 402 (try 3)
+[05:20:56] Footage ready for 20 scenes
+[05:21:33] Gate (visuals): fit 100%, concept 0%, fallback 0
+[05:21:36] Freesound CC0 sound 'digital beep': beepD.mp3 (id 237712)
+[05:21:37] Freesound CC0 sound 'computer beep': beepD.mp3 (id 237712)
+[05:21:38] Freesound CC0 sound 'whoosh': ESE - WHOOSH - EPIC - Sword Smith.wav (id 475893)
+[05:21:40] Freesound CC0 sound 'low bass hit': Sub Drop Smooth.wav (id 428073)
+[05:21:41] Freesound CC0 sound 'subtle chime': Starry_UI_Click_63 (id 876010)
+[05:22:22] 48 clips rendered
+[05:22:22] Final render started
+[05:23:23] Freesound CC0 music: Orchestral Score 1 - Mastered WITH Stereo Imaging.wav (id 621289)
+[05:24:35] Video ready: 20261213_0521_future_long.mp4 (227.0s)
+[05:24:35] Thumbnails for Test & Compare: thumbnails/20261213_0521_future_long/
+[05:24:37] Upload 11%
+[05:24:37] Upload 23%
+[05:24:37] Upload 34%
+[05:24:38] Upload 46%
+[05:24:38] Upload 58%
+[05:24:38] Upload 69%
+[05:24:38] Upload 81%
+[05:24:38] Upload 93%
+[05:24:39] Uploaded: https://youtu.be/zslPTbApMeY
+[05:24:40] Thumbnail set

@@ -1,84 +1,92 @@
 {
- "topic": "Why Don't Bullet Trains Create Sonic Booms in Tunnels?",
- "angle": "Slamming a 320 km/h train into a narrow concrete tube turns it into a giant piston that should produce an ear-shattering atmospheric explosion, yet it slips through in total silence.",
- "why": "Engineering explainers on high-speed transport and aerodynamics consistently pull massive audiences, like subsea tunnel animations scoring over 22 million views and aerodynamic flight physics surpassing 70 million. The paradox of a train moving fast enough to trigger miniature atmospheric explosions inside everyday commuter tunnels hooks curious viewers worldwide.",
+ "topic": "How James Webb Found the First Moons Outside Our Solar System",
+ "angle": "Explaining the physics of how James Webb overcame the 'impossible' detection barrier to spot tiny moons orbiting distant exoplanets, and why these alien moons may be far more likely to harbor life than the planets they orbit.",
+ "why": "Space telescope breakthroughs command massive YouTube interest right now, with recent NASA telescope deep-dives generating 1.3M to 3.5M views, perfectly matching our channel's strongest performing niche. This fresh discovery provides a genuine cosmic first without the market saturation of routine rocket launches.",
  "keywords": [
-  "why bullet trains don't make sonic booms",
-  "bullet train tunnel boom explained",
-  "how do bullet trains enter tunnels",
-  "shinkansen kingfisher beak engineering",
-  "bullet train piston effect physics",
-  "why do bullet trains have long noses",
-  "how high speed trains survive tunnels",
-  "tunnel micro pressure wave",
-  "bullet train aerodynamics explained",
-  "shinkansen tunnel sonic boom",
-  "how bullet trains travel so fast",
-  "bullet train biomimicry engineering"
+  "James Webb Space Telescope",
+  "JWST discovery",
+  "exomoon discovery",
+  "first alien moon",
+  "JWST exoplanet",
+  "space news 2026",
+  "NASA deep space",
+  "habitable exomoons",
+  "how telescopes find planets",
+  "JWST NIRSpec",
+  "astronomy breakthrough",
+  "alien life space"
  ],
  "facts": [
-  "When a high-speed train travels in open air, air molecules easily push aside above and around the train body.",
-  "When a train enters a narrow tunnel at over 250 km/h, the enclosed concrete walls prevent air from escaping sideways.",
-  "This creates the 'piston effect', where the front of the train compresses the air column ahead of it like a syringe plunger.",
-  "This trapped compressed air forms a steep shockwave called a 'micro-pressure wave' that races ahead of the train at the speed of sound, roughly 1,225 km/h.",
-  "When the compression wave exits the opposite tunnel portal, it suddenly expands outward into the open atmosphere, generating a low-frequency atmospheric explosion known as a 'tunnel boom'.",
-  "In the 1990s, Japan's high-speed Shinkansen trains running at 270 km/h were producing tunnel booms loud enough to shatter residential windows and wake residents 400 meters away.",
-  "Japanese environmental laws capped railway noise at 70 to 75 decibels in residential areas, threatening to halt high-speed rail expansion.",
-  "General manager and engineer Eiji Nakatsu, an avid birdwatcher, realized that the kingfisher bird dives from low-resistance air into high-density water at high speed with almost no splash.",
-  "The kingfisher's beak has a smooth, conical cross-section that parts water with an even, continuous pressure gradient rather than an abrupt blunt force.",
-  "Engineers redesigned the Shinkansen 500-series nose into a 15-meter-long aerodynamic wedge directly modeled on the kingfisher's beak geometry.",
-  "The elongated beak-shaped nose allowed the train to slice into the tunnel's stationary air mass gradually, reducing air resistance by 30% and eliminating the abrupt pressure spike.",
-  "The redesigned nose design reduced peak atmospheric pressure waves exiting tunnels by approximately 30%, making tunnel booms virtually imperceptible to surrounding towns.",
-  "The aerodynamic overhaul simultaneously reduced electricity consumption by 15% while allowing trains to boost top operational speeds from 270 km/h to 300 km/h.",
-  "High-speed trains also suffer extreme aerodynamic drag and noise from the pantograph—the overhead electric contact arm.",
-  "Engineers tackled pantograph noise by mimicking owl plumage, adding serrated vortex generators to the pantograph struts to break large turbulent sound vortices into silent micro-currents.",
-  "Civil engineers also modify the tunnels themselves by adding flared portal hoods with side vents and overhead slits at tunnel entrances.",
-  "These entrance slits allow trapped air to bleed out gradually during the first few seconds of entry, dampening the piston compression wave before it travels down the tube.",
-  "High-speed passenger cabins are hermetically sealed and equipped with active pressure valves to prevent passenger eardrums from painfully popping due to rapid cabin pressure differentials."
+  "Astronomers analyzing new data from the James Webb Space Telescope have identified candidate exomoons orbiting worlds beyond our solar system.",
+  "While humanity has confirmed more than 5,500 exoplanets across the Milky Way, not a single exomoon had been definitively verified before this detection.",
+  "Spotting an exomoon is extraordinarily difficult because moons are much smaller than planets and their faint transit signals are overwhelmed by the host star's glare.",
+  "JWST utilizes ultra-sensitive infrared instruments, including NIRSpec and MIRI, capable of measuring minuscule dips in light when an object crosses in front of a star.",
+  "Telescopes detect exomoons using Transit Timing Variations (TTVs), tracking gravitational wobbles that tug a planet slightly off its expected transit schedule.",
+  "In our own solar system, moons like Europa, Enceladus, and Titan harbor subsurface liquid oceans and organic molecules, making moons prime targets in astrobiology.",
+  "Many discovered gas giant exoplanets orbit inside their host stars' habitable zones; while gas giants lack solid surfaces, rocky moons orbiting them could sustain liquid water and life.",
+  "Earlier tentative exomoon candidates observed by Kepler and Hubble, such as Kepler-1625b-I, sparked fierce scientific debate due to noisy and marginal data.",
+  "JWST orbits roughly 1 million miles from Earth at the Second Sun-Earth Lagrange point (L2), isolating it from Earth's atmospheric distortion and thermal radiation.",
+  "Confirmed exomoon discoveries will allow astronomers to test planetary formation models and determine whether moon systems are common or rare throughout the galaxy.",
+  "It is claimed that the James Webb Space Telescope may have detected the first known moons located outside of our solar system.",
+  "Multiple reports state that there are three potential exomoon candidates identified in the observations.",
+  "The detected candidate moons are reported to be larger in size than Earth.",
+  "One report characterizes these candidate moons as having a 'puffy' physical nature.",
+  "The potential moons were reportedly observed in the celestial area known as the Sword of Orion.",
+  "A report describes the findings as evidence of newly formed or 'newborn' moons.",
+  "The candidates are noted to be located in what is referred to as Orion's 'jewel'.",
+  "Scientific reporting characterizes the three candidates as unusual or 'weird'.",
+  "NASA is credited as potentially being responsible for the discovery of these moons.",
+  "One source asserts that the telescope discovered moons orbiting a planet outside our solar system."
  ],
- "long_format": "big question",
- "format": "big question",
- "sources": [],
+ "long_format": "news",
+ "format": "news",
+ "sources": [
+  {
+   "title": "The James Webb Space Telescope may have just discovered the 1st-known moons outside of our solar system",
+   "source": "Space",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWmxuT2hHeExvZUhMS2VlcEt1eUJJQ1dKWDk1NFJCYjlXU2U5MjVfVXdzc3habGQ3c01xbjVQb3JmNTFoR2lGX1RuM1o4azhsQy0zdl9seXdGZWlIZzBmR2FadXVzbjhXZmZVMkNDLWpUeS1xdmhGUXFIcWo3blJ2Si1wZE1ZYjNCWGhtNGVnUEV4bnFuTE9IeGE0RmlSMktJRFhIbVlJa2h2aHQ5ZENVQjgxbWJPTm1qSlZua0xramx0b1RCY3lvdm4tZkdDTnR2eHEzcGFLYzBZWjlmdnBv?oc=5"
+  }
+ ],
  "youtube_top": [
   {
-   "title": "Dave - Raindance (ft. Tems)",
-   "views": 327795147
+   "title": "IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! 🤯🤖",
+   "views": 21059880
   },
   {
-   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 127185826
+   "title": "iShowSpeed LIVES OUT Real Steel With A Copycat Robot In Shenzhen!",
+   "views": 16603975
   },
   {
-   "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 123703090
+   "title": "The Future of Military Technology! Aman Sharma",
+   "views": 15240304
   },
   {
-   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 108046019
+   "title": "Yiheng Wang VS Robot 🤖! #harizazizan #rubik #malaysia #indonesia #yihengwang",
+   "views": 13856614
   },
   {
-   "title": "Why Building React Differently To Earthquakes 😳",
-   "views": 102623073
+   "title": "I turned my keyboard into art!",
+   "views": 12692951
   },
   {
-   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
-   "views": 102404040
+   "title": "I tried to buy a PS5 PRO! 🥺❤️",
+   "views": 11058659
   },
   {
-   "title": "Build It, Go There!",
-   "views": 85861962
+   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
+   "views": 10760920
   },
   {
-   "title": "How Electrical Outlets Work 🤔",
-   "views": 79213783
+   "title": "IShowSpeed KICKS a Chinese Robot… BUT IT WON'T STAY DOWN! 😭🤖",
+   "views": 10573776
   },
   {
-   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 78148395
+   "title": "I CHALLENGED A ROBOT TO A JUMPING CONTEST",
+   "views": 10434292
   },
   {
-   "title": "Flying A Plane With No Pilot 😱",
-   "views": 73399013
+   "title": "Learn Morse Code anywhere with this😍 Can you decode the message?👀 Comment below! #morsecode #stem",
+   "views": 10290023
   }
  ]
 }
