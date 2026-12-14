@@ -4403,6 +4403,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-14 05:03",
+   "type": "short",
+   "title": "How a 660-Ton Steel Ball Saves a Skyscraper #shorts",
+   "topic": "How a 660-Ton Pendulum Saves a Skyscraper - Hanging a massive 660-ton steel ball near the roof of a 100-story tower sounds like a deadly wrecking ball, but it is the exact reason the building does not snap during typhoons and earthquakes.",
+   "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
+   "youtube_id": "p_jQl5COAAI",
+   "voice": "Charon",
+   "seconds": 38.0,
+   "scene_times": [
+    [
+     0.0,
+     "A 660-ton steel pendulum hangs inside this 101-story skyscraper."
+    ],
+    [
+     7.1,
+     "First: completely rigid towers snap, so tall buildings have to sway."
+    ],
+    [
+     12.7,
+     "Second: when hurricane winds push left, this suspended sphere pulls right."
+    ],
+    [
+     18.6,
+     "Third: hydraulic pistons absorb that motion and vent it as plain heat."
+    ],
+    [
+     24.0,
+     "Most shocking: during Taiwan's 7.4 earthquake, it kept the skyscraper completely undamaged"
+    ],
+    [
+     32.0,
+     "If skyscraper engineering surprises you, Tomorrowly explores how mega structures survive."
+    ]
+   ],
+   "format": "big question",
+   "why": "Structural engineering and disaster-survival explainers hold massive proven appeal, evidenced by 'Why Building React Differently To Earthquakes' racking up over 107 million views. The question hooks viewers with a mind-bending contradiction: engineers deliberately suspended a colossal metal weight at the top of a skyscraper to make it safer.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.17,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5341,6 +5392,15 @@
   "pixabay-v-161333",
   "nasa-v-Europa Clipper - NASA’s Mission to Jupiter's Ocean Moon - Mission Trailer",
   "pixabay-v-69727",
-  "pixabay-v-211785"
+  "pixabay-v-211785",
+  "pixabay-v-89162",
+  "pixabay-v-231280",
+  "pixabay-v-181116",
+  "pixabay-v-23848",
+  "pixabay-v-234513",
+  "pixabay-v-231280",
+  "pixabay-v-89162",
+  "pixabay-v-111204",
+  "pixabay-v-264535"
  ]
 }
