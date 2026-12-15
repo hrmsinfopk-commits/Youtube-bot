@@ -4454,6 +4454,49 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-15 11:45",
+   "type": "short",
+   "title": "How a Robot Submarine Found a Volcano in Earth's Deepest Trench #shorts",
+   "topic": "How a Robot Submarine Discovered an Active Volcano in Earth's Deepest Trench - Breaking down the radical engineering and extreme physics required for an autonomous submarine to survive crushing pressures and map a record-breaking volcanic discovery at the bottom of the ocean.",
+   "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
+   "youtube_id": "SM_UxKbBqZU",
+   "voice": "Charon",
+   "seconds": 21.0,
+   "scene_times": [
+    [
+     0.0,
+     "An autonomous submarine mapped a volcano in Earth's lowest basin."
+    ],
+    [
+     5.0,
+     "It survived pressures crushing standard hulls using smart guidance."
+    ],
+    [
+     10.6,
+     "Sonar revealed volcanic blasts operating thousands of meters down."
+    ],
+    [
+     15.7,
+     "If marine robotics excites you, Tomorrowly tracks what launches next."
+    ]
+   ],
+   "format": "news",
+   "why": "Robotics and deep-sea engineering topics consistently hit strong view thresholds on our channel (~1,000+ views), and similar deep-ocean exploration topics pull millions of views across YouTube. This fresh Science Daily news item from December 2026 has virtually no heavy competition from major creators yet.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.24,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5401,6 +5444,10 @@
   "pixabay-v-231280",
   "pixabay-v-89162",
   "pixabay-v-111204",
-  "pixabay-v-264535"
+  "pixabay-v-264535",
+  "pixabay-v-9183",
+  "pixabay-v-9184",
+  "pixabay-v-80065",
+  "pixabay-v-39393"
  ]
 }

@@ -1,80 +1,81 @@
 {
- "topic": "How a 660-Ton Pendulum Saves a Skyscraper",
- "angle": "Hanging a massive 660-ton steel ball near the roof of a 100-story tower sounds like a deadly wrecking ball, but it is the exact reason the building does not snap during typhoons and earthquakes.",
- "why": "Structural engineering and disaster-survival explainers hold massive proven appeal, evidenced by 'Why Building React Differently To Earthquakes' racking up over 107 million views. The question hooks viewers with a mind-bending contradiction: engineers deliberately suspended a colossal metal weight at the top of a skyscraper to make it safer.",
+ "topic": "How a Robot Submarine Discovered an Active Volcano in Earth's Deepest Trench",
+ "angle": "Breaking down the radical engineering and extreme physics required for an autonomous submarine to survive crushing pressures and map a record-breaking volcanic discovery at the bottom of the ocean.",
+ "why": "Robotics and deep-sea engineering topics consistently hit strong view thresholds on our channel (~1,000+ views), and similar deep-ocean exploration topics pull millions of views across YouTube. This fresh Science Daily news item from December 2026 has virtually no heavy competition from major creators yet.",
  "keywords": [
-  "tuned mass damper explained",
-  "how skyscrapers survive earthquakes",
-  "taipei 101 steel ball",
-  "why skyscrapers sway in wind",
-  "tuned mass damper animation",
-  "how buildings survive typhoons",
-  "taipei 101 pendulum",
-  "skyscraper engineering physics",
-  "giant damper in building",
-  "how skyscrapers stay standing",
-  "harmonic oscillator building",
-  "why do tall buildings sway"
+  "robot submarine",
+  "ocean trench volcano",
+  "deep sea exploration",
+  "autonomous underwater vehicle",
+  "deepest ocean trench",
+  "underwater volcano discovery",
+  "marine robotics",
+  "science news 2026",
+  "deep sea tech",
+  "extreme pressure engineering"
  ],
  "facts": [
-  "Tall skyscrapers cannot be completely rigid, because extreme hurricane winds and earthquake waves would generate enough shear stress to crack the structure.",
-  "Skyscrapers are engineered to flex, but violent vortex-shedding winds can cause high floors to sway several feet back and forth, inducing severe motion sickness and structural fatigue.",
-  "Inside Taiwan's 508-meter (1,667-foot) tall Taipei 101, engineers suspended a 660-metric-ton (728 US ton) steel sphere between the 87th and 92nd floors.",
-  "The giant sphere measures 5.5 meters (18 feet) in diameter and is constructed from 41 circular steel plates welded together in layers.",
-  "The ball hangs freely from eight 42-millimeter-thick braided steel cables anchored to the structure above.",
-  "This device is called a Tuned Mass Damper (TMD), tuned to match the natural harmonic oscillation frequency of the building itself.",
-  "When a typhoon or seismic shock pushes the tower to the left, the ball's massive inertia resists the motion and swings to the right.",
-  "The pendulum moves in counter-phase to the building, pulling the tower back toward center and canceling out the momentum.",
-  "Beneath and around the ball, eight massive hydraulic shock absorbers act like giant car dampers.",
-  "As the steel ball swings, these hydraulic pistons compress fluid to convert kinetic motion directly into heat, bleeding energy safely out of the building.",
-  "The tuned mass damper reduces peak sway acceleration of the tower by an estimated 30% to 40%.",
-  "During Typhoon Soudelor in 2015, the Taipei 101 damper moved a record 100 centimeters (39 inches) to keep the tower stable against 130 mph wind gusts.",
-  "During the massive magnitude 7.4 earthquake in Taiwan in April 2024, the sphere swung dramatically, keeping the 101-story skyscraper completely undamaged.",
-  "Other mega-skyscrapers use similar physics, including the Shanghai Tower, which houses an even heavier 1,000-ton damper controlled with magnetic eddy currents."
+  "A robotic submarine recently made a record-breaking volcanic discovery deep inside Earth's deepest ocean trench.",
+  "The robotic vehicle must withstand crushing hydrostatic pressures that would instantly destroy standard marine equipment.",
+  "Autonomous navigation systems allowed the submarine to map geological structures without real-time human piloting.",
+  "The discovery provides new insights into volcanic activity and geothermal systems operating thousands of meters below sea level.",
+  "Advanced sonar and imaging suites were utilized to capture high-resolution data of the trench floor.",
+  "Such robotic missions allow scientists to explore regions of the ocean that remain completely inaccessible to crewed submersibles.",
+  "The mission highlights the rapid advancement of autonomous deep-sea robotics for geographical and scientific discovery.",
+  "An autonomous underwater vehicle set a new depth record for finding volcanic activity.",
+  "The discovery was made within the planet's lowest ocean basin.",
+  "This finding demonstrates that underwater volcanic processes can happen at greater depths than previously understood.",
+  "Scientists documented signs of violent volcanic blasts located far down in the Pacific Ocean."
  ],
  "long_format": null,
- "format": "big question",
- "sources": [],
+ "format": "news",
+ "sources": [
+  {
+   "title": "Robot submarine makes a record-breaking volcanic discovery in Earth’s deepest ocean trench",
+   "source": "Science Daily",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5jeWY2c3ZEZHlkd2Nta1dXdnhWTHZWdW95aUd0am5aTkxEX0I3ek1xcThvbWVMajEyckc5elNTckpVRkMwdk05djQzZ3ZlR1VfWW1KYjl4dW5Pd295YmxvV2loZVBKSV82WDdEUFUxaw?oc=5"
+  }
+ ],
  "youtube_top": [
   {
-   "title": "Dave - Raindance (ft. Tems)",
-   "views": 335348050
+   "title": "IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! 🤯🤖",
+   "views": 32166534
   },
   {
-   "title": "Bruno Mars - I Just Might [Official Music Video]",
-   "views": 192348221
+   "title": "iShowSpeed LIVES OUT Real Steel With A Copycat Robot In Shenzhen!",
+   "views": 20317268
   },
   {
-   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 129737604
+   "title": "The Future of Military Technology! Aman Sharma",
+   "views": 17001472
   },
   {
-   "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 127048029
+   "title": "I tried to buy a PS5 PRO! 🥺❤️",
+   "views": 11294329
   },
   {
-   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
-   "views": 122932196
+   "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
+   "views": 11225761
   },
   {
-   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 114226053
+   "title": "🤖 Future Tech: The Ultimate 3-in-1 Laundry Machine (Ai video)",
+   "views": 9978168
   },
   {
-   "title": "Why Building React Differently To Earthquakes 😳",
-   "views": 107244912
+   "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
+   "views": 9232700
   },
   {
-   "title": "Build It, Go There!",
-   "views": 90824459
+   "title": "The Verge PC Build Guide 2.0 🔨",
+   "views": 7479269
   },
   {
-   "title": "How Electrical Outlets Work 🤔",
-   "views": 79341079
+   "title": "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
+   "views": 5008752
   },
   {
-   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 78964663
+   "title": "AI agents communicating in a language we don’t understand: Microsoft",
+   "views": 4872969
   }
  ]
 }
