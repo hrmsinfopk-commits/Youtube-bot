@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "channel": {
-  "subscribers": 55,
-  "total_views": 51868,
-  "videos": 71,
+  "subscribers": 56,
+  "total_views": 52293,
+  "videos": 72,
   "watch_hours_12m": 173.7
  },
  "style_scores": {
   "Future scenario: 'It's 2040...' - show how this changes everyday life": 1.05,
   "Before vs now: how this used to work vs what just changed": 0.97,
   "": 0.89,
-  "Shocking fact first: open with the most unbelievable detail, then explain why": 1.04,
-  "Countdown: 3-5 surprising facts about it, the most shocking one last": 0.95,
+  "Shocking fact first: open with the most unbelievable detail, then explain why": 1.05,
+  "Countdown: 3-5 surprising facts about it, the most shocking one last": 0.93,
   "Explainer: one big question, answered step by step with a surprise at the end": 0.8,
   "Myth vs fact: what people assume vs what is actually true": 0.97,
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news": 0.85
@@ -19,15 +19,15 @@
  "format_scores": {
   "short: news": {
    "videos": 43,
-   "score": 0.98,
+   "score": 0.99,
    "avg_views": 826,
    "avg_pct": 76.0
   },
   "short: big question": {
-   "videos": 9,
-   "score": 0.95,
-   "avg_views": 662,
-   "avg_pct": 76.4
+   "videos": 10,
+   "score": 0.93,
+   "avg_views": 612,
+   "avg_pct": 73.6
   },
   "short: teaser": {
    "videos": 8,
@@ -55,12 +55,13 @@
   }
  },
  "insights": [
-  "Shorts vastly outperform long-form videos on this channel, averaging over 700 views per short versus only 64 views across 5 long-form uploads.",
-  "Space and extreme engineering topics (spacecraft, fighter jets, nuclear subs, robotics) reliably break 1,000+ views, while abstract science, medicine, and crypto topics (pancreatic cancer, Riemann AI, Bitcoin quantum) flatline under 250 views.",
-  "The 'Shocking fact first' style is the most consistent performer, with 100% of tested shorts crossing 1,000 views and generating up to 112% retention.",
-  "Viewers heavily drop off around the 4.5 to 5.7-second mark across multiple shorts (losing 5-18% of the audience), indicating early hook transitions must maintain immediate visual and narrative momentum.",
-  "Branded outro call-to-actions ('Tomorrowly has plenty more...') trigger severe retention drops of up to 18% right before the video loops or finishes.",
-  "Audience interaction is critically low across the board (0 comments on 36 out of 39 videos), confirming that current closing questions fail to spark debate or prompts."
+  "The 'teaser' format is the channel's most reliable format: all 5 Shorts using it cleared 1,000 views, averaging over 1,160 views.",
+  "The 'Shocking fact first' style consistently wins algorithmically, with 100% of its Shorts (4 of 4) reaching 1,000+ views and achieving up to 112% retention.",
+  "Space and military/aerospace engineering topics reliably hit 1,000+ views, whereas pure software, AI, and biotech topics underperformed severely (e.g., Quantum Bitcoin had 12 views, Pancreatic Cancer 49 views).",
+  "Verbal channel plugs ('Tomorrowly tracks...') trigger sharp audience drop-offs, losing 8% to 18% of remaining viewers within a single sentence.",
+  "Critical retention drop-offs occur between 4.5s and 5.5s whenever the hook shifts too quickly into dry definitions or background explanations.",
+  "Comment engagement is essentially zero across 90% of videos (0 comments on 28 of 31 uploads), indicating that current ending questions fail to provoke viewer response.",
+  "Data on long-form content is thin (only 4 videos), but views remain critically low (3 of 4 under 50 views), meaning discovery is currently almost entirely Shorts-dependent."
  ],
  "videos": [
   {
@@ -81,7 +82,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 56,
+   "age_days": 57,
    "youtube_id": "J9O4qdiPSgk"
   },
   {
@@ -102,7 +103,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 56,
+   "age_days": 57,
    "youtube_id": "ujBL9LBgPHk"
   },
   {
@@ -121,7 +122,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 55,
+   "age_days": 56,
    "youtube_id": "BZuC5VJ6kDM"
   },
   {
@@ -140,7 +141,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 55,
+   "age_days": 56,
    "youtube_id": "sWFi6T_3Kf8"
   },
   {
@@ -159,7 +160,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 54,
+   "age_days": 55,
    "youtube_id": "RFzD-PyILsQ"
   },
   {
@@ -173,12 +174,12 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.95,
+   "score": 0.96,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 53,
+   "age_days": 54,
    "youtube_id": "dck9ttHCJic"
   },
   {
@@ -195,7 +196,7 @@
    "score": 0.56,
    "notes": [],
    "traffic": null,
-   "age_days": 52,
+   "age_days": 53,
    "youtube_id": "oGPOL4VkwGI"
   },
   {
@@ -209,10 +210,10 @@
    "shares": 0,
    "subscribersGained": 3,
    "format": "news",
-   "score": 0.99,
+   "score": 1.0,
    "notes": [],
    "traffic": null,
-   "age_days": 52,
+   "age_days": 53,
    "youtube_id": "5yhWmoUjmZY"
   },
   {
@@ -232,7 +233,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 51,
+   "age_days": 52,
    "youtube_id": "CH5p37icZXU"
   },
   {
@@ -249,7 +250,7 @@
    "score": 0.97,
    "notes": [],
    "traffic": null,
-   "age_days": 51,
+   "age_days": 52,
    "youtube_id": "-oX0q-L56PM"
   },
   {
@@ -269,7 +270,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 50,
+   "age_days": 51,
    "youtube_id": "Pcj4yIUFDWs"
   },
   {
@@ -288,7 +289,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 49,
+   "age_days": 50,
    "youtube_id": "ID7098rLP6g"
   },
   {
@@ -302,13 +303,13 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.97,
+   "score": 0.98,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 48,
+   "age_days": 49,
    "youtube_id": "G3FJYX7Fjv4"
   },
   {
@@ -322,10 +323,10 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.26,
+   "score": 1.27,
    "notes": [],
    "traffic": null,
-   "age_days": 48,
+   "age_days": 49,
    "youtube_id": "OlcO352mcP4"
   },
   {
@@ -344,7 +345,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 47,
+   "age_days": 48,
    "youtube_id": "L66lXYqmR7w"
   },
   {
@@ -361,7 +362,7 @@
    "score": 0.81,
    "notes": [],
    "traffic": null,
-   "age_days": 46,
+   "age_days": 47,
    "youtube_id": "yrzcrm1vSLY"
   },
   {
@@ -380,7 +381,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 45,
+   "age_days": 46,
    "youtube_id": "1anbm_UHR-w"
   },
   {
@@ -397,7 +398,7 @@
    "score": 1.03,
    "notes": [],
    "traffic": null,
-   "age_days": 45,
+   "age_days": 46,
    "youtube_id": "xw8THeae5Ek"
   },
   {
@@ -416,7 +417,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 44,
+   "age_days": 45,
    "youtube_id": "-Rl6KWl7ygg"
   },
   {
@@ -430,10 +431,10 @@
    "shares": 1,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.95,
+   "score": 0.96,
    "notes": [],
    "traffic": null,
-   "age_days": 42,
+   "age_days": 43,
    "youtube_id": "4nHakSyIjVQ"
   },
   {
@@ -447,12 +448,12 @@
    "shares": 0,
    "subscribersGained": 4,
    "format": "news",
-   "score": 0.95,
+   "score": 0.96,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 41,
+   "age_days": 42,
    "youtube_id": "H14KvU2GdL0"
   },
   {
@@ -472,7 +473,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 41,
+   "age_days": 42,
    "youtube_id": "8465fDr77aU"
   },
   {
@@ -486,13 +487,13 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.56,
+   "score": 1.57,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 39,
+   "age_days": 40,
    "youtube_id": "ZEOAv5rj1Nk"
   },
   {
@@ -511,7 +512,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 39,
+   "age_days": 40,
    "youtube_id": "NLQTQQ15ct8"
   },
   {
@@ -530,7 +531,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 38,
+   "age_days": 39,
    "youtube_id": "P0BubbItsl0"
   },
   {
@@ -550,7 +551,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 38,
+   "age_days": 39,
    "youtube_id": "iGO1RErj8eE"
   },
   {
@@ -569,7 +570,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 37,
+   "age_days": 38,
    "youtube_id": "bKNYiG4DQPA"
   },
   {
@@ -588,7 +589,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 36,
+   "age_days": 37,
    "youtube_id": "NqQpUszWLWY"
   },
   {
@@ -607,7 +608,7 @@
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 35,
+   "age_days": 36,
    "youtube_id": "7Fx6pMX3658"
   },
   {
@@ -621,12 +622,12 @@
    "shares": 0,
    "subscribersGained": 3,
    "format": "news",
-   "score": 0.9,
+   "score": 0.91,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 34,
+   "age_days": 35,
    "youtube_id": "BVkvUKGWCnA"
   },
   {
@@ -645,7 +646,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 34,
+   "age_days": 35,
    "youtube_id": "826O8qnJi5Y"
   },
   {
@@ -665,7 +666,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 33,
+   "age_days": 34,
    "youtube_id": "yxnz4y441t4"
   },
   {
@@ -679,13 +680,13 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 1.14,
+   "score": 1.15,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 32,
+   "age_days": 33,
    "youtube_id": "bciNKzWrsHk"
   },
   {
@@ -704,7 +705,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 31,
+   "age_days": 32,
    "youtube_id": "74vcxIbIMTk"
   },
   {
@@ -724,7 +725,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 31,
+   "age_days": 32,
    "youtube_id": "0U0O-P43MNQ"
   },
   {
@@ -741,7 +742,7 @@
    "score": 0.94,
    "notes": [],
    "traffic": null,
-   "age_days": 30,
+   "age_days": 31,
    "youtube_id": "ReBCD46L--8"
   },
   {
@@ -755,12 +756,12 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.82,
+   "score": 0.83,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 29,
+   "age_days": 30,
    "youtube_id": "wdrn65HCe8w"
   },
   {
@@ -779,7 +780,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 28,
+   "age_days": 29,
    "youtube_id": "EE1rIW98gto"
   },
   {
@@ -798,7 +799,7 @@
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 27,
+   "age_days": 28,
    "youtube_id": "n-STASASC2k"
   },
   {
@@ -812,12 +813,12 @@
    "shares": 1,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.91,
+   "score": 0.92,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 27,
+   "age_days": 28,
    "youtube_id": "7w9fmOy9IXQ"
   },
   {
@@ -837,7 +838,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 26,
+   "age_days": 27,
    "youtube_id": "YZo2-LOkvr8"
   },
   {
@@ -851,10 +852,10 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.74,
+   "score": 0.75,
    "notes": [],
    "traffic": null,
-   "age_days": 25,
+   "age_days": 26,
    "youtube_id": "kSZEC4J9GxE"
   },
   {
@@ -873,7 +874,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 24,
+   "age_days": 25,
    "youtube_id": "3mZqe5gm-0U"
   },
   {
@@ -887,12 +888,12 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.89,
+   "score": 0.9,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 24,
+   "age_days": 25,
    "youtube_id": "KU0Xa9nSKuw"
   },
   {
@@ -909,7 +910,7 @@
    "score": 0.96,
    "notes": [],
    "traffic": null,
-   "age_days": 23,
+   "age_days": 24,
    "youtube_id": "8DjpiDivwq8"
   },
   {
@@ -923,20 +924,13 @@
    "shares": 1,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.82,
+   "score": 0.83,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
-    "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
-    "Sab se zyada log 5.0s par chhod gaye (7.3% gire) - wahan line thi: \"Each lunar night down there lasts fourteen straight days of total darkness.\"."
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 1,
-    "YT_SEARCH": 8,
-    "YT_OTHER_PAGE": 2,
-    "SHORTS": 89
-   },
-   "age_days": 21,
+   "traffic": null,
+   "age_days": 22,
    "youtube_id": "klqqkSjZaIc"
   },
   {
@@ -950,19 +944,10 @@
    "shares": 0,
    "subscribersGained": 3,
    "format": "news",
-   "score": 0.9,
-   "notes": [
-    "Sab se zyada log 5.7s par chhod gaye (7.9% gire) - wahan line thi: \"Dead neutron stars pack city-sized mass into raw cosmic density.\"."
-   ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 0,
-    "YT_CHANNEL": 0,
-    "YT_SEARCH": 1,
-    "YT_OTHER_PAGE": 2,
-    "SHORTS": 97
-   },
-   "age_days": 21,
+   "score": 0.91,
+   "notes": [],
+   "traffic": null,
+   "age_days": 22,
    "youtube_id": "B-HlK9qN8Wg"
   },
   {
@@ -976,7 +961,7 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.26,
+   "score": 1.27,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 5.1s par chhod gaye (4.1% gire) - wahan line thi: \"It existed 630 million years after the Big Bang.\"."
@@ -988,7 +973,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 93
    },
-   "age_days": 20,
+   "age_days": 21,
    "youtube_id": "bGT2YcXt828"
   },
   {
@@ -1002,7 +987,7 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 2.17,
+   "score": 2.18,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
@@ -1014,7 +999,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 95
    },
-   "age_days": 20,
+   "age_days": 21,
    "youtube_id": "1SzVIK6qbkM"
   },
   {
@@ -1040,7 +1025,7 @@
     "NOTIFICATION": 0,
     "SHORTS": 91
    },
-   "age_days": 19,
+   "age_days": 20,
    "youtube_id": "map9npQrIeU"
   },
   {
@@ -1067,7 +1052,7 @@
     "YT_OTHER_PAGE": 3,
     "SHORTS": 55
    },
-   "age_days": 18,
+   "age_days": 19,
    "youtube_id": "ah9Hq2Ic4rs"
   },
   {
@@ -1092,7 +1077,7 @@
     "RELATED_VIDEO": 47,
     "EXT_URL": 12
    },
-   "age_days": 17,
+   "age_days": 18,
    "youtube_id": "X12k63CA0hw"
   },
   {
@@ -1119,7 +1104,7 @@
     "YT_OTHER_PAGE": 5,
     "SHORTS": 85
    },
-   "age_days": 17,
+   "age_days": 18,
    "youtube_id": "M6_o_O4VzuU"
   },
   {
@@ -1148,7 +1133,7 @@
     "PLAYLIST": 0,
     "SHORTS": 98
    },
-   "age_days": 16,
+   "age_days": 17,
    "youtube_id": "S4iVI69eId8"
   },
   {
@@ -1162,7 +1147,7 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.05,
+   "score": 1.06,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 19.2s par chhod gaye (10.0% gire) - wahan line thi: \"Observations of this survivor provide new insights into stellar collapse.\"."
@@ -1174,7 +1159,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 85
    },
-   "age_days": 14,
+   "age_days": 15,
    "youtube_id": "Tbb_R0JpzV0"
   },
   {
@@ -1204,7 +1189,7 @@
     "EXT_URL": 0,
     "SHORTS": 86
    },
-   "age_days": 13,
+   "age_days": 14,
    "youtube_id": "dI7ywqNlBX0"
   },
   {
@@ -1227,7 +1212,7 @@
     "NOTIFICATION": 3,
     "SHORTS": 97
    },
-   "age_days": 12,
+   "age_days": 13,
    "youtube_id": "hh7CfQYO5CY"
   },
   {
@@ -1243,8 +1228,7 @@
    "format": "news",
    "score": 1.24,
    "notes": [
-    "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
-    "Sab se zyada log 5.5s par chhod gaye (6.8% gire) - wahan line thi: \"The world's first autonomous cargo ship crosses oceans without a single person o\"."
+    "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
@@ -1255,7 +1239,7 @@
     "NOTIFICATION": 0,
     "SHORTS": 92
    },
-   "age_days": 12,
+   "age_days": 13,
    "youtube_id": "WPaxzSBVYPk"
   },
   {
@@ -1269,7 +1253,7 @@
    "shares": 0,
    "subscribersGained": 2,
    "format": "news",
-   "score": 0.83,
+   "score": 0.84,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
@@ -1283,7 +1267,7 @@
     "EXT_URL": 0,
     "SHORTS": 91
    },
-   "age_days": 11,
+   "age_days": 12,
    "youtube_id": "2dtmnhakEAA"
   },
   {
@@ -1310,7 +1294,7 @@
     "YT_SEARCH": 2,
     "RELATED_VIDEO": 11
    },
-   "age_days": 10,
+   "age_days": 11,
    "youtube_id": "Jr36BpHtMLc"
   },
   {
@@ -1324,7 +1308,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.9,
+   "score": 0.91,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 4.6s par chhod gaye (4.8% gire) - wahan line thi: \"This massive wind turbine spins smoothly in extremely gentle breezes.\"."
@@ -1336,7 +1320,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 92
    },
-   "age_days": 10,
+   "age_days": 11,
    "youtube_id": "-0_O20uVFT4"
   },
   {
@@ -1362,7 +1346,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 93
    },
-   "age_days": 9,
+   "age_days": 10,
    "youtube_id": "prPhjzYZoZY"
   },
   {
@@ -1376,7 +1360,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 1.29,
+   "score": 1.3,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
     "Sab se zyada log 4.7s par chhod gaye (18.2% gire) - wahan line thi: \"NASA tackled this with a coronagraph.\"."
@@ -1387,7 +1371,7 @@
     "YT_SEARCH": 31,
     "SHORTS": 66
    },
-   "age_days": 7,
+   "age_days": 8,
    "youtube_id": "XgnX8L1FzTg"
   },
   {
@@ -1415,7 +1399,7 @@
     "NOTIFICATION": 1,
     "SHORTS": 79
    },
-   "age_days": 6,
+   "age_days": 7,
    "youtube_id": "eDWdfNXKDN4"
   },
   {
@@ -1429,7 +1413,7 @@
    "shares": 0,
    "subscribersGained": 4,
    "format": "big question",
-   "score": 1.63,
+   "score": 1.64,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 33.8s par chhod gaye (8.3% gire) - wahan line thi: \"If orbital physics surprises you, Tomorrowly unpacks the tech surviving space.\"."
@@ -1440,7 +1424,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 74
    },
-   "age_days": 5,
+   "age_days": 6,
    "youtube_id": "nn-gJ9F0XqI"
   },
   {
@@ -1466,7 +1450,7 @@
     "YT_OTHER_PAGE": 3,
     "SHORTS": 94
    },
-   "age_days": 5,
+   "age_days": 6,
    "youtube_id": "zhMgwb4GJ74"
   },
   {
@@ -1488,21 +1472,21 @@
     "YT_OTHER_PAGE": 20,
     "SHORTS": 80
    },
-   "age_days": 4,
+   "age_days": 5,
    "youtube_id": "dswXfWe5Loo"
   },
   {
    "title": "Why Alef's Electric Flying Car Flips Sideways to Fly #shorts",
    "type": "short",
    "style": "Before vs now: how this used to work vs what just changed",
-   "views": 934,
+   "views": 933,
    "averageViewPercentage": 57.76,
    "likes": 3,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.89,
+   "score": 0.9,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 5.7s par chhod gaye (7.3% gire) - wahan line thi: \"Old flying cars carried clumsy folding wings.\"."
@@ -1514,7 +1498,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 96
    },
-   "age_days": 3,
+   "age_days": 4,
    "youtube_id": "TD_c_lKHuRo"
   },
   {
@@ -1538,7 +1522,7 @@
     "RELATED_VIDEO": 67,
     "YT_OTHER_PAGE": 17
    },
-   "age_days": 2,
+   "age_days": 3,
    "youtube_id": "zslPTbApMeY"
   },
   {
@@ -1565,7 +1549,7 @@
     "EXT_URL": 0,
     "SHORTS": 80
    },
-   "age_days": 2,
+   "age_days": 3,
    "youtube_id": "QmRwvyDtVhU"
   },
   {
@@ -1579,10 +1563,12 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "big question",
-   "score": null,
-   "notes": null,
+   "score": 0.71,
+   "notes": [
+    "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
+   ],
    "traffic": {},
-   "age_days": 1,
+   "age_days": 2,
    "youtube_id": "p_jQl5COAAI"
   }
  ]
