@@ -4497,6 +4497,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-16 07:02",
+   "type": "short",
+   "title": "Why a Suspected Planet Past Neptune Evades Detection #shorts",
+   "topic": "A Hidden Planet Twice Earth's Mass Beyond Neptune - Bypassing the old gas-giant 'Planet Nine' theory to reveal how strange gravitational tilts in the Kuiper Belt point to a rocky super-Earth hiding in plain sight along an inclined orbit that traditional sky surveys completely missed.",
+   "style": "Explainer: one big question, answered step by step with a surprise at the end",
+   "youtube_id": "OWNRz2abL0M",
+   "voice": "Charon",
+   "seconds": 24.3,
+   "scene_times": [
+    [
+     0.0,
+     "An icy world likely hides past Neptune."
+    ],
+    [
+     3.7,
+     "Peculiar ice orbits suggest something lurks there."
+    ],
+    [
+     8.2,
+     "We missed it because its orbit tilts thirty degrees."
+    ],
+    [
+     12.2,
+     "Sunlight is too dim to reflect much light."
+    ],
+    [
+     15.4,
+     "Chile's Rubin Observatory could soon find it."
+    ],
+    [
+     19.0,
+     "If hidden worlds intrigue you, Tomorrowly tracks major discoveries."
+    ]
+   ],
+   "format": "news",
+   "why": "Space mystery shorts exploring hidden worlds and cosmic frontiers consistently achieve multi-million view virality (e.g. recent solar system discoveries pulling 1.6M to 5.2M views), while our channel's space science explainer format reliably breaks view records. This study offers a fresh 2026 scientific twist that distinguishes it from outdated Planet Nine debates without competition from generic news aggregators.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.2,
+    "fact_fixes": 5,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5448,6 +5499,17 @@
   "pixabay-v-9183",
   "pixabay-v-9184",
   "pixabay-v-80065",
-  "pixabay-v-39393"
+  "pixabay-v-39393",
+  "nasa-v-302_EyeOnNeptune",
+  "nasa-v-GSFC_20130710_IBEX_m11306_Heliotail",
+  "nasa-v-Our_Solar_System_-_Instagram",
+  "nasa-v-298_MU69",
+  "nasa-v-JPL-20240801-NEOWISf-0001-NEOWISE Legacy of NASAs Asteroid Hunting Telescope",
+  "pixabay-v-25433",
+  "pixabay-v-242406",
+  "pixabay-v-3526",
+  "pixabay-v-49252",
+  "pixabay-v-210884",
+  "pixabay-v-2381"
  ]
 }

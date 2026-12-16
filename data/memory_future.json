@@ -71,7 +71,8 @@
   "What if the first alien life we find isn't on a distant planet, but on a moon orbiting right beside it?",
   "James Webb may have just spotted alien moons larger than Earth.",
   "A 660-ton steel pendulum hangs inside this 101-story skyscraper.",
-  "An autonomous submarine mapped a volcano in Earth's lowest basin."
+  "An autonomous submarine mapped a volcano in Earth's lowest basin.",
+  "An icy world likely hides past Neptune."
  ],
  "endings": [
   "Hype meter score for this directed-energy breakthrough is a solid seven out of ten.",
@@ -145,10 +146,10 @@
   "Will this alter your daily life tomorrow? Not yet, but proving moons exist outside our solar system turns our search for extraterrestrial oceans toward uncharte",
   "Could life hide on an alien moon?",
   "If skyscraper engineering surprises you, Tomorrowly explores how mega structures survive.",
-  "If marine robotics excites you, Tomorrowly tracks what launches next."
+  "If marine robotics excites you, Tomorrowly tracks what launches next.",
+  "If hidden worlds intrigue you, Tomorrowly tracks major discoveries."
  ],
  "scripts": [
-  "The Artemis III moon rocket is finally standing together in one piece. Crews just hoisted the 212 foot core stage, taller than a twenty story building, inside High Bay 3. Liquid hydrogen and liquid oxygen will feed four RS 25 engines during liftoff. This setup is preparing to return astronauts to the lunar South Pole. Follow Tomorrowly for tomorrow's tech, today.",
   "Thousands of heavy metal satellites hang hundreds of kilometers above us in an infinite free-fall. Yet they never crash down to the ground. They fly sideways at an extreme speed of twenty-eight thousand kilometers per hour. At this speed, as gravity pulls the satellite down, the Earth curves away at the exact same rate. Because there is virtually no air resistance in the vacuum of space above 160 kilometers, it does not slow down naturally. Stop that sideways motion, and gravity instantly pulls it into a fiery crash. Follow Tomorrowly for tomorrow's tech, today.",
   "A new weather modification project in Northwest Colorado aims to artificially fuel clouds for more snow. Water managers want to boost low snowpack levels by targeting atmospheric moisture directly. The Upper Yampa initiative plans to install enhancement systems in the Flat Tops region. But success depends entirely on specific wind patterns and moisture density. Follow Tomorrowly for tomorrow's tech, today.",
   "The US Army just tested combat robots that hunt targets completely on their own. Inside, artificial intelligence processes live sensor feeds to lock onto hostile objectives. Engineers designed these systems to process complex sensor data rapidly to locate and track threats. But these autonomous systems are still only tested in controlled trials, not chaotic real battlefields. Follow Tomorrowly for tomorrow's tech, today.",
@@ -207,10 +208,10 @@
   "What if the first alien life we find isn't on a distant planet, but on a moon orbiting right beside it? Across 5,500 confirmed exoplanets, we have never verified a single exomoon—raising the central question: can James Webb conquer the impossible glare to prove alien moons exist and harbor life? Spotting an exomoon is an engineering nightmare because a tiny moon's transit silhouette is utterly drowned out by the host star's blinding radiance. Kepler and Hubble previously chased hints like Kepler-1625b-I, but noisy sensor data sparked fierce debates that left the entire field divided. To grasp this scale, a giant exoplanet dims its star by 1 percent, while a companion moon causes a microscopic dip of just 0.01 percent. That is like spotting a mosquito drifting across a high-beam headlight five miles away—so how did Webb bypass this blinding barrier? Webb beat the barrier by operating 1 million miles from Earth, deep in the frozen vacuum of the Second Lagrange Point. Its ultra-cold NIRSpec and MIRI instruments monitor infrared light drops with unprecedented stability, isolating thermal heat signatures rather than washed-out optical glare. The physics relies on Transit Timing Variations: while a solo planet crosses its star on a strict clock, a moon's gravitational pull tugs the planet slightly ahead or behind schedule. By timing those split-second gravitational delays, Webb detected an invisible companion pulling on its host—but what shocking kind of worlds did it actually uncover? Deep in the stellar nursery of Orion's Sword, Webb's data unveiled 3 candidate exomoons that shattered astronomers' expectations. These are not tiny rocky balls like our Moon; scientific reports describe them as bizarre puffy worlds, each significantly larger than Earth itself. Located in an active star-forming hub, these candidate objects appear to be newborn moons, still swollen and radiating residual heat from their violent formation. Finding puffy moon candidates this immense rewires planetary models, but could such exotic environments actually harbor living biology? Before celebrating, here is the honest catch: these 3 detections remain unverified candidates, and past exomoon claims dissolved under closer scrutiny. Even with Webb's infrared precision, 1 false signal from stellar flares or sunspots can mimic an orbital wobble, demanding rigorous follow-up transits. Yet if confirmed, the astrobiology payoff is revolutionary, because countless gas giants orbit within their star's habitable zone but lack solid ground for life to evolve. Our own solar system harbors multiple ocean moons, including Europa, Enceladus, and Titan, so could massive moons orbiting temperate giants be our galaxy's true cradles of life? On our hype meter, we rate this discovery a 6 out of 10: Webb showed how transit timing might succeed, bringing us closer to our central question even if these specific candidates require final verification. Will this alter your daily life tomorrow? Not yet, but proving moons exist outside our solar system turns our search for extraterrestrial oceans toward uncharted skies. Keep exploring the cosmic unknown with Tomorrowly.",
   "James Webb may have just spotted alien moons larger than Earth. We've confirmed 5,500 planets, but never a single moon. Starlight drowns them out, like spotting a speck beside a searchlight. Webb tracked tiny gravitational wobbles deep inside Orion. These three weird candidates are puffy, newborn worlds. Gas giants have no surfaces, so their moons might hold the water. Could life hide on an alien moon?",
   "A 660-ton steel pendulum hangs inside this 101-story skyscraper. First: completely rigid towers snap, so tall buildings have to sway. Second: when hurricane winds push left, this suspended sphere pulls right. Third: hydraulic pistons absorb that motion and vent it as plain heat. Most shocking: during Taiwan's 7.4 earthquake, it kept the skyscraper completely undamaged. If skyscraper engineering surprises you, Tomorrowly explores how mega structures survive.",
-  "An autonomous submarine mapped a volcano in Earth's lowest basin. It survived pressures crushing standard hulls using smart guidance. Sonar revealed volcanic blasts operating thousands of meters down. If marine robotics excites you, Tomorrowly tracks what launches next."
+  "An autonomous submarine mapped a volcano in Earth's lowest basin. It survived pressures crushing standard hulls using smart guidance. Sonar revealed volcanic blasts operating thousands of meters down. If marine robotics excites you, Tomorrowly tracks what launches next.",
+  "An icy world likely hides past Neptune. Peculiar ice orbits suggest something lurks there. We missed it because its orbit tilts thirty degrees. Sunlight is too dim to reflect much light. Chile's Rubin Observatory could soon find it. If hidden worlds intrigue you, Tomorrowly tracks major discoveries."
  ],
  "recent_signatures": [
-  "ALL",
   "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
@@ -229,10 +230,10 @@
   "ALL",
   "WE DID THE MATH",
   "THE CATCH",
-  "WE DID THE MATH"
+  "WE DID THE MATH",
+  "THE CATCH"
  ],
  "recent_styles": [
-  "Countdown: 3-5 surprising facts about it, the most shocking one last",
   "Shocking fact first: open with the most unbelievable detail, then explain why",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Myth vs fact: what people assume vs what is actually true",
@@ -251,10 +252,10 @@
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Shocking fact first: open with the most unbelievable detail, then explain why",
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
-  "Future scenario: 'It's 2040...' - show how this changes everyday life"
+  "Future scenario: 'It's 2040...' - show how this changes everyday life",
+  "Explainer: one big question, answered step by step with a surprise at the end"
  ],
  "recent_themes": [
-  "footage",
   "navy",
   "footage",
   "navy",
@@ -273,6 +274,7 @@
   "footage",
   "blueprint",
   "footage",
-  "navy"
+  "navy",
+  "footage"
  ]
 }
