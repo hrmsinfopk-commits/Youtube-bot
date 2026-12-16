@@ -1,87 +1,88 @@
 {
- "topic": "A Hidden Planet Twice Earth's Mass Beyond Neptune",
- "angle": "Bypassing the old gas-giant 'Planet Nine' theory to reveal how strange gravitational tilts in the Kuiper Belt point to a rocky super-Earth hiding in plain sight along an inclined orbit that traditional sky surveys completely missed.",
- "why": "Space mystery shorts exploring hidden worlds and cosmic frontiers consistently achieve multi-million view virality (e.g. recent solar system discoveries pulling 1.6M to 5.2M views), while our channel's space science explainer format reliably breaks view records. This study offers a fresh 2026 scientific twist that distinguishes it from outdated Planet Nine debates without competition from generic news aggregators.",
+ "topic": "How the Sun's Invisible Shield Defends Our Solar System",
+ "angle": "Busting the myth that Earth's magnetic field is our only defense against deep space radiation by revealing how the Sun inflates a colossal, pulsating magnetic bubble—the heliosphere—that blocks up to 75% of lethal interstellar cosmic rays.",
+ "why": "Recent space videos examining our solar system's cosmic boundary are exploding, evidenced by over 5.4 million views on SciCo's Voyager shield video within the past week. Fresh findings from NASA analyzing new data on the heliosphere's true structure provide a captivating visual physics explainer that perfectly fits Tomorrowly's top-performing cosmic scale format.",
  "keywords": [
-  "hidden planet beyond Neptune",
-  "new planet discovered in solar system",
-  "Planet Nine update",
-  "Kuiper Belt mystery",
-  "super Earth solar system",
-  "space news",
-  "astronomy breakthrough",
-  "solar system edge",
-  "trans Neptunian objects",
-  "Vera Rubin Observatory discovery",
+  "heliosphere explained",
+  "solar system force field",
   "NASA space discovery",
-  "how planets hide in space"
+  "Voyager 1 interstellar space",
+  "solar wind bubble",
+  "cosmic rays NASA",
+  "Sun magnetic shield",
+  "interstellar boundary",
+  "space science news",
+  "how heliosphere works",
+  "deep space radiation",
+  "NASA cosmic shield"
  ],
  "facts": [
-  "New astrophysical simulations show that peculiar orbital alignments of icy bodies past Neptune strongly suggest a hidden planet is lurking at the outer edge of our solar system.",
-  "Researchers calculate this proposed world is between 1.5 and 3 times the mass of Earth, making it an icy terrestrial world or sub-Neptune rather than a massive gas giant.",
-  "The object is estimated to orbit between 250 and 500 astronomical units (AU) from the Sun, where one AU is the distance from Earth to the Sun.",
-  "Unlike the eight known planets that orbit in a nearly flat disc called the ecliptic plane, this hidden world is hypothesized to travel on an inclined orbit tilted roughly 30 degrees.",
-  "Because astronomical surveys historically focused their searches primarily on the flat ecliptic plane, a tilted planet in that region would easily slip past detection.",
-  "At hundreds of astronomical units away, sunlight is hundreds of thousands of times dimmer than on Earth, meaning the planet reflects almost zero visible light back to ground-based telescopes.",
-  "Gravitational modeling shows that known outer planets (Jupiter, Saturn, Uranus, and Neptune) cannot account for the strange clustering and tilted inclinations of distant Kuiper Belt objects.",
-  "Scientists theorize the planet originally formed closer to the Sun during the early chaotic era of planetary migration before gravitational interactions with Jupiter and Saturn flung it outward into the deep freeze.",
-  "Astronomers expect the newly commissioning Vera C. Rubin Observatory in Chile to possess the wide-field optical power needed to systematically scan these tilted orbits and potentially capture photographic proof within the next few years.",
-  "A study suggests a concealed planet with a mass reaching up to double that of Earth might be located beyond Neptune.",
-  "Scientists have created models for an undiscovered body designated as Planet X2 past Neptune.",
-  "Neptune is documented as possessing a magnetic field, a magnetosphere, and rings.",
-  "Loeb claims that recovered meteor fragments could potentially advance investigations into unidentified anomalous phenomena.",
-  "It is suggested that PDS 70 might offer a view resembling our solar system during the era of Earth's formation.",
-  "Researchers have developed models representing an undetected planet beyond Neptune."
+  "The Sun constantly blows a supersonic stream of charged particles known as the solar wind outward in all directions at roughly 1 million miles per hour.",
+  "This supersonic wind carves out a massive protective cavity in interstellar space known as the heliosphere.",
+  "NASA measurements confirm that the heliosphere acts as a cosmic force field, filtering out around 70% to 75% of deadly galactic cosmic rays before they can reach the inner planets.",
+  "Without this heliospheric shield, life on Earth would be bombarded by extreme radiation from exploding supernovae and distant galactic events.",
+  "For decades, astrophysicists modeled the heliosphere as a comet-like shape trailing a vast interstellar tail.",
+  "New NASA spacecraft data and mapping suggest the heliosphere may instead resemble a compressed, crescent-like bubble or deflated croissant shaped by magnetic forces.",
+  "Voyager 1 and Voyager 2 are the only human-made spacecraft to physically breach the boundary, known as the heliopause, into true interstellar space.",
+  "At the boundary, the solar wind abruptly slows down and slams into dense interstellar gas and dust, creating a turbulent boundary zone.",
+  "NASA's Interstellar Boundary Explorer (IBEX) and upcoming interstellar probes track how neutral atoms interact along this boundary wall.",
+  "Voyager 1 recently restored data transmission to Earth from over 15 billion miles away, providing rare real-time readings from beyond this solar shield.",
+  "The Sun's 11-year solar activity cycle causes the boundaries of this massive invisible shield to continuously expand, contract, and ripple."
  ],
  "long_format": null,
  "format": "news",
  "sources": [
   {
-   "title": "A planet up to twice Earth’s mass may be hiding beyond Neptune",
-   "source": "Science Daily",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1em1VU2ljZ0dhYmMyZzZhS3JLcTZ5dXR6elhqNDdJc1J6VTFwRXhVV3NpaXZzT3NJdWdKeU5fVXh4QjQtblpaYTFKMEhVeFRoX1pDWGEzclNhbVRCaXNiMXV2WU16YkRlRkJCbWJJUQ?oc=5"
+   "title": "NASA reveals shocking new details about the force field that protects our solar system",
+   "source": "Scientific American",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPTHNpRzBLTG9BMDhxYlg3UHVILXVrdE52dXNtc2N0RmRyNFQ1S3p1bVZJWTlFRTlGNzladmtWX0w3bGxLa0ZOSDNvc0dKYW1samNudHo1dENFQ0RSLUZocTZHS190ZXl5bkR1S0ZVLVI4S18zd25IeUJHa0hILXE2Wk1nZURpVnpVLXcybjlvY2JkVENMaE16cnI2NzJKM1RPZnFDNFdBSzZWWDl4TXFpUHY4eXlfZEtyZWF0bWxSS0xrLTktWGswN1Z3?oc=5"
+  },
+  {
+   "title": "NASA’s Voyager 1 Sending Data to Earth Again",
+   "source": "NASA Science (.gov)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORThidmplTUZ4X1VueDRIQTdGS1pRQ2dTbEo0QVRNMlFaODRNTVpuSk9LY052ZWRZa1JjZkRoazBKQThlQURvX3ZtMk9HSGxJbF90OU1RSFZ4V3JRQmJfbzdzbzBYeTR0RTdqd2cwdjQ5d0swdTVNOURVdlBSbTEzTHg2X081OEdBemUyUWFnWC12LXBuYU0yUUZR?oc=5"
   }
  ],
  "youtube_top": [
   {
-   "title": "Copycat Robot | I’m a Copy Robot! 🤖 | Kids Funny Songs",
-   "views": 61565394
-  },
-  {
    "title": "IShowSpeed Gets SHOCKED by INSANE HUMANOID ROBOTS in China! 🤯🤖",
-   "views": 32726922
+   "views": 32962298
   },
   {
    "title": "iShowSpeed LIVES OUT Real Steel With A Copycat Robot In Shenzhen!",
-   "views": 20438838
+   "views": 20521796
   },
   {
-   "title": "The Future of Military Technology! Aman Sharma",
-   "views": 17178500
+   "title": "Yiheng Wang VS Robot 🤖! #harizazizan #rubik #malaysia #indonesia #yihengwang",
+   "views": 18349454
   },
   {
-   "title": "🤖 Future Tech: The Ultimate 3-in-1 Laundry Machine (Ai video)",
-   "views": 12262996
+   "title": "IShowSpeed KICKS a Chinese Robot… BUT IT WON'T STAY DOWN! 😭🤖",
+   "views": 17508035
   },
   {
-   "title": "I tried to buy a PS5 PRO! 🥺❤️",
-   "views": 11338089
+   "title": "I CHALLENGED A ROBOT TO A JUMPING CONTEST",
+   "views": 13154454
   },
   {
    "title": "🚨SOME CUSTOMERS ARE INSANE😭‼️Are you having a tech problem? We accept mail ins! We have a Mail-In",
-   "views": 11330274
+   "views": 11423124
+  },
+  {
+   "title": "I tried to buy a PS5 PRO! 🥺❤️",
+   "views": 11374919
   },
   {
    "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
-   "views": 10079666
+   "views": 10273827
+  },
+  {
+   "title": "Man vs robot…",
+   "views": 9874435
   },
   {
    "title": "The Verge PC Build Guide 2.0 🔨",
-   "views": 7846681
-  },
-  {
-   "title": "NASA's Voyager Broke Out Of Our Solar System's Shield. This Is What It Found",
-   "views": 5217389
+   "views": 8103995
   }
  ]
 }

@@ -72,7 +72,8 @@
   "James Webb may have just spotted alien moons larger than Earth.",
   "A 660-ton steel pendulum hangs inside this 101-story skyscraper.",
   "An autonomous submarine mapped a volcano in Earth's lowest basin.",
-  "An icy world likely hides past Neptune."
+  "An icy world likely hides past Neptune.",
+  "Earth’s magnetic field isn't our primary cosmic shield."
  ],
  "endings": [
   "Hype meter score for this directed-energy breakthrough is a solid seven out of ten.",
@@ -147,10 +148,10 @@
   "Could life hide on an alien moon?",
   "If skyscraper engineering surprises you, Tomorrowly explores how mega structures survive.",
   "If marine robotics excites you, Tomorrowly tracks what launches next.",
-  "If hidden worlds intrigue you, Tomorrowly tracks major discoveries."
+  "If hidden worlds intrigue you, Tomorrowly tracks major discoveries.",
+  "If space mysteries excite you, Tomorrowly tracks the cosmos."
  ],
  "scripts": [
-  "Thousands of heavy metal satellites hang hundreds of kilometers above us in an infinite free-fall. Yet they never crash down to the ground. They fly sideways at an extreme speed of twenty-eight thousand kilometers per hour. At this speed, as gravity pulls the satellite down, the Earth curves away at the exact same rate. Because there is virtually no air resistance in the vacuum of space above 160 kilometers, it does not slow down naturally. Stop that sideways motion, and gravity instantly pulls it into a fiery crash. Follow Tomorrowly for tomorrow's tech, today.",
   "A new weather modification project in Northwest Colorado aims to artificially fuel clouds for more snow. Water managers want to boost low snowpack levels by targeting atmospheric moisture directly. The Upper Yampa initiative plans to install enhancement systems in the Flat Tops region. But success depends entirely on specific wind patterns and moisture density. Follow Tomorrowly for tomorrow's tech, today.",
   "The US Army just tested combat robots that hunt targets completely on their own. Inside, artificial intelligence processes live sensor feeds to lock onto hostile objectives. Engineers designed these systems to process complex sensor data rapidly to locate and track threats. But these autonomous systems are still only tested in controlled trials, not chaotic real battlefields. Follow Tomorrowly for tomorrow's tech, today.",
   "A fifty-ton train travels at six hundred kilometers per hour while hovering completely in mid-air with zero physical friction. We assume every train needs heavy steel wheels grinding against metal rails, but this machine touches nothing at all. How do maglev trains float without touching the tracks, and can this system ever scale globally? Maglev is short for magnetic levitation, a system where trains float above a guideway without touching it. By eliminating physical contact with tracks, maglev trains remove mechanical friction entirely. They rely on powerful electromagnets to both lift the train and propel it forward at extreme speeds. What makes this possible is how engineers split the physics into two primary types of magnetic levitation systems. In electromagnetic suspension, electromagnets on the underside of the train are attracted upward to a steel guideway. In electrodynamic suspension, superconducting magnets on the train interact with loops in the track to push the train upward. Superconducting magnets are cooled with liquid helium or nitrogen to near absolute zero to eliminate electrical resistance. As the train moves faster, the magnetic repulsion naturally increases, making the levitation extremely stable. Propulsion is achieved using a linear synchronous motor, which essentially turns the entire track into a giant electric motor. Alternating magnetic fields in the track pull and push the train along precisely like a wave moving through water. The Shanghai Maglev routinely operates at commercial speeds of up to four hundred thirty-one kilometers per hour. Test trains in Japan, such as the L0 Series, have reached record speeds of six hundred three kilometers per hour. Because there are no wheels or gears grinding against rails, mechanical wear and tear is reduced to almost zero. Maglev trains are significantly quieter than traditional high-speed trains because there is no wheel-on-rail screeching. Here is the catch: the primary obstacle preventing widespread global adoption is the extremely high cost of building dedicated tracks. Unlike standard trains that run on existing national railways, maglevs require entirely new, hyper-precise custom infrastructure. Let us do the math on that cost barrier. Building a single kilometer of high-speed maglev guideway can easily exceed one hundred million dollars. Connecting two major cities five hundred kilometers apart requires a multi-billion dollar investment before the first ticket is ever sold. Magnetic levitation proves that traveling without touching the ground is entirely possible with current physics. Until track construction costs drop, these floating giants will remain architectural marvels rather than everyday commutes. Follow Tomorrowly for tomorrow's tech, today.",
@@ -209,10 +210,10 @@
   "James Webb may have just spotted alien moons larger than Earth. We've confirmed 5,500 planets, but never a single moon. Starlight drowns them out, like spotting a speck beside a searchlight. Webb tracked tiny gravitational wobbles deep inside Orion. These three weird candidates are puffy, newborn worlds. Gas giants have no surfaces, so their moons might hold the water. Could life hide on an alien moon?",
   "A 660-ton steel pendulum hangs inside this 101-story skyscraper. First: completely rigid towers snap, so tall buildings have to sway. Second: when hurricane winds push left, this suspended sphere pulls right. Third: hydraulic pistons absorb that motion and vent it as plain heat. Most shocking: during Taiwan's 7.4 earthquake, it kept the skyscraper completely undamaged. If skyscraper engineering surprises you, Tomorrowly explores how mega structures survive.",
   "An autonomous submarine mapped a volcano in Earth's lowest basin. It survived pressures crushing standard hulls using smart guidance. Sonar revealed volcanic blasts operating thousands of meters down. If marine robotics excites you, Tomorrowly tracks what launches next.",
-  "An icy world likely hides past Neptune. Peculiar ice orbits suggest something lurks there. We missed it because its orbit tilts thirty degrees. Sunlight is too dim to reflect much light. Chile's Rubin Observatory could soon find it. If hidden worlds intrigue you, Tomorrowly tracks major discoveries."
+  "An icy world likely hides past Neptune. Peculiar ice orbits suggest something lurks there. We missed it because its orbit tilts thirty degrees. Sunlight is too dim to reflect much light. Chile's Rubin Observatory could soon find it. If hidden worlds intrigue you, Tomorrowly tracks major discoveries.",
+  "Earth’s magnetic field isn't our primary cosmic shield. Deadly cosmic rays constantly blast our solar system. The Sun inflates a supersonic protective bubble. It stops three out of four deep-space strikes. Without this solar armor, life on Earth would face extreme radiation. If space mysteries excite you, Tomorrowly tracks the cosmos."
  ],
  "recent_signatures": [
-  "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
@@ -231,10 +232,10 @@
   "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
-  "THE CATCH"
+  "THE CATCH",
+  "WE DID THE MATH"
  ],
  "recent_styles": [
-  "Shocking fact first: open with the most unbelievable detail, then explain why",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Myth vs fact: what people assume vs what is actually true",
   "Explainer: one big question, answered step by step with a surprise at the end",
@@ -253,10 +254,10 @@
   "Shocking fact first: open with the most unbelievable detail, then explain why",
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
   "Future scenario: 'It's 2040...' - show how this changes everyday life",
-  "Explainer: one big question, answered step by step with a surprise at the end"
+  "Explainer: one big question, answered step by step with a surprise at the end",
+  "Myth vs fact: what people assume vs what is actually true"
  ],
  "recent_themes": [
-  "navy",
   "footage",
   "navy",
   "footage",
@@ -275,6 +276,7 @@
   "blueprint",
   "footage",
   "navy",
-  "footage"
+  "footage",
+  "blueprint"
  ]
 }

@@ -4548,6 +4548,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-16 22:17",
+   "type": "short",
+   "title": "How the Sun's Invisible Force Field Protects Our Entire Solar System #shorts",
+   "topic": "How the Sun's Invisible Shield Defends Our Solar System - Busting the myth that Earth's magnetic field is our only defense against deep space radiation by revealing how the Sun inflates a colossal, pulsating magnetic bubble—the heliosphere—that blocks up to 75% of lethal interstellar cosmic rays.",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "ecCsJ7j9X48",
+   "voice": "Charon",
+   "seconds": 25.3,
+   "scene_times": [
+    [
+     0.0,
+     "Earth’s magnetic field isn't our primary cosmic shield."
+    ],
+    [
+     4.2,
+     "Deadly cosmic rays constantly blast our solar system."
+    ],
+    [
+     8.3,
+     "The Sun inflates a supersonic protective bubble."
+    ],
+    [
+     12.1,
+     "It stops three out of four deep-space strikes."
+    ],
+    [
+     15.7,
+     "Without this solar armor, life on Earth would face extreme radiation."
+    ],
+    [
+     20.5,
+     "If space mysteries excite you, Tomorrowly tracks the cosmos."
+    ]
+   ],
+   "format": "news",
+   "why": "Recent space videos examining our solar system's cosmic boundary are exploding, evidenced by over 5.4 million views on SciCo's Voyager shield video within the past week. Fresh findings from NASA analyzing new data on the heliosphere's true structure provide a captivating visual physics explainer that perfectly fits Tomorrowly's top-performing cosmic scale format.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.17,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5510,6 +5561,16 @@
   "pixabay-v-3526",
   "pixabay-v-49252",
   "pixabay-v-210884",
-  "pixabay-v-2381"
+  "pixabay-v-2381",
+  "nasa-v-GSFC_20161212_Ocean_m12456_Heat",
+  "pixabay-v-206689",
+  "pixabay-v-174453",
+  "pixabay-v-213484",
+  "nasa-v-GSFC_20140610_SDO_m11564_XFlares",
+  "nasa-v-GSFC_20121023_SDO_m11120_Flare",
+  "pixabay-v-72540",
+  "pixabay-v-216038",
+  "pixabay-v-287578",
+  "pixabay-v-20834"
  ]
 }
