@@ -4599,6 +4599,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-17 02:12",
+   "type": "short",
+   "title": "Why Jet Engines Don't Melt in 1,700°C Fire #shorts",
+   "topic": "Why Don't Jet Engines Melt When the Fire Is Hotter Than the Metal? - Jet combustion burns at 1,700°C while the turbine blades melt at 1,350°C, meaning the engine operates inside an inferno hotter than its own melting point.",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "youtube_id": "bnKtZmx6Hx0",
+   "voice": "Charon",
+   "seconds": 35.4,
+   "scene_times": [
+    [
+     0.0,
+     "Jet engine fire burns hotter than the metal spinning inside."
+    ],
+    [
+     4.5,
+     "Combustion hits seventeen hundred degrees, but turbine blades melt at thirteen fifty."
+    ],
+    [
+     10.6,
+     "Blades survive because they are hollow, pumping cooler air through inner channels."
+    ],
+    [
+     17.1,
+     "Laser micro-holes bleed this air out, wrapping blades in an insulating blanket."
+    ],
+    [
+     23.4,
+     "If cooling fails, the extreme heat causes the alloy to melt within seconds."
+    ],
+    [
+     28.9,
+     "If extreme aviation physics excites you, Tomorrowly reveals how machines survive."
+    ]
+   ],
+   "format": "big question",
+   "why": "Aviation engineering explainers consistently rack up tens of millions of views across Shorts (such as Zack D. Films' airplane mechanics videos clearing 30M to 70M views and Hannah Fry's aviation explainers surpassing 7M). The core contradiction—an engine that should physically melt into liquid slag within seconds surviving for thousands of hours—is immediately graspable and visually striking.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.18,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.17,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5571,6 +5622,13 @@
   "pixabay-v-72540",
   "pixabay-v-216038",
   "pixabay-v-287578",
-  "pixabay-v-20834"
+  "pixabay-v-20834",
+  "pixabay-v-210686",
+  "pixabay-v-210118",
+  "pixabay-v-144323",
+  "pixabay-v-210684",
+  "pixabay-v-152085",
+  "pixabay-v-228563",
+  "pixabay-v-164900"
  ]
 }
