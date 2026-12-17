@@ -1,37 +1,36 @@
 {
- "topic": "Why Don't Jet Engines Melt When the Fire Is Hotter Than the Metal?",
- "angle": "Jet combustion burns at 1,700°C while the turbine blades melt at 1,350°C, meaning the engine operates inside an inferno hotter than its own melting point.",
- "why": "Aviation engineering explainers consistently rack up tens of millions of views across Shorts (such as Zack D. Films' airplane mechanics videos clearing 30M to 70M views and Hannah Fry's aviation explainers surpassing 7M). The core contradiction—an engine that should physically melt into liquid slag within seconds surviving for thousands of hours—is immediately graspable and visually striking.",
+ "topic": "Why NASA Dumps 450,000 Gallons of Water Under Rockets",
+ "angle": "It looks like an emergency system to extinguish flames, but the water is actually deployed to stop invisible sound waves from tearing the rocket apart.",
+ "why": "Launchpad engineering and space physics explainers consistently draw tens of millions of views on YouTube Shorts (such as rocket lift-off clips and mechanical breakdowns exceeding 20M-50M views). The question is irresistible because everyone assumes launchpad water is for fire or heat, making the acoustic shockwave revelation an instant 'aha' moment.",
  "keywords": [
-  "why jet engines don't melt",
-  "jet engine cooling explained",
-  "how turbine blades survive heat",
-  "jet engine combustion temperature",
-  "thermal barrier coating turbine",
-  "film cooling jet engine",
-  "how jet engines work",
-  "nickel superalloy turbine blades",
-  "aviation engineering secrets",
-  "aerospace engineering explained",
-  "airplane engine extreme temperature",
-  "why turbine blades don't melt"
+  "why nasa dumps water during launch",
+  "rocket sound suppression system explained",
+  "why rockets need water to launch",
+  "nasa launchpad water deluge system",
+  "why do rockets spray water at launch",
+  "how sound waves destroy rockets",
+  "rocket launch acoustic shockwaves",
+  "sls mobile launcher water deluge",
+  "why launchpads flood with water",
+  "nasa 450000 gallons of water rocket",
+  "spacex launch pad water deluge",
+  "how loud is a rocket launch"
  ],
  "facts": [
-  "Inside the combustion chamber of a modern jet engine, burning jet fuel creates temperatures between 1,500°C and 1,700°C, and up to 2,000°C in military engines.",
-  "Directly downstream from this fireball sit the high-pressure turbine blades, spinning at over 10,000 RPM.",
-  "These turbine blades are manufactured from advanced nickel-based superalloys.",
-  "Most nickel superalloys begin to lose structural strength above 1,000°C and completely melt between 1,300°C and 1,350°C.",
-  "If the burning exhaust gas made direct contact with the bare alloy, the blades would soften, bend, and disintegrate within seconds.",
-  "Engineers prevent catastrophic melting using three primary technologies: internal convection cooling, ceramic thermal coatings, and boundary film cooling.",
-  "First, turbine blades are not solid metal; they are precision-cast as single crystals with intricate internal serpentine cooling channels.",
-  "High-pressure air at around 600°C to 700°C is diverted from the compressor before fuel is injected and pumped directly through these internal blade channels.",
-  "Because this bleed air is roughly 1,000°C cooler than the combustion gases, it draws heat away from the blade core from the inside out.",
-  "Second, the exterior of each blade is sprayed with an ultra-thin ceramic thermal barrier coating, typically yttria-stabilized zirconia, roughly 100 to 300 micrometers thick.",
-  "Ceramics have exceptionally low thermal conductivity, creating a sharp temperature drop of roughly 100°C to 150°C across the outer skin.",
-  "Third, thousands of microscopic angled holes are drilled into the surface of each blade using high-precision lasers.",
-  "The cooling air circulating inside the blade is forced out through these micro-holes, creating a continuous, microscopic boundary layer of cooler air across the metal exterior.",
-  "This aerodynamic phenomenon, known as 'film cooling', acts like an invisible insulating blanket that physically prevents the 1,700°C flame from touching the metal surface.",
-  "Together, these systems keep the actual metal temperature below 1,000°C, safely hundreds of degrees beneath its melting threshold."
+  "During liftoff, orbital rockets like NASA's SLS or Saturn V generate noise levels between 200 and 220 decibels.",
+  "At sea level on Earth, 194 decibels is the theoretical physical limit for sound in air; any higher sound pressure ceases to be an acoustic wave and becomes a physical shockwave.",
+  "When rocket exhaust strikes the concrete pad and flame trench, these acoustic shockwaves bounce straight back upward at supersonic speeds.",
+  "If reflected back into the rocket, these sound vibrations can crack fuel tanks, shatter sensitive avionics, and destroy delicate payloads inside the fairing.",
+  "To stop this destruction, NASA's Sound Suppression System floods the launchpad with approximately 450,000 gallons (1.7 million liters) of water in under two minutes.",
+  "Peak water flow reaches roughly 900,000 gallons per minute, dumping a massive torrent right as the engines reach full throttle.",
+  "The water is held in a 290-foot-tall (88-meter) tower right beside the pad and released purely by gravity to eliminate the risk of electrical pump failures during ignition.",
+  "Giant elevated nozzles on the mobile launcher deck, called 'rainbirds', shoot high-arching water curtains directly under and around the rocket nozzles.",
+  "Water attenuates sound because water droplets are thousands of times denser than air and force the acoustic shockwaves to push through viscous mass.",
+  "As acoustic waves slam into the dense water droplet mist, the sonic vibrations are converted through friction directly into microscopic amounts of heat.",
+  "The water curtain reduces acoustic energy hitting the spacecraft by 5 to 10 decibels.",
+  "Because the decibel scale is logarithmic, a reduction of just 6 decibels cuts the physical sound pressure striking the rocket by 50 percent.",
+  "The colossal white cloud billowing from the pad at liftoff is not smoke from burning propellant, but vaporized steam generated when thousands of gallons of water meet 3,000°C rocket exhaust.",
+  "SpaceX uses a similar system for Starship, firing high-pressure water upward through a massive perforated steel plate to cushion the blast of 33 Raptor engines."
  ],
  "long_format": null,
  "format": "big question",
@@ -39,43 +38,43 @@
  "youtube_top": [
   {
    "title": "Dave - Raindance (ft. Tems)",
-   "views": 337912659
+   "views": 338488347
+  },
+  {
+   "title": "Bruno Mars - I Just Might [Official Music Video]",
+   "views": 194630878
   },
   {
    "title": "Trapped On An Island Until I Build A Boat",
-   "views": 191972336
+   "views": 192177297
   },
   {
    "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 130461685
+   "views": 130615728
   },
   {
    "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 128090540
+   "views": 128356110
   },
   {
    "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
-   "views": 127200060
+   "views": 127243739
   },
   {
    "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 115430732
+   "views": 115768067
   },
   {
    "title": "Why Building React Differently To Earthquakes 😳",
-   "views": 108007309
-  },
-  {
-   "title": "Build It, Go There!",
-   "views": 92126069
+   "views": 108275971
   },
   {
    "title": "How Electrical Outlets Work 🤔",
-   "views": 79359938
+   "views": 79364019
   },
   {
    "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 79237981
+   "views": 79269290
   }
  ]
 }

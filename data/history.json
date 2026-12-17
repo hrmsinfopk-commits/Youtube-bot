@@ -4650,6 +4650,61 @@
     "concept_share": 0.17,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-17 19:04",
+   "type": "short",
+   "title": "Why NASA Dumps 450,000 Gallons of Water During Launch #shorts",
+   "topic": "Why NASA Dumps 450,000 Gallons of Water Under Rockets - It looks like an emergency system to extinguish flames, but the water is actually deployed to stop invisible sound waves from tearing the rocket apart.",
+   "style": "Before vs now: how this used to work vs what just changed",
+   "youtube_id": "j9IytuB6q8g",
+   "voice": "Charon",
+   "seconds": 34.5,
+   "scene_times": [
+    [
+     0.0,
+     "NASA dumps four hundred fifty thousand gallons under rockets."
+    ],
+    [
+     4.9,
+     "Most people assume it fights fire, but it stops sound."
+    ],
+    [
+     8.8,
+     "Above one hundred ninety-four decibels, acoustic noise turns into physical shockwaves."
+    ],
+    [
+     14.7,
+     "Dense water droplets absorb the sonic slam, converting it to heat."
+    ],
+    [
+     19.8,
+     "Dropping just six decibels cuts destructive sound pressure in half."
+    ],
+    [
+     24.2,
+     "That towering white launch cloud is vaporized steam, not propellant smoke."
+    ],
+    [
+     29.4,
+     "If launchpad engineering excites you, Tomorrowly covers what flies next."
+    ]
+   ],
+   "format": "big question",
+   "why": "Launchpad engineering and space physics explainers consistently draw tens of millions of views on YouTube Shorts (such as rocket lift-off clips and mechanical breakdowns exceeding 20M-50M views). The question is irresistible because everyone assumes launchpad water is for fire or heat, making the acoustic shockwave revelation an instant 'aha' moment.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 2,
+    "own_share": 0.3,
+    "fact_fixes": 2,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5629,6 +5684,13 @@
   "pixabay-v-210684",
   "pixabay-v-152085",
   "pixabay-v-228563",
-  "pixabay-v-164900"
+  "pixabay-v-164900",
+  "nasa-v-KSC-20231024-RV-JBP01-0001-Artemis_II_Water_Deluge_Test_Drone_Direct-M1718",
+  "pixabay-v-224",
+  "pixabay-v-229",
+  "pixabay-v-213406",
+  "nasa-v-ksc_020708_sts122_launch1",
+  "pixabay-v-229",
+  "pixabay-v-224"
  ]
 }

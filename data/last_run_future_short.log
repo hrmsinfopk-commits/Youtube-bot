@@ -1,51 +1,39 @@
-[02:02:01] Channel: Tomorrowly (future, mode=facts)
-[02:02:01] Format today: big question
-[02:02:04] YouTube videos analysed: 60
-[02:04:25] Gemini OK (gemini-3.8-flash)
-[02:04:25] Trend topic: Why Don't Jet Engines Melt When the Fire Is Hotter Than the Metal? | why: Aviation engineering explainers consistently rack up tens of millions of views across Shorts (such as Zack D. Films' airplane mechanics videos clearing 30M to 70M views and Hannah Fry's aviation explainers surpassing 7M). The core contradiction—an engine that should physically melt into liquid slag within seconds surviving for thousands of hours—is immediately graspable and visually striking.
-[02:04:25] Short length for 'big question': 32 s
-[02:04:26] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:04:33] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[02:05:13] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:05:22] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[02:07:49] Gemini OK (gemini-3.8-flash)
-[02:07:49] Script length: 68 words
-[02:07:49] Uniqueness: 100% unique vs previous scripts
-[02:07:49] Script ready: Why Jet Engines Don't Melt in 1,700°C Fire (6 scenes)
-[02:07:49] Chapters: The Paradox | Temperature Contrast | Internal Airflow | Film Cooling | The Catch | Sign-off
-[02:07:52] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:07:52] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[02:08:19] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:08:19] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[02:08:44] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[02:08:44] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[02:08:46] Gemini OK (gemini-flash-lite-latest)
-[02:08:46] Gate fact fix [4]: The fact sheet does not mention dust blocking pores or melting in seconds specifically due to dust, 
-[02:08:46] Gate (script): {"graphics": 1, "own_share": 0.18, "fact_fixes": 1, "source_overlap": 0.0, "script_ok": true, "problems": []}
-[02:08:46] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
-[02:08:59] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[02:09:02] Captions aligned to the voice (70 words)
-[02:09:09] Captions aligned to the voice (70 words)
-[02:09:09] Graphics theme: footage
-[02:09:15] Own graphics: 1
-[02:09:23] Picture editor: 50/50 previews loaded
-[02:09:24] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[02:09:49] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[02:10:20] Gemini OK (gemini-flash-lite-latest)
-[02:10:25] Gemini OK (gemini-flash-lite-latest)
-[02:10:25] Footage check: kept 6 fitting clips, 2 scenes had nothing fitting
-[02:10:27] Second footage search for 2 scenes
-[02:10:28] Picture editor: 20/20 previews loaded
-[02:10:35] Gemini OK (gemini-flash-lite-latest)
-[02:10:35] Footage check: kept 1 fitting clips, 1 scenes had nothing fitting
-[02:11:20] Footage ready for 6 scenes
-[02:11:29] Gate (visuals): fit 100%, concept 17%, fallback 0
-[02:11:32] Freesound CC0 sound 'whoosh': ESE - WHOOSH - EPIC - Sword Smith.wav (id 475893)
-[02:11:33] Freesound CC0 sound 'alarm': cell phone vibrate wood table_loopable.wav (id 384485)
-[02:11:49] 14 clips rendered
-[02:11:49] Final render started
-[02:12:08] Freesound CC0 music: Orchestral Score 2 - Mastered WITH Stereo Imaging.wav (id 621295)
-[02:12:46] Video ready: 20261217_0211_future_short.mp4 (35.4s)
-[02:12:49] Upload 33%
-[02:12:50] Upload 67%
-[02:12:51] Uploaded: https://youtu.be/bnKtZmx6Hx0
+[18:54:12] Channel: Tomorrowly (future, mode=facts)
+[18:54:12] Format today: big question
+[18:54:16] YouTube videos analysed: 60
+[18:56:44] Gemini OK (gemini-3.8-flash)
+[18:56:44] Trend topic: Why NASA Dumps 450,000 Gallons of Water Under Rockets | why: Launchpad engineering and space physics explainers consistently draw tens of millions of views on YouTube Shorts (such as rocket lift-off clips and mechanical breakdowns exceeding 20M-50M views). The question is irresistible because everyone assumes launchpad water is for fire or heat, making the acoustic shockwave revelation an instant 'aha' moment.
+[18:56:44] Short length for 'big question': 32 s
+[18:59:14] Gemini OK (gemini-3.8-flash)
+[18:59:14] Script length: 70 words
+[18:59:14] Uniqueness: 100% unique vs previous scripts
+[18:59:14] Script ready: Why NASA Dumps 450,000 Gallons of Water During Launch (7 scenes)
+[18:59:14] Chapters: The Flood | The Misconception | Shockwaves | The Physics | The Math | The Result | Sign-off
+[18:59:56] Gemini OK (gemini-3.8-flash)
+[18:59:56] Gate fact fix [2]: The physical limit where acoustic sound becomes a physical shockwave at sea level is 194 decibels, n
+[18:59:56] Gate fact fix [5]: 'PURE STEAM' uses a forbidden absolute word (the cloud mixes with exhaust gases and air), and the bi
+[18:59:56] Gate (script): {"graphics": 2, "own_share": 0.3, "fact_fixes": 2, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[18:59:56] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[19:00:09] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[19:00:13] Captions aligned to the voice (69 words)
+[19:00:21] Captions aligned to the voice (68 words)
+[19:00:21] Graphics theme: blueprint
+[19:00:31] Own graphics: 2
+[19:00:58] Picture editor: 55/58 previews loaded
+[19:01:48] Gemini OK (gemini-3.8-flash)
+[19:02:05] Gemini OK (gemini-3.8-flash)
+[19:02:05] Footage check: kept 7 fitting clips, 0 scenes had nothing fitting
+[19:02:18] Skipping chroma-key (green screen) clip
+[19:02:27] Skipping chroma-key (green screen) clip
+[19:02:31] Footage ready for 7 scenes
+[19:02:31] Gate (visuals): fit 100%, concept 0%, fallback 0
+[19:02:33] Freesound CC0 sound 'whoosh': Whoosh to HIT 1.wav (id 434874)
+[19:02:35] Freesound CC0 sound 'thunder': Ominous Metal Sheet (Ogg) (id 802441)
+[19:02:38] Freesound CC0 sound 'rocket launch': Orbital Rocket Exhaust Close (id 617902)
+[19:02:46] 11 clips rendered
+[19:02:46] Final render started
+[19:03:45] Freesound CC0 music: Soulja Unit - The Reminder (Original) (2012) (id 792872)
+[19:04:17] Video ready: 20261217_1902_future_short.mp4 (34.5s)
+[19:04:18] Upload 47%
+[19:04:19] Upload 95%
+[19:04:19] Uploaded: https://youtu.be/j9IytuB6q8g
