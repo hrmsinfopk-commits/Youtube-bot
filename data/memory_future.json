@@ -75,7 +75,8 @@
   "An icy world likely hides past Neptune.",
   "Earth’s magnetic field isn't our primary cosmic shield.",
   "Jet engine fire burns hotter than the metal spinning inside.",
-  "NASA dumps four hundred fifty thousand gallons under rockets."
+  "NASA dumps four hundred fifty thousand gallons under rockets.",
+  "Figure 02 robots tested at BMW handled parts with zero human steering."
  ],
  "endings": [
   "Hype meter score for this directed-energy breakthrough is a solid seven out of ten.",
@@ -153,10 +154,10 @@
   "If hidden worlds intrigue you, Tomorrowly tracks major discoveries.",
   "If space mysteries excite you, Tomorrowly tracks the cosmos.",
   "If extreme aviation physics excites you, Tomorrowly reveals how machines survive.",
-  "If launchpad engineering excites you, Tomorrowly covers what flies next."
+  "If launchpad engineering excites you, Tomorrowly covers what flies next.",
+  "If android workers surprise you, Tomorrowly tracks the truth."
  ],
  "scripts": [
-  "A fifty-ton train travels at six hundred kilometers per hour while hovering completely in mid-air with zero physical friction. We assume every train needs heavy steel wheels grinding against metal rails, but this machine touches nothing at all. How do maglev trains float without touching the tracks, and can this system ever scale globally? Maglev is short for magnetic levitation, a system where trains float above a guideway without touching it. By eliminating physical contact with tracks, maglev trains remove mechanical friction entirely. They rely on powerful electromagnets to both lift the train and propel it forward at extreme speeds. What makes this possible is how engineers split the physics into two primary types of magnetic levitation systems. In electromagnetic suspension, electromagnets on the underside of the train are attracted upward to a steel guideway. In electrodynamic suspension, superconducting magnets on the train interact with loops in the track to push the train upward. Superconducting magnets are cooled with liquid helium or nitrogen to near absolute zero to eliminate electrical resistance. As the train moves faster, the magnetic repulsion naturally increases, making the levitation extremely stable. Propulsion is achieved using a linear synchronous motor, which essentially turns the entire track into a giant electric motor. Alternating magnetic fields in the track pull and push the train along precisely like a wave moving through water. The Shanghai Maglev routinely operates at commercial speeds of up to four hundred thirty-one kilometers per hour. Test trains in Japan, such as the L0 Series, have reached record speeds of six hundred three kilometers per hour. Because there are no wheels or gears grinding against rails, mechanical wear and tear is reduced to almost zero. Maglev trains are significantly quieter than traditional high-speed trains because there is no wheel-on-rail screeching. Here is the catch: the primary obstacle preventing widespread global adoption is the extremely high cost of building dedicated tracks. Unlike standard trains that run on existing national railways, maglevs require entirely new, hyper-precise custom infrastructure. Let us do the math on that cost barrier. Building a single kilometer of high-speed maglev guideway can easily exceed one hundred million dollars. Connecting two major cities five hundred kilometers apart requires a multi-billion dollar investment before the first ticket is ever sold. Magnetic levitation proves that traveling without touching the ground is entirely possible with current physics. Until track construction costs drop, these floating giants will remain architectural marvels rather than everyday commutes. Follow Tomorrowly for tomorrow's tech, today.",
   "Maglev trains do not float on simple magnets. People assume tracks just push upward like fridge magnets. Actually, Japan's test train uses superconductors cooled near absolute zero. The track turns into a giant electric motor, surfing on magnetic waves. We did the math: at six hundred kilometers per hour, it clears a football field in roughly half a second. Zero wheel contact means zero rail friction, but specialized tracks cost billions. The full breakdown is on our channel.",
   "Modern glass skyscrapers trap solar heat like giant greenhouses, easily hitting fifty degrees Celsius inside without active cooling. Instead, they rely on massive chillers and water loops connected to cooling towers, combined with double-skin facades to vent hot air. At night, thermal storage systems freeze water when power is cheap, using that ice to help cool the building during peak hours. If skyscraper engineering amazed you, Tomorrowly has plenty more like it.",
   "Japan just activated a quantum computer built from single atoms. Traditional quantum systems need giant room-sized freezers to function properly. By controlling individual atoms, researchers may bypass the need for massive cooling. If atomic computing amazed you, Tomorrowly has plenty more like it.",
@@ -215,10 +216,10 @@
   "An icy world likely hides past Neptune. Peculiar ice orbits suggest something lurks there. We missed it because its orbit tilts thirty degrees. Sunlight is too dim to reflect much light. Chile's Rubin Observatory could soon find it. If hidden worlds intrigue you, Tomorrowly tracks major discoveries.",
   "Earth’s magnetic field isn't our primary cosmic shield. Deadly cosmic rays constantly blast our solar system. The Sun inflates a supersonic protective bubble. It stops three out of four deep-space strikes. Without this solar armor, life on Earth would face extreme radiation. If space mysteries excite you, Tomorrowly tracks the cosmos.",
   "Jet engine fire burns hotter than the metal spinning inside. Combustion hits seventeen hundred degrees, but turbine blades melt at thirteen fifty. Blades survive because they are hollow, pumping cooler air through inner channels. Laser micro-holes bleed this air out, wrapping blades in an insulating blanket. If cooling fails, the extreme heat causes the alloy to melt within seconds. If extreme aviation physics excites you, Tomorrowly reveals how machines survive.",
-  "NASA dumps four hundred fifty thousand gallons under rockets. Most people assume it fights fire, but it stops sound. Above one hundred ninety-four decibels, acoustic noise turns into physical shockwaves. Dense water droplets absorb the sonic slam, converting it to heat. Dropping just six decibels cuts destructive sound pressure in half. That towering white launch cloud is vaporized steam, not propellant smoke. If launchpad engineering excites you, Tomorrowly covers what flies next."
+  "NASA dumps four hundred fifty thousand gallons under rockets. Most people assume it fights fire, but it stops sound. Above one hundred ninety-four decibels, acoustic noise turns into physical shockwaves. Dense water droplets absorb the sonic slam, converting it to heat. Dropping just six decibels cuts destructive sound pressure in half. That towering white launch cloud is vaporized steam, not propellant smoke. If launchpad engineering excites you, Tomorrowly covers what flies next.",
+  "Figure 02 robots tested at BMW handled parts with zero human steering. Most assume someone drives them using VR. Instead, onboard networks guide every single grip. Parts align down to a single millimeter. Yet it moves at half human speed. If android workers surprise you, Tomorrowly tracks the truth."
  ],
  "recent_signatures": [
-  "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
   "ALL",
@@ -237,10 +238,10 @@
   "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
-  "WE DID THE MATH"
+  "WE DID THE MATH",
+  "THE CATCH"
  ],
  "recent_styles": [
-  "Explainer: one big question, answered step by step with a surprise at the end",
   "Myth vs fact: what people assume vs what is actually true",
   "Before vs now: how this used to work vs what just changed",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
@@ -259,10 +260,10 @@
   "Explainer: one big question, answered step by step with a surprise at the end",
   "Myth vs fact: what people assume vs what is actually true",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
-  "Before vs now: how this used to work vs what just changed"
+  "Before vs now: how this used to work vs what just changed",
+  "Myth vs fact: what people assume vs what is actually true"
  ],
  "recent_themes": [
-  "footage",
   "navy",
   "footage",
   "navy",
@@ -281,6 +282,7 @@
   "footage",
   "blueprint",
   "footage",
-  "blueprint"
+  "blueprint",
+  "navy"
  ]
 }

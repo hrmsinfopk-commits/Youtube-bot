@@ -4705,6 +4705,60 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-18 18:58",
+   "type": "short",
+   "title": "How Figure 02 Robots Were Tested Assembling Car Parts #shorts",
+   "topic": "How Figure 02 Humanoid Robots Autonomously Assemble Real Cars in Factories",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "JgmXxIFA7Js",
+   "voice": "Charon",
+   "seconds": 23.2,
+   "scene_times": [
+    [
+     0.0,
+     "Figure 02 robots tested at BMW handled parts with zero human steering."
+    ],
+    [
+     5.9,
+     "Most assume someone drives them using VR."
+    ],
+    [
+     8.7,
+     "Instead, onboard networks guide every single grip."
+    ],
+    [
+     13.2,
+     "Parts align down to a single millimeter."
+    ],
+    [
+     16.0,
+     "Yet it moves at half human speed."
+    ],
+    [
+     18.6,
+     "If android workers surprise you, Tomorrowly tracks the truth."
+    ]
+   ],
+   "format": "news",
+   "why": "",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.15,
+    "fact_fixes": 2,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 0.5,
+    "concept_share": 0.17,
+    "fallback_scenes": 3,
+    "warnings": [
+     "only 50% of scenes have fitting pictures"
+    ]
+   }
   }
  ],
  "used_media": [
@@ -5691,6 +5745,14 @@
   "pixabay-v-213406",
   "nasa-v-ksc_020708_sts122_launch1",
   "pixabay-v-229",
-  "pixabay-v-224"
+  "pixabay-v-224",
+  "pixabay-v-158549",
+  "nasa-v-ksc_082710_robonaut",
+  "pixabay-v-212818",
+  "nasa-v-Celebrating the Webb Space Telescope’s First Year of Science on This Week @NASA – July 14, 2023",
+  "nasa-v-ksc_081704_robonaut",
+  "pixabay-v-168502",
+  "pixabay-v-281265",
+  "pixabay-v-164807"
  ]
 }
