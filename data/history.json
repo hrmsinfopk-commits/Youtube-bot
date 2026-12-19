@@ -4759,6 +4759,132 @@
      "only 50% of scenes have fitting pictures"
     ]
    }
+  },
+  {
+   "date": "2026-12-19 18:02",
+   "type": "long",
+   "title": "How Icebreakers Crush 3-Meter Ice Without Getting Stuck",
+   "topic": "How Do Icebreakers Crush Meters-Thick Ice Without Getting Stuck - A massive steel ship drives straight into solid, meters-thick arctic ice instead of steering around it, yet uses its own weight to crack the frozen barrier rather than brute engine force.",
+   "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
+   "youtube_id": "7wjSVgwc7QQ",
+   "voice": "Charon",
+   "seconds": 208.9,
+   "scene_times": [
+    [
+     0.0,
+     "If a conventional cargo vessel rammed Arctic pack ice at full speed, its razor-sharp bow w"
+    ],
+    [
+     9.5,
+     "Yet specialized polar icebreakers drive directly into solid frozen sheets several meters t"
+    ],
+    [
+     20.5,
+     "How can a massive steel vessel drive straight into three-meter-thick Arctic ice without cr"
+    ],
+    [
+     30.0,
+     "Icebreakers do not slice ice like floating axes; instead, engineers build them with rounde"
+    ],
+    [
+     40.9,
+     "When encountering a frozen sheet, forward thrust pushes the sloped bow straight upward ont"
+    ],
+    [
+     50.8,
+     "With its weight unsupported by water, pure gravity takes over: the downward force snaps th"
+    ],
+    [
+     66.9,
+     "Breaking the surface is only half the battle, because surrounding floes exert thousands of"
+    ],
+    [
+     77.3,
+     "To survive that grinding grip, shipwrights fortify the waterline with reinforced steel pla"
+    ],
+    [
+     90.1,
+     "Submerged compressors then blast high-pressure air through hull nozzles, creating a contin"
+    ],
+    [
+     101.4,
+     "Yet when Arctic winds shove multi-year ridges together, even bubble-coated hulls can freez"
+    ],
+    [
+     113.7,
+     "When stuck, the ship executes a violent internal water waltz using high-speed cross-floodi"
+    ],
+    [
+     122.5,
+     "Massive pumps rapidly shift thousands of gallons of ballast water from side to side in sec"
+    ],
+    [
+     131.0,
+     "This deliberate side-to-side roll widens the carved channel, crushes encroaching ice edges"
+    ],
+    [
+     148.1,
+     "The answer lies in atomic muscle: the most formidable icebreakers carry onboard nuclear re"
+    ],
+    [
+     162.1,
+     "That atomic plant feeds heavy electric motors turning giant steel propellers shielded insi"
+    ],
+    [
+     172.6,
+     "This relentless torque lets the ship carve uninterrupted through solid ice up to three met"
+    ],
+    [
+     184.9,
+     "An icebreaker conquers the frozen Arctic not by ramming it, but by climbing atop the sheet"
+    ],
+    [
+     197.6,
+     "If pushing the absolute limits of heavy machinery excites your inner engineer, join us at "
+    ]
+   ],
+   "format": "big question",
+   "why": "Explainer videos about extreme engineering and heavy transport consistently pull tens of millions of views (e.g., How Aircraft Carriers Stop a 30-Ton Jet with over 33M views). This question taps into a satisfying physical contradiction—how a ship overcomes an unyielding frozen ocean using geometry and gravity instead of pure speed.",
+   "facts": [
+    "Icebreaker ships are built with rounded, sloped bows rather than sharp, piercing blades used by standard cargo vessels.",
+    "When an icebreaker meets a solid sheet of ice, it does not ram it horizontally; it drives its bow directly upward onto the ice surface.",
+    "As the ship's massive forward weight is pushed up onto the ice, gravity causes the ice sheet to snap downward under the intense pressure.",
+    "The hull of an icebreaker is constructed from ultra-thick, high-strength steel, often up to 50 millimeters or more thick near the waterline to resist crushing forces.",
+    "Special abrasion-resistant coatings are applied to the hull to reduce friction as the ship slides over jagged chunks of broken ice.",
+    "Powerful diesel-electric or nuclear propulsion systems provide the immense torque needed to maintain forward momentum against heavy resistance.",
+    "Icebreakers feature specialized internal water ballast tanks that can rapidly pump thousands of gallons of water from side to side in seconds.",
+    "This rapid shifting of ballast water rocks the ship side to side, preventing the vessel from getting pinched or trapped in the channel it just carved.",
+    "Some icebreakers are equipped with bubbling systems that force compressed air out from holes beneath the waterline to lubricate the hull with air and water bubbles.",
+    "The wedge-shaped hull design safely pushes the broken chunks of ice outward and underneath the surrounding ice sheet to clear a navigable channel.",
+    "Modern nuclear-powered icebreakers can operate continuously in polar regions for years without refueling, cutting through ice up to 3 meters thick.",
+    "The propellers of icebreakers are protected by thick steel cowlings and are engineered to withstand massive shock loads when churning through frozen debris."
+   ],
+   "keywords": [
+    "how icebreakers work",
+    "icebreaker ship engineering",
+    "how do ships break thick ice",
+    "polar icebreaker design",
+    "ice breaking hull shape",
+    "how do icebreakers not get stuck",
+    "nuclear icebreaker mechanism",
+    "extreme ship engineering",
+    "arctic exploration tech",
+    "how icebreakers ride up on ice",
+    "heavy transport explained",
+    "icebreaker bow design"
+   ],
+   "gate": {
+    "graphics": 6,
+    "own_share": 0.32,
+    "own_math": true,
+    "fact_fixes": 4,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5753,6 +5879,14 @@
   "nasa-v-ksc_081704_robonaut",
   "pixabay-v-168502",
   "pixabay-v-281265",
-  "pixabay-v-164807"
+  "pixabay-v-164807",
+  "pixabay-v-345613",
+  "pixabay-v-374122",
+  "wm-7919987",
+  "pixabay-v-147533",
+  "pixabay-v-147533",
+  "pixabay-v-131758",
+  "pixabay-v-236893",
+  "pixabay-v-36085"
  ]
 }

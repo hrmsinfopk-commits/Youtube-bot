@@ -1,75 +1,107 @@
-[05:07:32] Channel: Tomorrowly (future, mode=facts)
-[05:07:32] Format today: news
-[05:07:42] News headlines collected: 166
-[05:07:45] YouTube videos analysed: 76
-[05:08:16] Gemini OK (gemini-3.8-flash)
-[05:08:16] Topic 'Why NASA Found a Moving Structure at the Edge of Our Solar System' repeats recent video 'How Astronomers Found an 'Invincible' Star That Survived Its Own Super' - choosing again
-[05:08:40] Gemini OK (gemini-3.8-flash)
-[05:08:48] Gemini OK (gemini-3.8-flash)
-[05:08:48] Trend topic: How James Webb Found the First Moons Outside Our Solar System | why: Space telescope breakthroughs command massive YouTube interest right now, with recent NASA telescope deep-dives generating 1.3M to 3.5M views, perfectly matching our channel's strongest performing niche. This fresh discovery provides a genuine cosmic first without the market saturation of routine rocket launches.
-[05:09:51] Gemini OK (gemini-3.8-flash)
-[05:09:51] Script length: 597 words
-[05:09:51] Uniqueness: 98% unique vs previous scripts
-[05:10:50] Gemini OK (gemini-3.8-flash)
-[05:10:50] Long script edited for flow (597 -> 485 words)
-[05:10:50] Script ready: How James Webb Detected the First Moons Outside Our Solar System (20 scenes)
-[05:10:50] Chapters: The Glare Barrier | The Infrared Wobble | The Orion Jewels | The Life Question | Verdict
-[05:12:22] Gemini OK (gemini-3.8-flash)
-[05:12:22] Gate title fix: The title asserts as fact that Webb detected the first exomoons, but these objects are unverified ca | How James Webb Detected the First Moons Outside Our Solar System -> Did James Webb Spot the First Moons Outside Our Solar System?
-[05:12:22] Gate fact fix [17]: The script states that our solar system harbors only 3 ocean moons, but the fact sheet lists these a
-[05:12:22] Gate fact fix [18]: The narration claims Webb answered the central question and proved exomoons can be detected, present
-[05:12:22] Gate (script): {"graphics": 4, "own_share": 0.26, "own_math": true, "fact_fixes": 3, "source_overlap": 0.0, "script_ok": true, "problems": []}
-[05:12:22] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
-[05:12:43] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[05:12:47] Captions aligned to the voice (145 words)
-[05:13:09] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[05:13:11] Captions aligned to the voice (144 words)
-[05:13:34] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[05:13:36] Captions aligned to the voice (142 words)
-[05:13:47] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[05:13:48] Captions aligned to the voice (68 words)
-[05:14:09] Captions aligned to the voice (503 words)
-[05:14:09] Graphics theme: footage
-[05:14:49] Own graphics: 4
-[05:15:26] Picture editor: 192/201 previews loaded
-[05:15:49] Gemini OK (gemini-3.8-flash)
-[05:16:07] Gemini OK (gemini-3.8-flash)
-[05:16:32] Gemini OK (gemini-3.8-flash)
-[05:16:46] Gemini OK (gemini-3.8-flash)
-[05:17:05] Gemini OK (gemini-3.8-flash)
-[05:17:28] Gemini OK (gemini-3.8-flash)
-[05:17:35] Gemini OK (gemini-3.8-flash)
-[05:17:35] Footage check: kept 18 fitting clips, 6 scenes had nothing fitting
-[05:17:43] Second footage search for 6 scenes
-[05:17:44] Picture editor: 64/67 previews loaded
-[05:18:16] Gemini OK (gemini-3.8-flash)
-[05:18:35] Gemini OK (gemini-3.8-flash)
-[05:19:00] Gemini OK (gemini-3.8-flash)
-[05:19:00] Footage check: kept 7 fitting clips, 1 scenes had nothing fitting
-[05:19:30] Download failed: 403 Client Error: Forbidden for url: https://live.staticflickr.com/65535/51413202793_17b718f050_b.jp
-[05:19:30] Download failed: 403 Client Error: Forbidden for url: https://live.staticflickr.com/6005/5961539163_cf8ea52753_b.jpg
-[05:19:56] Image HTTP 503 (try 1)
-[05:20:11] Image HTTP 402 (try 2)
-[05:20:27] Image HTTP 402 (try 3)
-[05:20:56] Footage ready for 20 scenes
-[05:21:33] Gate (visuals): fit 100%, concept 0%, fallback 0
-[05:21:36] Freesound CC0 sound 'digital beep': beepD.mp3 (id 237712)
-[05:21:37] Freesound CC0 sound 'computer beep': beepD.mp3 (id 237712)
-[05:21:38] Freesound CC0 sound 'whoosh': ESE - WHOOSH - EPIC - Sword Smith.wav (id 475893)
-[05:21:40] Freesound CC0 sound 'low bass hit': Sub Drop Smooth.wav (id 428073)
-[05:21:41] Freesound CC0 sound 'subtle chime': Starry_UI_Click_63 (id 876010)
-[05:22:22] 48 clips rendered
-[05:22:22] Final render started
-[05:23:23] Freesound CC0 music: Orchestral Score 1 - Mastered WITH Stereo Imaging.wav (id 621289)
-[05:24:35] Video ready: 20261213_0521_future_long.mp4 (227.0s)
-[05:24:35] Thumbnails for Test & Compare: thumbnails/20261213_0521_future_long/
-[05:24:37] Upload 11%
-[05:24:37] Upload 23%
-[05:24:37] Upload 34%
-[05:24:38] Upload 46%
-[05:24:38] Upload 58%
-[05:24:38] Upload 69%
-[05:24:38] Upload 81%
-[05:24:38] Upload 93%
-[05:24:39] Uploaded: https://youtu.be/zslPTbApMeY
-[05:24:40] Thumbnail set
+[17:30:20] Channel: Tomorrowly (future, mode=facts)
+[17:30:20] Format today: big question
+[17:30:23] YouTube videos analysed: 60
+[17:30:24] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[17:31:29] Gemini OK (gemini-flash-latest)
+[17:31:29] Topic 'Why Can't We Shoot Nuclear Waste Into the Sun?' repeats recent video 'How the Sun's Invisible Shield Defends Our Solar System - Busting the ' - choosing again
+[17:31:31] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[17:31:41] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[17:32:06] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[17:32:07] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[17:32:34] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[17:32:34] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[17:32:37] Gemini OK (gemini-flash-lite-latest)
+[17:32:37] Trend topic: How Do Icebreakers Crush Meters-Thick Ice Without Getting Stuck | why: Explainer videos about extreme engineering and heavy transport consistently pull tens of millions of views (e.g., How Aircraft Carriers Stop a 30-Ton Jet with over 33M views). This question taps into a satisfying physical contradiction—how a ship overcomes an unyielding frozen ocean using geometry and gravity instead of pure speed.
+[17:35:37] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[17:37:14] Gemini OK (gemini-flash-latest)
+[17:37:14] Script length: 591 words
+[17:37:14] Uniqueness: 98% unique vs previous scripts
+[17:39:50] Gemini OK (gemini-3.8-flash)
+[17:39:50] Long script edited for flow (591 -> 476 words)
+[17:39:50] Script ready: How Icebreakers Crush 3-Meter Ice Without Getting Stuck (18 scenes)
+[17:39:50] Chapters: The Bow Contradiction | Climbing The Ice | The Friction Trap | The Ballast Waltz | Atomic Muscle | The Payoff
+[17:41:15] Gemini OK (gemini-3.8-flash)
+[17:41:15] Gate fact fix [1]: Claiming that icebreakers plow through multi-meter ice 'without slowing down' is an untrue exaggerat
+[17:41:15] Gate fact fix [11]: The figures of 500 metric tons, a 30-meter beam, 30 seconds, and 15,000 ton-meters of torque are inv
+[17:41:15] Gate fact fix [14]: Icebreaker propellers are not made of bronze; bronze cannot withstand the extreme shock loads of chu
+[17:41:15] Gate fact fix [16]: Claiming that ballast systems and nuclear thrust 'guarantee it never gets stuck' uses a false absolu
+[17:41:15] Gate (script): {"graphics": 6, "own_share": 0.32, "own_math": true, "fact_fixes": 4, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[17:41:15] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[17:41:40] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[17:41:43] Captions aligned to the voice (161 words)
+[17:42:05] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[17:42:07] Captions aligned to the voice (145 words)
+[17:42:28] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[17:42:30] Captions aligned to the voice (160 words)
+[17:42:37] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[17:42:53] Captions aligned to the voice (490 words)
+[17:42:53] Graphics theme: footage
+[17:44:10] Own graphics: 6
+[17:44:30] Picture editor: 102/111 previews loaded
+[17:45:37] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[17:48:38] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[17:49:31] Gemini OK (gemini-3.8-flash)
+[17:50:50] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[17:50:56] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[17:51:25] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[17:51:52] Gemini OK (gemini-flash-latest)
+[17:51:52] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[17:52:24] Gemini OK (gemini-flash-latest)
+[17:52:24] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[17:52:24] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[17:52:50] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[17:52:50] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[17:53:15] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[17:53:36] Gemini OK (gemini-flash-lite-latest)
+[17:53:36] Footage check: kept 11 fitting clips, 4 scenes had nothing fitting
+[17:53:41] Second footage search for 4 scenes
+[17:53:42] Picture editor: 30/36 previews loaded
+[17:54:07] Gemini OK (gemini-flash-lite-latest)
+[17:54:10] Gemini OK (gemini-flash-lite-latest)
+[17:54:10] Footage check: kept 0 fitting clips, 4 scenes had nothing fitting
+[17:54:23] Download failed: 429 Client Error: Too Many Requests (015d12c) for url: https://upload.wikimedia.org/wikipedia/common
+[17:54:24] Image HTTP 402 (try 1)
+[17:54:40] Image HTTP 402 (try 2)
+[17:54:56] Image HTTP 402 (try 3)
+[17:55:12] Image HTTP 402 (try 1)
+[17:55:28] Image HTTP 402 (try 2)
+[17:55:44] Image HTTP 402 (try 3)
+[17:55:57] Download failed: file too big (101 MB)
+[17:55:57] Download failed: file too big (101 MB)
+[17:56:01] Image HTTP 402 (try 1)
+[17:56:17] Image HTTP 402 (try 2)
+[17:56:33] Image HTTP 402 (try 3)
+[17:56:49] Image HTTP 402 (try 1)
+[17:57:05] Image HTTP 402 (try 2)
+[17:57:21] Image HTTP 402 (try 3)
+[17:57:46] Footage ready for 18 scenes
+[17:58:37] Gate (visuals): fit 100%, concept 0%, fallback 0
+[17:58:39] Freesound CC0 sound 'metal crash': S10-14 Heavy metal objets crashing on stone floor; 3 takes.wav (id 675461)
+[17:58:41] Freesound CC0 sound 'ice cracking': Ice Crack 3 (id 262633)
+[17:58:42] Freesound CC0 sound 'engine rev': Hover vehicle rev loop (id 348856)
+[17:58:44] Freesound CC0 sound 'thunder': thunder4.wav (id 693877)
+[17:58:47] Freesound CC0 sound 'groan': Heavy Door Creaking_04.wav (id 455319)
+[17:58:48] Freesound CC0 sound 'bubbles': matrix bubbles low freq.clip.SRBD.wav (id 534889)
+[17:58:50] Freesound CC0 sound 'wind': tree_creak_2 (id 797992)
+[17:58:51] Freesound CC0 sound 'whoosh': whoosh low (id 830856)
+[17:58:53] Freesound CC0 sound 'ice cracking': Ice Crack 1 (id 262635)
+[17:58:55] Freesound CC0 sound 'electric motor': Drill bit falling 03.wav (id 418488)
+[17:59:36] 43 clips rendered
+[17:59:36] Final render started
+[18:01:20] Freesound CC0 music: Emotional Spiritual Soundtrack - Respect (id 603711)
+[18:02:35] Video ready: 20261219_1758_future_long.mp4 (208.9s)
+[18:02:35] Thumbnails for Test & Compare: thumbnails/20261219_1758_future_long/
+[18:02:36] Upload 7%
+[18:02:37] Upload 15%
+[18:02:37] Upload 23%
+[18:02:37] Upload 31%
+[18:02:37] Upload 39%
+[18:02:37] Upload 47%
+[18:02:37] Upload 55%
+[18:02:38] Upload 63%
+[18:02:38] Upload 71%
+[18:02:38] Upload 79%
+[18:02:38] Upload 87%
+[18:02:38] Upload 94%
+[18:02:39] Uploaded: https://youtu.be/7wjSVgwc7QQ
+[18:02:42] Thumbnail set
