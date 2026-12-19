@@ -4885,6 +4885,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-19 18:16",
+   "type": "short",
+   "title": "Why NASA Is Upgrading Space Communications With Lasers #shorts",
+   "topic": "How NASA Sends Data Using Lasers Instead of Radio Waves - Explain the radical physics of how NASA replaces traditional radio antennas with laser beams to beam high-definition data across millions of miles of deep space without losing signal quality.",
+   "style": "Before vs now: how this used to work vs what just changed",
+   "youtube_id": "9lpEjQ1KjV4",
+   "voice": "Charon",
+   "seconds": 33.0,
+   "scene_times": [
+    [
+     0.0,
+     "Deep space probes still talk to Earth using primitive radio waves that crawl across the so"
+    ],
+    [
+     7.2,
+     "Those radio signals crawl at snail's pace over millions of miles."
+    ],
+    [
+     12.7,
+     "Now, NASA is trading radio for focused laser beams to beam heavy data files."
+    ],
+    [
+     18.9,
+     "At NASA's Glenn Research Center, engineers proved this optical link."
+    ],
+    [
+     23.4,
+     "Thick clouds block or distort the laser signal."
+    ],
+    [
+     26.3,
+     "If optical links excite you, Tomorrowly tracks the tech beaming our cosmic future."
+    ]
+   ],
+   "format": "news",
+   "why": "High-tech space breakthroughs and NASA communications historically perform exceptionally well on our channel, outperforming abstract tech. This capitalizes on fresh NASA news from the past week with zero crowded mainstream competition on the exact mechanism.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.19,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5887,6 +5938,16 @@
   "pixabay-v-147533",
   "pixabay-v-131758",
   "pixabay-v-236893",
-  "pixabay-v-36085"
+  "pixabay-v-36085",
+  "pixabay-v-26967",
+  "pixabay-v-26968",
+  "pixabay-v-219221",
+  "pixabay-v-76395",
+  "pixabay-v-16163",
+  "pixabay-v-10851",
+  "pixabay-v-41276",
+  "pixabay-v-209690",
+  "pixabay-v-137084",
+  "pixabay-v-18246"
  ]
 }
