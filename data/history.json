@@ -4936,6 +4936,61 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-20 18:24",
+   "type": "short",
+   "title": "How Icebreakers Break 3-Meter Ice Without Getting Stuck #shorts",
+   "topic": "How Do Icebreakers Crush Meters-Thick Ice Without Getting Stuck - A massive steel ship drives straight into solid, meters-thick arctic ice instead of steering around it, yet uses its own weight to crack the frozen barrier rather than brute engine force. - short teaser of our full video",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "youtube_id": "oqiNxj2xfMU",
+   "voice": "Charon",
+   "seconds": 27.6,
+   "scene_times": [
+    [
+     0.0,
+     "Polar icebreakers almost never ram directly into frozen sheets."
+    ],
+    [
+     5.0,
+     "What if you drove an entire ship onto ice?"
+    ],
+    [
+     8.9,
+     "The rounded bow climbs upward until ice snaps downward."
+    ],
+    [
+     13.4,
+     "That breaks sheets up to three meters thick."
+    ],
+    [
+     16.3,
+     "To avoid getting pinched, rapid ballast tanks rock sideways."
+    ],
+    [
+     20.3,
+     "Submerged air bubbles lubricate the fifty-millimeter steel hull."
+    ],
+    [
+     24.6,
+     "What happens if the ice won't crack?"
+    ]
+   ],
+   "format": "teaser",
+   "why": "Teaser for our newest long video",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.15,
+    "fact_fixes": 3,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.14,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -5948,6 +6003,12 @@
   "pixabay-v-41276",
   "pixabay-v-209690",
   "pixabay-v-137084",
-  "pixabay-v-18246"
+  "pixabay-v-18246",
+  "pixabay-v-150938",
+  "pixabay-v-150945",
+  "pixabay-v-271672",
+  "pixabay-v-49883",
+  "pixabay-v-207981",
+  "pixabay-v-27983"
  ]
 }
