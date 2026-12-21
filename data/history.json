@@ -4991,6 +4991,57 @@
     "concept_share": 0.14,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-21 22:09",
+   "type": "short",
+   "title": "Why Rockets Don't Burn Up During Launch #shorts",
+   "topic": "Why Don't Rockets Burn Up on the Way Up? - Rockets accelerate to 17,500 mph to reach orbit, but they only burn in a 1,600°C plasma fireball when coming back down.",
+   "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
+   "youtube_id": "Wp-RS8wcT5A",
+   "voice": "Charon",
+   "seconds": 38.1,
+   "scene_times": [
+    [
+     0.0,
+     "Rockets reach seventeen thousand five hundred miles per hour without burning up."
+    ],
+    [
+     6.1,
+     "Surprising fact one: they climb through thick air under Mach two."
+    ],
+    [
+     11.0,
+     "Fact two: orbital speed only unlocks sixty miles up, where air vanishes."
+    ],
+    [
+     18.4,
+     "Fact three: reentry heat isn't friction, but air getting violently compressed."
+    ],
+    [
+     24.0,
+     "The real limit: carrying fuel to brake is impossible, making atmospheric fire mandatory."
+    ],
+    [
+     31.9,
+     "If extreme spaceflight surprises you, Tomorrowly tracks how machines conquer orbit."
+    ]
+   ],
+   "format": "big question",
+   "why": "Explainer videos on space physics and vehicle survival routinely cross tens of millions of views because audiences love counter-intuitive engineering paradoxes. Viewers who take launch and re-entry for granted are instantly hooked by the realization that orbital speed is achieved in both directions, yet only one direction catches fire.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.18,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.17,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6009,6 +6060,10 @@
   "pixabay-v-271672",
   "pixabay-v-49883",
   "pixabay-v-207981",
-  "pixabay-v-27983"
+  "pixabay-v-27983",
+  "pixabay-v-223",
+  "nasa-v-Sentinel-6B Launch from Space Launch Complex 4 East; and landing",
+  "pixabay-v-192936",
+  "nasa-v-JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space"
  ]
 }

@@ -1,87 +1,78 @@
 {
- "topic": "How NASA Sends Data Using Lasers Instead of Radio Waves",
- "angle": "Explain the radical physics of how NASA replaces traditional radio antennas with laser beams to beam high-definition data across millions of miles of deep space without losing signal quality.",
- "why": "High-tech space breakthroughs and NASA communications historically perform exceptionally well on our channel, outperforming abstract tech. This capitalizes on fresh NASA news from the past week with zero crowded mainstream competition on the exact mechanism.",
+ "topic": "Why Don't Rockets Burn Up on the Way Up?",
+ "angle": "Rockets accelerate to 17,500 mph to reach orbit, but they only burn in a 1,600°C plasma fireball when coming back down.",
+ "why": "Explainer videos on space physics and vehicle survival routinely cross tens of millions of views because audiences love counter-intuitive engineering paradoxes. Viewers who take launch and re-entry for granted are instantly hooked by the realization that orbital speed is achieved in both directions, yet only one direction catches fire.",
  "keywords": [
-  "NASA quantum communications",
-  "space laser communication",
-  "NASA laser data",
-  "how laser communication works in space",
-  "deep space communication",
-  "NASA technology",
-  "optical communications in space",
-  "space news 2026",
-  "NASA Glenn Research Center",
-  "lasers vs radio waves space",
-  "quantum communications space",
-  "NASA latest technology",
-  "how NASA talks to spacecraft"
+  "why rockets don't burn up during launch",
+  "atmospheric reentry heating explained",
+  "rocket launch speed vs reentry",
+  "why spaceships only burn coming down",
+  "max q rocket launch physics",
+  "how spacecraft survive reentry",
+  "orbital velocity heat shield physics",
+  "compression heating vs friction in space",
+  "shockwave plasma reentry explained",
+  "spacecraft heat shield science"
  ],
  "facts": [
-  "NASA experts recently conducted successful tests sending individual particles of light between an aircraft and a ground station.",
-  "The research was carried out at NASA’s Glenn Research Center.",
-  "This technology is designed to help create a future of highly secure quantum communications.",
-  "Traditional spacecraft communication relies on radio frequency waves, which spread out over vast distances and lower data transfer rates.",
-  "Laser communication uses optical frequencies, allowing vastly higher data capacity and faster transmission speeds across the solar system.",
-  "Photons are beamed directly between targets, making interception significantly harder compared to omnidirectional radio waves.",
-  "Atmospheric interference like clouds and turbulence presents a major challenge for beaming laser signals through Earth's air.",
-  "Airborne and space-based relays help bypass thick layers of the atmosphere to maintain stable optical links.",
-  "Replacing massive telescopes with compact arrays has the potential to greatly enhance deep-space laser communications.",
-  "Rapid laser steering mirrors make space-based internet through low Earth orbit satellites possible.",
-  "Claim: South Korea plans to deploy a lunar orbital communications satellite by the year 2029.",
-  "Claim: This South Korean mission intends to test laser optical communications over a distance of 380,000 kilometers.",
-  "Claim: The upcoming South Korean lunar communications satellite project will be led by the private sector.",
-  "A recent academic paper outlines a concept for a robot that uses lasers to hover and explore lunar caves."
+  "To reach low Earth orbit, an object must travel horizontally at roughly 17,500 miles per hour (28,000 kilometers per hour), or about Mach 25.",
+  "During atmospheric reentry, returning spacecraft plunge into the atmosphere at this full orbital velocity, creating an incandescent plasma sheath reaching temperatures between 1,500°C and 1,650°C (2,700°F to 3,000°F).",
+  "During launch, rockets do not burn up because they travel relatively slowly through the dense lower atmosphere and only reach extreme hypersonic speeds after reaching the near-vacuum of space.",
+  "A standard orbital rocket spends its first 60 to 90 seconds climbing almost vertically through the thickest layer of the atmosphere, usually staying under Mach 2.",
+  "The moment of peak mechanical stress on a launching rocket is called 'Max Q' (maximum dynamic pressure), typically occurring between 10 and 15 kilometers above Earth.",
+  "At the altitude of Max Q, the rocket travels fast enough to stress its metal skin, but not fast enough to generate destructive compressive heat.",
+  "A rocket only tilts sideways and accelerates toward its orbital speed of Mach 25 after clearing 100 kilometers in altitude, crossing the Kármán line into the thermosphere.",
+  "Above 100 kilometers, atmospheric density is millions of times lower than at sea level, meaning there are far too few gas molecules to produce meaningful compression or heating.",
+  "Reentry heating is not primarily caused by surface friction, but by extreme adiabatic gas compression in front of the descending craft.",
+  "Because returning spacecraft travel faster than the speed of sound, gas molecules cannot move out of the way in time and get jammed into a superheated shockwave called a bow shock.",
+  "Rockets launching from Earth spend roughly 90% of their total mass on propellant just to lift themselves out of the atmosphere before hitting orbital speeds.",
+  "A returning spacecraft cannot carry enough heavy fuel to fire rocket engines backwards to slow down gently, forcing it to use Earth's atmosphere as a natural brake.",
+  "If a rocket attempted to fly at Mach 25 at sea level, atmospheric compression heating would disintegrate and incinerate the entire structure in less than a second.",
+  "Ascending rockets are shaped like sharp, aerodynamic needles to minimize drag in thick air, whereas returning spacecraft are blunt to push the superheated plasma shockwave away from the hull."
  ],
  "long_format": null,
- "format": "news",
- "sources": [
-  {
-   "title": "NASA Takes Quantum Communications to Skies",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/"
-  }
- ],
+ "format": "big question",
+ "sources": [],
  "youtube_top": [
   {
-   "title": "This 3-in-1 Washing Machine Is INSANE! 😳🧺 Wash, Dry & Press?! #shorts #short #song #viral #fyp",
-   "views": 29634241
+   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
+   "views": 131637151
   },
   {
-   "title": "Samsung Galaxy S27 Ultra Cobalt Violet #noads #tiktok #usa",
-   "views": 23451901
+   "title": "Ariana Grande - hate that i made you love me (official music video)",
+   "views": 130078928
   },
   {
-   "title": "Samsung vs iPhone",
-   "views": 18517080
+   "title": "What happens when you don't pay attention #bear #wildanimals #animalencounters #scare #shorts",
+   "views": 129644699
   },
   {
-   "title": "Rubik Mustahil VS Robot! 🤖 #harizazizan #malaysia #indonesia #rubikscube",
-   "views": 11555848
+   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
+   "views": 117781565
   },
   {
-   "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
-   "views": 10989678
+   "title": "Why Building React Differently To Earthquakes 😳",
+   "views": 110137229
   },
   {
-   "title": "How Did IShowSpeed's Robot Dog Set Him on Fire? 🤖",
-   "views": 9456342
+   "title": "Build It, Go There!",
+   "views": 95076262
   },
   {
-   "title": "ChatGPT can put shredded documents back together??",
-   "views": 8791383
+   "title": "How Electrical Outlets Work 🤔",
+   "views": 79393504
   },
   {
-   "title": "The Robots are gonna TAKE OVER😭🤖",
-   "views": 6002853
+   "title": "Olivia Rodrigo - the cure (Official Music Video)",
+   "views": 78243398
   },
   {
-   "title": "The robot actually listened to him | Real Steel (2011) |  #shorts",
-   "views": 5693507
+   "title": "What Happened When We Flipped Our Kids",
+   "views": 76014199
   },
   {
-   "title": "Asi fue la LLUVIA de Estrellas 2026 ☄️😱 #mrrelevante #momentosépicos #culturapop",
-   "views": 5604360
+   "title": "Flying A Plane With No Pilot 😱",
+   "views": 73643984
   }
  ]
 }
