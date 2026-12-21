@@ -1,88 +1,51 @@
 {
  "shorts_rules": [
-  "Hook with a tangible physical paradox or catastrophic threat within the first 3 seconds; never open with a passive corporate or news announcement like '[Entity] just revealed'.",
-  "Ban technical terms and engineering jargon in the first 6 seconds; state the mystery in pure everyday sensory language before naming mechanisms like 'coronagraph' or 'aerodynamic refraction'.",
-  "Anchor every primary metric to an intuitive physical metaphor (e.g., pressure shown as stacked trucks, vacuum shown as a crumpled can) rather than raw metric figures alone.",
-  "Bust an intuitive viewer misconception before revealing the actual solution to build cognitive tension in the middle beat.",
-  "Structure 30-35 second question scripts into a rapid two-step loop: introduce the initial failure mode, then reveal the precise engineering workaround.",
-  "Lock voiceover pacing between 2.4 and 2.7 words per second (50-65 words for 20-25s news; 75-90 words for 30-35s big questions) to prevent listener fatigue.",
-  "Never introduce abstract physics without simultaneous on-screen visual proof, such as animated vector arrows, cutaways, or density particles.",
-  "Transition directly from the technical payoff into a provocative discussion question before the sign-off to convert views into comment engagement.",
-  "Integrate the Tomorrowly sign-off into the final conceptual punchline in under 4 seconds, avoiding formulaic promotional phrases that trigger swipe-away."
+  "Name the core topic or present a shocking physical problem within the first 3 seconds to prevent early drop-off.",
+  "Avoid dense technical jargon, historical background, or slow exposition during the 5 to 7-second mark where viewer drop-off is highest.",
+  "Make abstract measurements and massive numbers feelable by translating them into everyday spatial or temporal scales like light travel time or human objects.",
+  "Structure the script in clear logical steps progressing from a foundational concept or problem to its mechanical solution.",
+  "Keep narration pacing between 2.5 and 3.2 words per second to ensure high information density without feeling rushed.",
+  "Conclude every Short with a fresh, natural sign-off mentioning Tomorrowly instead of repetitive catchphrases.",
+  "End with a thought-provoking question or an open statement that actively drives comment section engagement."
  ],
  "visual_sound_notes": [
-  "Use 2.8 to 3.5 visual changes or focal zooms per 10 seconds, matching every visual cut directly to narrative nouns rather than letting b-roll run loose.",
-  "Render internal or invisible engineering mechanics as cross-section cutaways and transparent 3D layers rather than relying solely on surface-level real footage.",
-  "Burn in 2-to-4 word kinetic captions with distinct color highlights on keywords to retain the large segment of sound-off mobile viewers.",
-  "Underlay narrative audio with tactile foley and sound effects (hydraulic releases, spark snaps, pressure hums) balanced under a restrained documentary music bed."
+  "Use high-quality 3D animations or CGI simulations that directly match the narration and visualize invisible processes like internal pipes or underwater engineering.",
+  "Maintain a fast visual pace with an average of 2 to 2.5 cuts every 10 seconds to hold continuous viewer attention.",
+  "Display medium-sized, bold captions with 3-5 words at a time, highlighting critical keywords in contrasting accent colors.",
+  "Layer upbeat, energetic documentary background music slightly below voiceover volume, complemented by crisp mechanical or environmental sound effects."
  ],
  "typical": {
-  "seconds": 30,
-  "words_per_second": 2.5,
-  "cuts_per_10_seconds": 3.1
+  "seconds": 35,
+  "words_per_second": 3.0,
+  "cuts_per_10_seconds": 2.2
  },
- "summary_roman_urdu": "Viral science videos ka sab se bara secret yeh hai ke wo boring news updates ki tarah shuru nahi hoteen, balkay kisi herat-angez paradox ya physical khatray se hook karti hain. Hamari videos 4 se 5 seconds par is liye drop ho rahi hain kyunki hum shuru mein hi 'China revealed' ya 'coronagraph' jaise dry alfaaz bol dete hain baghair stakes create kiye. Audience un numbers aur facts ko yaad rakhti hai jinhein soda can, pressure cooker ya stacked trucks jaisi aam misalon se feel karwaya jaye. Aainda script mein topic pehle 3 seconds mein wazeh karna hai, darmiyan mein problem-solution pacing maintain karni hai, aur Tomorrowly ke sign-off se pehle comments ke liye ek behtareen sawal zaroor daalna hai.",
- "updated": "2026-12-15",
+ "summary_roman_urdu": "Is mahine viral Shorts mein visual shock, 3D animations aur strong questions ka istemal sab se zyada kaam kar raha hai. Humari pichli videos mein 5 se 7 seconds ke beech log isliye chhod rahe hain kyunki wahan ya toh background information zyada thi ya hook kamzor tha. Humein shuruwat bilkul seedhi aur asardaar rakhni hogi taaki viewer pehle 3 seconds mein topic samajh jaye. Aakhri hissay mein comments barhane ke liye ek behtar aur alag sawal ya natural sign-off add karna zaroori hai. Visuals mein 3D animations aur fast cuts ko mazeed behtar banakar hum retention ko aur upar le ja sakte hain.",
+ "updated": "2026-12-21",
  "studied": [
   {
-   "title": "गहरी नदी के ५० फुट बहते पानी के बीच Bridge का पिलर कैसे बनाते हैं? 😱 #shorts #shortsfeed",
-   "views": 51383723,
-   "id": "4X1UDjaGlM0"
-  },
-  {
-   "title": "Amazing LED Bulb Cool Hack 💡😱 | DIY Science Experiment #shorts",
-   "views": 28457532,
-   "id": "un341xRT-SQ"
-  },
-  {
-   "title": "How A Tiny Bird Solved High Speed Bullet Train Physics #shorts",
-   "views": 22543393,
-   "id": "Z7aUqz03TTY"
-  },
-  {
-   "title": "तेज़ बारिश में २५,०००V के खुले तार से Train में करंट क्यों नहीं फैलता? 😱 #shorts #shortsfeed",
-   "views": 20580571,
-   "id": "UzZPscegtFs"
-  },
-  {
-   "title": "The Future of Military Technology! Aman Sharma",
-   "views": 16935713,
-   "id": "ltPk1fsbZFw"
-  },
-  {
-   "title": "Kolkata Underwater Metro कैसे बनी? असली Engineering",
-   "views": 14857099,
-   "id": "YUdMA8ClhYU"
-  },
-  {
-   "title": "Astronauts Caught Rare \"Red Sprite\" Lightning Shooting Into Space From The ISS!",
-   "views": 12820033,
-   "id": "qEhiTlEWh6I"
-  },
-  {
    "title": "Tyre evolution #science #fun #shorts #entertainment",
-   "views": 12511566,
+   "views": 12604346,
    "id": "EFpEdaZh9yw"
   },
   {
-   "title": "This New Cast Technology Looks Incredible! 🔥",
-   "views": 11617569,
-   "id": "xHkT7JwOiUY"
-  },
-  {
-   "title": "Bro Just Explained the Future of Computing 🤯 #nvidia #shorts",
-   "views": 11463331,
-   "id": "Z-HYbC9sfGQ"
-  },
-  {
-   "title": "Rocket Stove Making Full Complete #short #video || R.S Electrical Adviser",
-   "views": 10904672,
-   "id": "njjWtiuHOa0"
-  },
-  {
    "title": "Underwater Bridge Pillar का ये Secret 99% लोग नहीं जानते! 😱🌉 #shorts #facts",
-   "views": 9252127,
+   "views": 9792001,
    "id": "sYOTAsA5PMU"
+  },
+  {
+   "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
+   "views": 8734697,
+   "id": "nVRrtW7EsqY"
+  },
+  {
+   "title": "-50°C ठंड में भी अलास्का की तेल की पाइपलाइन क्यों नहीं जमती ? 😱 #shorts #shortsfeed",
+   "views": 8566959,
+   "id": "fV_tl1ocx_s"
+  },
+  {
+   "title": "Magic of Pascal's Law #science #fun #shorts #entertainment",
+   "views": 7495042,
+   "id": "-uw0GwctWt0"
   }
  ]
 }

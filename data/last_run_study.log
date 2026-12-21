@@ -1,50 +1,84 @@
-[03:36:26] Viral Shorts found: 44, studying 12
-[03:39:10] Gemini OK (gemini-3.8-flash)
-[03:39:10] Studied: गहरी नदी के ५० फुट बहते पानी के बीच Bridge का पिलर कैसे बनात (51,383,723 views) - hook: question + visual shock
-[03:43:26] Gemini error (gemini-3.8-flash): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-[03:44:46] Gemini OK (gemini-flash-latest)
-[03:44:46] Studied: Amazing LED Bulb Cool Hack 💡😱 | DIY Science Experiment #shor (28,457,532 views) - hook: visual shock
-[03:47:02] Gemini OK (gemini-3.8-flash)
-[03:47:02] Studied: How A Tiny Bird Solved High Speed Bullet Train Physics #shor (22,543,393 views) - hook: shocking number + question + visual shock
-[03:51:18] Gemini error (gemini-3.8-flash): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-[03:51:20] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[03:51:47] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[03:53:45] Gemini OK (gemini-flash-latest)
-[03:53:45] Studied: तेज़ बारिश में २५,०००V के खुले तार से Train में करंट क्यों न (20,580,571 views) - hook: visual shock + terrifying scenario question
-[03:58:01] Gemini error (gemini-3.8-flash): ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
-[03:58:19] Gemini OK (gemini-flash-latest)
-[03:58:19] Studied: The Future of Military Technology! Aman Sharma (16,935,713 views) - hook: contradiction / shocking capability
-[03:58:59] Gemini OK (gemini-3.8-flash)
-[03:58:59] Studied: Kolkata Underwater Metro कैसे बनी? असली Engineering (14,857,099 views) - hook: visual shock + prompt to imagine
-[03:59:25] Gemini OK (gemini-3.8-flash)
-[03:59:25] Studied: Astronauts Caught Rare "Red Sprite" Lightning Shooting Into  (12,820,033 views) - hook: contradiction / visual shock
-[03:59:55] Gemini OK (gemini-3.8-flash)
-[03:59:55] Studied: Tyre evolution #science #fun #shorts #entertainment (12,511,566 views) - hook: visual shock + progressive evolution hook
-[04:00:29] Gemini OK (gemini-3.8-flash)
-[04:00:29] Studied: This New Cast Technology Looks Incredible! 🔥 (11,617,569 views) - hook: visual shock
-[04:00:37] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[04:00:44] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[04:01:17] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[04:01:17] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[04:01:20] Gemini OK (gemini-flash-lite-latest)
-[04:01:20] Studied: Bro Just Explained the Future of Computing 🤯 #nvidia #shorts (11,463,331 views) - hook: named subject + shocking numbers + visual shock
-[04:05:19] Gemini OK (gemini-3.8-flash)
-[04:05:19] Studied: Rocket Stove Making Full Complete #short #video || R.S Elect (10,904,672 views) - hook: visual shock
-[04:05:19] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[04:05:19] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[04:05:47] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[04:05:55] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[04:05:57] Gemini OK (gemini-flash-lite-latest)
-[04:05:57] Studied: Underwater Bridge Pillar का ये Secret 99% लोग नहीं जानते! 😱🌉 (9,252,127 views) - hook: question about an invisible/underwater problem + visual fail
-[04:05:57] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[04:07:02] Gemini OK (gemini-flash-latest)
-[04:07:02] Playbook updated from 12 viral Shorts:
-[04:07:02]   - Hook with a tangible physical paradox or catastrophic threat within the first 3 seconds; never open with a passive corporate or news announcement like '[Entity] just revealed'.
-[04:07:02]   - Ban technical terms and engineering jargon in the first 6 seconds; state the mystery in pure everyday sensory language before naming mechanisms like 'coronagraph' or 'aerodynamic refraction'.
-[04:07:02]   - Anchor every primary metric to an intuitive physical metaphor (e.g., pressure shown as stacked trucks, vacuum shown as a crumpled can) rather than raw metric figures alone.
-[04:07:02]   - Bust an intuitive viewer misconception before revealing the actual solution to build cognitive tension in the middle beat.
-[04:07:02]   - Structure 30-35 second question scripts into a rapid two-step loop: introduce the initial failure mode, then reveal the precise engineering workaround.
-[04:07:02]   - Lock voiceover pacing between 2.4 and 2.7 words per second (50-65 words for 20-25s news; 75-90 words for 30-35s big questions) to prevent listener fatigue.
-[04:07:02]   - Never introduce abstract physics without simultaneous on-screen visual proof, such as animated vector arrows, cutaways, or density particles.
-[04:07:02]   - Transition directly from the technical payoff into a provocative discussion question before the sign-off to convert views into comment engagement.
-[04:07:02]   - Integrate the Tomorrowly sign-off into the final conceptual punchline in under 4 seconds, avoiding formulaic promotional phrases that trigger swipe-away.
+[16:51:51] Viral Shorts found: 35, studying 12
+[16:51:52] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:51:53] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:52:20] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:52:27] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:52:30] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:52:30] Could not study https://www.youtube.com/watch?v=ANcPabMDH14: Gemini failed: gemini-flash-lite-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Sp
+[16:52:34] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:52:38] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:53:04] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:53:15] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:53:18] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:53:18] Could not study https://www.youtube.com/watch?v=4X1UDjaGlM0: Gemini failed: gemini-flash-lite-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Sp
+[16:53:22] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:53:23] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:53:49] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:53:51] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:53:54] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:53:54] Could not study https://www.youtube.com/watch?v=7oNknTd5HRE: Gemini failed: gemini-flash-lite-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Sp
+[16:53:56] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:53:59] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:54:26] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[16:54:33] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:54:36] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:54:36] Could not study https://www.youtube.com/watch?v=ltPk1fsbZFw: Gemini failed: gemini-flash-lite-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Sp
+[16:54:36] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[16:54:42] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:55:07] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[16:55:09] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:55:10] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:55:10] Could not study https://www.youtube.com/watch?v=qEhiTlEWh6I: Gemini failed: gemini-flash-lite-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Sp
+[16:55:10] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[16:55:11] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[16:55:36] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[16:55:40] Gemini OK (gemini-flash-lite-latest)
+[16:55:40] Studied: Tyre evolution #science #fun #shorts #entertainment (12,604,346 views) - hook: visual shock + topic promise about evolution of car tires
+[16:55:44] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:56:13] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[16:56:17] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:56:17] Could not study https://www.youtube.com/watch?v=nVsRDGJ_K4w: Gemini failed: gemini-flash-lite-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Sp
+[16:56:17] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[16:56:45] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:56:45] Could not study https://www.youtube.com/watch?v=TnK0eWE-0cE: Gemini failed: gemini-flash-lite-latest: HTTP 503 {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Sp
+[16:56:52] Gemini OK (gemini-flash-lite-latest)
+[16:56:52] Studied: Underwater Bridge Pillar का ये Secret 99% लोग नहीं जानते! 😱🌉 (9,792,001 views) - hook: question + visual shock
+[16:56:57] Gemini OK (gemini-flash-lite-latest)
+[16:56:57] Studied: NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Human (8,734,697 views) - hook: named subject + emotional/dramatic hook (historical scientis
+[16:57:03] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:57:39] Gemini OK (gemini-flash-lite-latest)
+[16:57:39] Studied: -50°C ठंड में भी अलास्का की तेल की पाइपलाइन क्यों नहीं जमती  (8,566,959 views) - hook: question + impossible/contradictory premise (oil pipeline in
+[16:57:43] Gemini OK (gemini-flash-lite-latest)
+[16:57:43] Studied: Magic of Pascal's Law #science #fun #shorts #entertainment (7,495,042 views) - hook: question + visual demonstration of fluid pressure
+[16:57:44] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:58:10] Gemini error (gemini-flash-lite-latest): gemini-flash-lite-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usuall
+[16:58:38] Gemini OK (gemini-flash-lite-latest)
+[16:58:38] Playbook updated from 5 viral Shorts:
+[16:58:38]   - Name the core topic or present a shocking physical problem within the first 3 seconds to prevent early drop-off.
+[16:58:38]   - Avoid dense technical jargon, historical background, or slow exposition during the 5 to 7-second mark where viewer drop-off is highest.
+[16:58:38]   - Make abstract measurements and massive numbers feelable by translating them into everyday spatial or temporal scales like light travel time or human objects.
+[16:58:38]   - Structure the script in clear logical steps progressing from a foundational concept or problem to its mechanical solution.
+[16:58:38]   - Keep narration pacing between 2.5 and 3.2 words per second to ensure high information density without feeling rushed.
+[16:58:38]   - Conclude every Short with a fresh, natural sign-off mentioning Tomorrowly instead of repetitive catchphrases.
+[16:58:38]   - End with a thought-provoking question or an open statement that actively drives comment section engagement.
