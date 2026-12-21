@@ -1,30 +1,30 @@
-# 📊 Tomorrowly - Haftawar Report (2026-12-14)
+# 📊 Tomorrowly - Haftawar Report (2026-12-21)
 
 ## Monetization ki taraf safar
 
-- **Subscribers:** 55 / 1,000 (6%)
-- **Watch hours (12 mahine):** 165.1 / 4,000 (4%)
+- **Subscribers:** 59 / 1,000 (6%)
+- **Watch hours (12 mahine):** 195.5 / 4,000 (5%)
 
 ## Is hafte ki videos
 
 | Video | Qisam | Views | Kitna dekha | Likes | Comments | Naye subs |
 |---|---|---|---|---|---|---|
-| How NASA's New Space Telescope Cancels Blinding Starlight #s | short | 257 | 132% | 1 | 0 | 0 |
-| How We Reach Alpha Centauri in 20 Years Instead of 75,000 #s | short | 1,101 | 120% | 16 | 0 | 0 |
-| Why Satellites Overheat in Minus 270 Degree Space #shorts | short | 1,104 | 164% | 29 | 0 | 4 |
-| Why Looking at Stars is Literally Looking Back in Time #shor | short | 227 | 78% | 8 | 0 | 2 |
-| How a Quantum Computer Could Crack Bitcoin in 21 Seconds #sh | short | 12 | 46% | 0 | 0 | 0 |
-| Why Alef's Electric Flying Car Flips Sideways to Fly #shorts | short | 155 | 54% | 1 | 0 | 0 |
+| How a 660-Ton Steel Ball Saves a Skyscraper #shorts | short | 559 | 53% | 12 | 1 | 2 |
+| How a Robot Submarine Found a Volcano in Earth's Deepest Tre | short | 379 | 63% | 3 | 0 | 0 |
+| Why a Suspected Planet Past Neptune Evades Detection #shorts | short | 564 | 70% | 11 | 0 | 0 |
+| How the Sun's Invisible Force Field Protects Our Entire Sola | short | 990 | 59% | 22 | 0 | 1 |
+| Why Jet Engines Don't Melt in 1,700°C Fire #shorts | short | 1,009 | 136% | 9 | 0 | 1 |
+| Why NASA Dumps 450,000 Gallons of Water During Launch #short | short | 1,127 | 62% | 20 | 0 | 1 |
+| How Figure 02 Robots Were Tested Assembling Car Parts #short | short | 43 | 70% | 1 | 0 | 0 |
 
 ## ⭐ Sab se achhi videos
 
 - **Why SpaceX Wants 1 Million Satellites for Space Data Centers #shorts** - 364 views, 260% dekhi gayi
   - Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.
   - Comments nahi aaye: aakhri sawal behtar hona chahiye.
-  - Sab se zyada log 5.1s par chhod gaye (6.5% gire) - wahan line thi: "Regulators just cleared SpaceX to launch a framework for up to one million satel".
-- **Why Satellites Overheat in Minus 270 Degree Space #shorts** - 1,104 views, 164% dekhi gayi
+- **Why Satellites Overheat in Minus 270 Degree Space #shorts** - 1,118 views, 166% dekhi gayi
   - Comments nahi aaye: aakhri sawal behtar hona chahiye.
-  - Sab se zyada log 33.8s par chhod gaye (8.6% gire) - wahan line thi: "If orbital physics surprises you, Tomorrowly unpacks the tech surviving space.".
+  - Sab se zyada log 33.8s par chhod gaye (7.5% gire) - wahan line thi: "If orbital physics surprises you, Tomorrowly unpacks the tech surviving space.".
 - **NASA Sent a Probe to Investigate Europa's Ocean #shorts** - 1,296 views, 155% dekhi gayi
   - Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.
   - Comments nahi aaye: aakhri sawal behtar hona chahiye.
@@ -33,67 +33,67 @@
 
 - **How a Quantum Computer Could Crack Bitcoin in 21 Seconds #shorts** - 12 views, 46% dekhi gayi
   - Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.
+- **Did James Webb Spot the First Moons Outside Our Solar System?** - 22 views, 13% dekhi gayi
+  - Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.
 - **Why Don't Jet Engines Melt? The Engineering Secret** - 4 views, 28% dekhi gayi
-  - Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.
-- **Why Undersea Internet Cables Rarely Snap in Earthquakes #shorts** - 31 views, 49% dekhi gayi
-  - Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.
 
 ## 🎬 Kaun sa andaaz chal raha hai (1.0 = average)
 
-- 1.04 - Shocking fact first
-- 1.02 - Future scenario
-- 0.97 - Myth vs fact
-- 0.94 - Before vs now
-- 0.93 - Countdown
-- 0.90 - What if
+- 1.05 - Shocking fact first
+- 1.04 - Future scenario
+- 0.97 - Before vs now
+- 0.95 - Myth vs fact
+- 0.94 - Countdown
 - 0.89 - 
-- 0.78 - Explainer
+- 0.89 - What if
+- 0.80 - Explainer
 
 ## 🛡️ Quality gate (monetization protocol)
 
 | Video | Apni graphics | Graphics par narration | Facts theek kiye | Sahi tasveerein | AI tasveerein |
 |---|---|---|---|---|---|
-| How NASA's New Space Telescope Cancels Blinding St | 1 | 15% | 3 | 100% | 0% |
-| How We Reach Alpha Centauri in 20 Years Instead of | 2 | 39% | 0 | 100% | 0% |
-| Why Satellites Overheat in Minus 270 Degree Space  | 1 | 15% | 1 | 100% | 14% |
-| Why Looking at Stars is Literally Looking Back in  | 1 | 12% | 0 | 100% | 0% |
-| How a Quantum Computer Could Crack Bitcoin in 21 S | 1 | 13% | 2 | 100% | 0% |
-| Why Alef's Electric Flying Car Flips Sideways to F | 1 | 13% | 1 | 67% | 17% |
+| How a 660-Ton Steel Ball Saves a Skyscraper #short | 1 | 17% | 0 | 100% | 0% |
+| How a Robot Submarine Found a Volcano in Earth's D | 1 | 24% | 0 | 100% | 0% |
+| Why a Suspected Planet Past Neptune Evades Detecti | 1 | 20% | 5 | 100% | 0% |
+| How the Sun's Invisible Force Field Protects Our E | 1 | 17% | 1 | 100% | 0% |
+| Why Jet Engines Don't Melt in 1,700°C Fire #shorts | 1 | 18% | 1 | 100% | 17% |
+| Why NASA Dumps 450,000 Gallons of Water During Lau | 2 | 30% | 2 | 100% | 0% |
+| How Figure 02 Robots Were Tested Assembling Car Pa | 1 | 15% | 2 | 50% | 17% |
 
 ## 📰 Khabar vs ❓ Bara sawal (score 1.0 = average)
 
-- **long: big question** - 7 videos, score 0.86, average 133 views, 36% dekhi gayi
-- **long: deep dive** - 1 videos, score 1.09, average 242 views, 41% dekhi gayi
-- **long: news** - 1 videos, score 1.02, average 16 views, 56% dekhi gayi
-- **short: big question** - 9 videos, score 0.95, average 660 views, 76% dekhi gayi
-- **short: news** - 43 videos, score 0.98, average 807 views, 76% dekhi gayi
-- **short: teaser** - 7 videos, score 0.96, average 1,035 views, 68% dekhi gayi
+- **long: big question** - 7 videos, score 0.90, average 135 views, 35% dekhi gayi
+- **long: deep dive** - 1 videos, score 1.14, average 255 views, 40% dekhi gayi
+- **long: news** - 2 videos, score 0.80, average 19 views, 35% dekhi gayi
+- **short: big question** - 12 videos, score 0.98, average 721 views, 78% dekhi gayi
+- **short: news** - 47 videos, score 0.97, average 798 views, 75% dekhi gayi
+- **short: teaser** - 8 videos, score 0.98, average 1,090 views, 69% dekhi gayi
 - _4 hafte ke data ke baad jo qisam behtar ho, us ke din barha denge._
 
 ## 🧠 Bot ne kya seekha (aagey isi hisaab se topics/andaaz chunega)
 
-- Space and astronomy topics drive the highest retention, frequently exceeding 100% average view percentage and generating the most subscriber gains.
-- Robotics and high-tech military engineering (DARPA, combat humanoids, nuclear submarines) reliably hit the 1,000+ view threshold.
-- Niche computing and medical topics (pancreatic cancer breakthrough, quantum bitcoin, undersea cables) fail to gain algorithmic traction, stalling below 150 views.
-- A critical drop-off zone occurs between 4.5 and 7.0 seconds across most Shorts (losing 4% to 18% of viewers), showing that post-hook context lines need tighter pacing.
-- Explicit channel plug outros ('Tomorrowly tracks...') trigger steep audience drop-offs of up to 18.3% and should be removed or made seamless.
-- Comments are essentially zero across the channel (only 4 videos received 1-2 comments), signaling that end questions fail to provoke debate or replies.
-- Long-form data is too thin to draw firm conclusions (only 4 videos), but currently underperforms Shorts heavily in views (median 31.5 views vs. ~1,000 for top Shorts).
+- Space and aerospace topics significantly outperform other news categories, routinely driving 1,000+ views compared to under 300 views for niche AI or medical tech topics.
+- Shorts with strong curiosity-driven or counter-intuitive hooks (like 'Why Jet Engines Don't Melt' or 'Why Satellites Overheat') achieve exceptional average view percentages exceeding 130%.
+- Long-form videos consistently underperform in both views (under 30 views) and retention (often below 55%) compared to YouTube Shorts on this channel, indicating audience preference for short-form content.
+- Early drop-offs consistently occur between 4 to 7 seconds into Shorts when hooks or initial premise lines fail to grab attention quickly.
+- Call-to-action lines or promotional channel plugs near the very end of Shorts cause noticeable viewer drop-offs (e.g., 7.5% to 18% loss at the final outro line).
+- Zero comments across nearly all videos reveal that ending questions or engagement prompts are currently ineffective and need a complete redesign.
 
-## 🔎 Viral Shorts ka mutala (2026-12-07, 10 videos)
+## 🔎 Viral Shorts ka mutala (2026-12-15, 12 videos)
 
-Is mahine viral Shorts mein yeh baat samne aayi hai ke shuru ke teen se paanch sinton mein asal topic ya hairan kun sawaal wazeh ho jana chahiye, warna log foran video chhod dete hain. Hamari apni videos mein bhi yahi masla dekha gaya hai jahan pehlay paanch sinton mein drop-off sab se zyada hota hai. Hamein apnay hooks ko mazeed mazboot aur taqatwar banana hoga taake viewer shuru mein hi bandh jaye. Is ke ilawa, aakhri hissay mein jo generic sign-offs hum use kar rahe hain, un ki jagah bilkul fresh aur qudrati alfaaz istemal karne honge jo Tomorrowly ka zikr karein. Visuals ke sath exact 1:1 matching aur fast cutting rakhnay se hamari retention mazeed behtar ho gi.
+Viral science videos ka sab se bara secret yeh hai ke wo boring news updates ki tarah shuru nahi hoteen, balkay kisi herat-angez paradox ya physical khatray se hook karti hain. Hamari videos 4 se 5 seconds par is liye drop ho rahi hain kyunki hum shuru mein hi 'China revealed' ya 'coronagraph' jaise dry alfaaz bol dete hain baghair stakes create kiye. Audience un numbers aur facts ko yaad rakhti hai jinhein soda can, pressure cooker ya stacked trucks jaisi aam misalon se feel karwaya jaye. Aainda script mein topic pehle 3 seconds mein wazeh karna hai, darmiyan mein problem-solution pacing maintain karni hai, aur Tomorrowly ke sign-off se pehle comments ke liye ek behtareen sawal zaroor daalna hai.
 
 **Script writer ke naye usool:**
 
-- Name the core subject and state the primary mystery, contradiction, or shocking number within the first 3 seconds.
-- Keep the topic crystal clear before 5 seconds pass to prevent immediate viewer drop-off.
-- Make abstract numbers feelable by immediately comparing them to everyday objects, distances, or familiar forces.
-- Break down complex engineering or science concepts into 3 distinct, progressive logical layers or defense steps.
-- Never use generic brand-drop sign-offs or formulaic subscriber lines in the middle or final call to action.
-- Conclude every Short with a fresh, organic sign-off that naturally mentions Tomorrowly and leaves an open-ended thought.
-- Avoid dry, corporate exposition; frame the narrative around solving consecutive failure points or physical paradoxes.
-- Maintain a fast-paced word delivery of 2.5 to 3.2 words per second to keep viewer engagement consistently high.
+- Hook with a tangible physical paradox or catastrophic threat within the first 3 seconds; never open with a passive corporate or news announcement like '[Entity] just revealed'.
+- Ban technical terms and engineering jargon in the first 6 seconds; state the mystery in pure everyday sensory language before naming mechanisms like 'coronagraph' or 'aerodynamic refraction'.
+- Anchor every primary metric to an intuitive physical metaphor (e.g., pressure shown as stacked trucks, vacuum shown as a crumpled can) rather than raw metric figures alone.
+- Bust an intuitive viewer misconception before revealing the actual solution to build cognitive tension in the middle beat.
+- Structure 30-35 second question scripts into a rapid two-step loop: introduce the initial failure mode, then reveal the precise engineering workaround.
+- Lock voiceover pacing between 2.4 and 2.7 words per second (50-65 words for 20-25s news; 75-90 words for 30-35s big questions) to prevent listener fatigue.
+- Never introduce abstract physics without simultaneous on-screen visual proof, such as animated vector arrows, cutaways, or density particles.
+- Transition directly from the technical payoff into a provocative discussion question before the sign-off to convert views into comment engagement.
+- Integrate the Tomorrowly sign-off into the final conceptual punchline in under 4 seconds, avoiding formulaic promotional phrases that trigger swipe-away.
 
 ## ✅ Aap ke liye (5 minute)
 
