@@ -1,4 +1,43 @@
-[01:59:12] Channel: Tomorrowly (future, mode=facts)
-/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now = datetime.datetime.utcnow()
-[01:59:12] Back-up run: today's short is already up (Why Rockets Don't Burn Up During Launch #shorts) - nothing to do
+[20:27:54] Channel: Tomorrowly (future, mode=facts)
+[20:27:54] Format today: news
+[20:28:04] News headlines collected: 165
+[20:28:07] YouTube videos analysed: 78
+[20:29:23] Gemini OK (gemini-3.8-flash)
+[20:30:40] Gemini OK (gemini-3.8-flash)
+[20:30:40] Trend topic: How an AI Robot Demolished a World Champion 21-4 | why: Human-versus-robot duels are exploding on YouTube Shorts right now, with raw match footage pulling over 6.1 million views in just 48 hours and robot videos topping 14 million views this week. While other channels merely upload reaction clips, Tomorrowly stands out by explaining the underlying engineering—millisecond trajectory physics versus mechanical blind spots.
+[20:30:40] Short length for 'news': 22 s
+[20:32:55] Gemini OK (gemini-3.8-flash)
+[20:32:55] Script too long (67 words, target ~45) - tightening
+[20:34:37] Gemini OK (gemini-3.8-flash)
+[20:34:37] Script length: 44 words
+[20:34:37] Uniqueness: 95% unique vs previous scripts
+[20:34:37] Script ready: How an AI Badminton Robot Crushed a World Champion 21-4 (5 scenes)
+[20:34:37] Chapters: The Match | Speed | Comparison | Weakness | Sign-off
+[20:35:19] Gemini OK (gemini-3.8-flash)
+[20:35:19] Gate fact fix [2]: The comparison to a bullet train within thirty feet is not in the fact sheet; the fact sheet notes t
+[20:35:19] Gate (script): {"graphics": 1, "own_share": 0.18, "fact_fixes": 1, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[20:35:19] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[20:35:27] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[20:35:29] Captions aligned to the voice (46 words)
+[20:35:34] Captions aligned to the voice (48 words)
+[20:35:34] Graphics theme: footage
+[20:35:38] Own graphics: 1
+[20:35:41] Picture editor: 48/48 previews loaded
+[20:35:53] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[20:36:07] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[20:37:51] Gemini OK (gemini-3.8-flash)
+[20:38:49] Gemini OK (gemini-3.8-flash)
+[20:38:49] Footage check: kept 1 fitting clips, 3 scenes had nothing fitting
+[20:38:50] Second footage search for 3 scenes
+[20:38:51] Picture editor: 27/30 previews loaded
+[20:40:17] Gemini OK (gemini-3.8-flash)
+[20:40:17] Footage check: kept 0 fitting clips, 3 scenes had nothing fitting
+[20:40:24] Footage ready for 5 scenes
+[20:40:29] Gate (visuals): fit 100%, concept 20%, fallback 0
+[20:40:31] Freesound CC0 sound 'whoosh': ESE - WHOOSH - EPIC - Sword Smith.wav (id 475893)
+[20:40:33] Freesound CC0 sound 'whoosh': ESE - WHOOSH - EPIC - Sword Smith.wav (id 475893)
+[20:40:38] 10 clips rendered
+[20:40:38] Final render started
+[20:40:54] Freesound CC0 music: Suspenseful loop (id 849995)
+[20:41:12] Video ready: 20261222_2040_future_short.mp4 (23.8s)
+[20:41:14] Uploaded: https://youtu.be/7zVNRxqDu5E

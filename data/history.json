@@ -5042,6 +5042,53 @@
     "concept_share": 0.17,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-22 20:41",
+   "type": "short",
+   "title": "How an AI Badminton Robot Crushed a World Champion 21-4 #shorts",
+   "topic": "How an AI Robot Demolished a World Champion 21-4 - Deconstruct how high-speed computer vision and physics algorithms crushed the world's best badminton player, and reveal the surprising design weakness that humans can still exploit.",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "youtube_id": "7zVNRxqDu5E",
+   "voice": "Charon",
+   "seconds": 23.8,
+   "scene_times": [
+    [
+     0.0,
+     "An AI badminton robot just crushed world champion Shi Yuqi."
+    ],
+    [
+     5.0,
+     "Shuttlecocks fly past four hundred kilometers per hour."
+    ],
+    [
+     9.3,
+     "They launch that fast before aerodynamic drag violently slows them down."
+    ],
+    [
+     14.3,
+     "Yet tumbling drop shots fool the predictive software."
+    ],
+    [
+     18.4,
+     "If athletic robotics fascinates you, Tomorrowly tracks what moves next."
+    ]
+   ],
+   "format": "news",
+   "why": "Human-versus-robot duels are exploding on YouTube Shorts right now, with raw match footage pulling over 6.1 million views in just 48 hours and robot videos topping 14 million views this week. While other channels merely upload reaction clips, Tomorrowly stands out by explaining the underlying engineering—millisecond trajectory physics versus mechanical blind spots.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.18,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.2,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6064,6 +6111,7 @@
   "pixabay-v-223",
   "nasa-v-Sentinel-6B Launch from Space Launch Complex 4 East; and landing",
   "pixabay-v-192936",
-  "nasa-v-JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space"
+  "nasa-v-JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space",
+  "pixabay-v-100880"
  ]
 }
