@@ -5089,6 +5089,57 @@
     "concept_share": 0.2,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-23 20:19",
+   "type": "short",
+   "title": "How NASA's Curiosity Rover Survived 14 Years on Mars #shorts",
+   "topic": "How NASA's Curiosity Rover Survived 14 Years on Mars - Curiosity just broke Opportunity's historic record to become the longest-operating mission on Mars—revealing how a nuclear-powered rover survived shredded wheels, sub-zero winters, and deadly dust storms that killed every solar rover before it.",
+   "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
+   "youtube_id": "ZwZ8WE3j2iI",
+   "voice": "Charon",
+   "seconds": 24.7,
+   "scene_times": [
+    [
+     0.0,
+     "NASA’s Curiosity rover broke Mars's survival record."
+    ],
+    [
+     4.5,
+     "Built for two years, it lasted fourteen."
+    ],
+    [
+     7.6,
+     "Nuclear heat survived storms that killed solar rovers."
+    ],
+    [
+     12.6,
+     "But sharp rocks shredded its aluminum wheels."
+    ],
+    [
+     16.3,
+     "Software updates saved it on softer sand."
+    ],
+    [
+     19.3,
+     "If robotic survival inspires you, Tomorrowly tracks what endures."
+    ]
+   ],
+   "format": "news",
+   "why": "Space content is Tomorrowly's top-performing category (averaging over 1,000+ views), and Mars rover Shorts are currently exploding with millions of views (such as 'Why NASA Might Tear Apart a Wheel on Mars' hitting 2.1M views this week). Curiosity officially surpassed Opportunity's all-time record of 5,111 sols on December 23, 2026, providing a timely milestone backed by incredible free NASA public-domain imagery.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 2,
+    "own_share": 0.33,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.17,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6112,6 +6163,10 @@
   "nasa-v-Sentinel-6B Launch from Space Launch Complex 4 East; and landing",
   "pixabay-v-192936",
   "nasa-v-JPL-20240109-NISARf-0001-Tracking Earth's Changes from Space",
-  "pixabay-v-100880"
+  "pixabay-v-100880",
+  "pixabay-v-374345",
+  "nasa-v-JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
+  "pixabay-v-160402",
+  "pixabay-v-160402"
  ]
 }

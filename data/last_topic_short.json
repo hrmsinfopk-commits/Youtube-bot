@@ -1,90 +1,96 @@
 {
- "topic": "How an AI Robot Demolished a World Champion 21-4",
- "angle": "Deconstruct how high-speed computer vision and physics algorithms crushed the world's best badminton player, and reveal the surprising design weakness that humans can still exploit.",
- "why": "Human-versus-robot duels are exploding on YouTube Shorts right now, with raw match footage pulling over 6.1 million views in just 48 hours and robot videos topping 14 million views this week. While other channels merely upload reaction clips, Tomorrowly stands out by explaining the underlying engineering—millisecond trajectory physics versus mechanical blind spots.",
+ "topic": "How NASA's Curiosity Rover Survived 14 Years on Mars",
+ "angle": "Curiosity just broke Opportunity's historic record to become the longest-operating mission on Mars—revealing how a nuclear-powered rover survived shredded wheels, sub-zero winters, and deadly dust storms that killed every solar rover before it.",
+ "why": "Space content is Tomorrowly's top-performing category (averaging over 1,000+ views), and Mars rover Shorts are currently exploding with millions of views (such as 'Why NASA Might Tear Apart a Wheel on Mars' hitting 2.1M views this week). Curiosity officially surpassed Opportunity's all-time record of 5,111 sols on December 23, 2026, providing a timely milestone backed by incredible free NASA public-domain imagery.",
  "keywords": [
-  "badminton robot",
-  "robot vs world champion",
-  "ai robot badminton",
-  "humanoid robot sports",
-  "robot taking over",
-  "shi yuqi robot",
-  "ai sports robot",
-  "robot agility test",
-  "fastest sports robot",
-  "robot vs human",
-  "china robot breakthrough",
-  "robotics engineering"
+  "NASA Curiosity rover",
+  "Curiosity rover Mars record",
+  "longest mission on Mars",
+  "Curiosity rover wheels damage",
+  "how Curiosity survived Mars",
+  "Curiosity vs Opportunity",
+  "nuclear powered rover",
+  "Curiosity rover selfie 2026",
+  "Mars rover facts",
+  "NASA space news",
+  "Gale Crater Mount Sharp",
+  "space exploration Shorts"
  ],
  "facts": [
-  "In December 2026, badminton world champion Shi Yuqi played against an advanced AI badminton robot and was defeated by a lopsided score of 21-4.",
-  "Badminton shuttlecocks are among the fastest moving projectiles in sports, often exceeding 400 km/h (250 mph) off the racquet before decelerating violently due to aerodynamic drag.",
-  "Human visual reaction time averages roughly 150 to 250 milliseconds, requiring human players to rely heavily on anticipation and body language.",
-  "The robot uses high-speed stereo computer vision tracking at hundreds of frames per second to track the shuttlecock the instant it leaves the opponent's racquet.",
-  "Custom trajectory-prediction algorithms model the shuttlecock's non-linear flight curve and calculate the exact intercept point in just a few milliseconds.",
-  "The system utilizes high-torque, rapid-acceleration omnidirectional mobility to position its robotic hitting arm at the optimal contact point with millimeter accuracy.",
-  "Unlike human competitors, the robot experiences zero physical fatigue, maintains identical stroke power indefinitely, and does not make unforced psychological errors.",
-  "Despite the overwhelming defeat, the world champion revealed the robot has a critical weakness: extreme deception and non-standard aerodynamics.",
-  "Because the AI relies heavily on predictive ballistic physics models, sliced net drops, tumbling shuttlecock hits, and deceptive delayed wrist flicks can confuse the algorithm's trajectory calculations.",
-  "Additionally, high-inertia robotic arms face physical torque limits when forced to suddenly reverse mechanical momentum mid-stroke.",
-  "A robot developed in China secured a heavily one-sided victory against a world badminton champion in an opening game.",
-  "Martina Navratilova raised alarms regarding the result, characterizing the development as 'getting scary.'",
-  "Despite suffering an overwhelming defeat to the Chinese robot, the world badminton champion identified a vulnerability in the machine."
+  "On December 23, 2026, NASA announced that the Curiosity rover officially reached 5,112 Martian days (sols), breaking Opportunity's record to become the longest-operating surface mission in Mars history.",
+  "Curiosity landed in Gale Crater on August 5, 2012, using an unprecedented rocket-powered 'sky crane' system to lower the 1-ton rover safely onto the Martian surface.",
+  "The rover was originally engineered for a primary mission lasting only 668 sols (about two Earth years), meaning it has exceeded its intended operational lifespan by more than seven times.",
+  "Previous Mars rovers like Spirit and Opportunity were powered by solar panels, which doomed them when Martian dust storms coated the arrays and blocked sunlight.",
+  "Curiosity survives because it is powered by a Multi-Mission Radioisotope Thermoelectric Generator (MMRTG), which converts the radioactive decay heat of plutonium-238 directly into continuous electrical power.",
+  "Its nuclear generator produces heat that keeps the rover's sensitive internal electronics warm through frigid Martian nights dipping below minus 100 degrees Celsius.",
+  "Curiosity's biggest mechanical failure began in 2013, when its hollow aluminum wheels suffered unexpected punctures, dents, and tears from sharp, wind-carved rocks known as ventifacts.",
+  "To save the wheels from tearing apart completely, NASA JPL engineers beamed software updates that introduced traction control algorithms to slow down individual wheels when slipping.",
+  "Mission drivers also adapted Curiosity's pathfinding, actively steering over softer sand drifts and smoother bedrock shelves to minimize stress on the punctured aluminum skin.",
+  "To mark its record-breaking milestone on Sol 5,112, Curiosity captured a high-resolution selfie using the MAHLI camera located on the end of its 7-foot robotic arm.",
+  "Over its 14 Earth years on Mars, Curiosity has traveled more than 32 kilometers (20 miles) and climbed thousands of feet up Mount Sharp.",
+  "Curiosity's primary scientific achievement was proving that ancient Gale Crater once held long-lasting freshwater lakes and streams with the chemical building blocks necessary for microbial life.",
+  "Curiosity is a rover operated by NASA on Mars.",
+  "The Curiosity rover has been on Mars for 14 years.",
+  "Curiosity broke a record following its 14-year duration on the Martian surface.",
+  "Curiosity has logged at least 5,000 days on the Red Planet.",
+  "The rover surpassed 5,253 days on Mars.",
+  "Curiosity holds the title of the longest-operating rover on Mars.",
+  "After 5,253 days, Curiosity reportedly accomplished a feat that had never been achieved by any other spacecraft."
  ],
  "long_format": null,
  "format": "news",
  "sources": [
   {
-   "title": "Badminton world champ loses 21-4 to Chinese robot, but says it has one small weakness",
-   "source": "Business Insider",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUFIM2RtZzNhT2NfQmVpQ09sWUVXcUpiLVFuSVpPX3VPY2JTeHc3QXBpM0pPYVhwYTQtX0lobktPR1hleWpQWXpkWTlhSkx3Umk0S1ZSc1E1QWNpemE3VXAwSGljcjcwSG9UMUp5cWpEOXhRd1E4SG16QkFNZzRLTmZoYnROSnlYUTU4MHhIa09tM280Nm5RTHlZVEJfdUY5eVE?oc=5"
+   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
+   "source": "NASA",
+   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
   },
   {
-   "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-   "source": "IEEE Spectrum",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE82MnBOMXFnOVhac2VrUUxxSTd6SFpucW15N2xtNlo5ZVJMZmd3b2FoMmZZQk1lSHJwcXJrYWhNWU81eFBlbXBodWowY2lHN216aENET1JYdmREUzdzRTJr?oc=5"
+   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
+   "source": "NASA",
+   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
   }
  ],
  "youtube_top": [
   {
    "title": "Samsung vs iPhone",
-   "views": 21535747
+   "views": 21742021
   },
   {
    "title": "A Reuleaux Triangle Robot Vacuum",
-   "views": 14493432
+   "views": 15848187
   },
   {
-   "title": "Rubik Mustahil VS Robot! 🤖 #harizazizan #malaysia #indonesia #rubikscube",
-   "views": 14026350
+   "title": "🤖 Robotic Arms Automate Traditional Langar Cooking",
+   "views": 15619255
   },
   {
    "title": "चाँद पर चलने वाली पहली Car कैसे बनी? | Lunar Rover",
-   "views": 13294857
-  },
-  {
-   "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
-   "views": 11110923
+   "views": 14553050
   },
   {
    "title": "SNARE Just Ended COBRA 😳 #Shorts #battlebots #robotcombat #robotfight",
-   "views": 10770687
-  },
-  {
-   "title": "The Robots are gonna TAKE OVER😭🤖",
-   "views": 10041664
+   "views": 11939546
   },
   {
    "title": "THEY ALL CAME HOME! 🥹❤️",
-   "views": 9456620
+   "views": 11154076
+  },
+  {
+   "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
+   "views": 11129149
   },
   {
    "title": "Samsung Galaxy S27 UltraCobalt Violet #noads #tiktok #usa",
-   "views": 9008914
+   "views": 10019806
   },
   {
    "title": "I Replaced My Cat with a Robot… Here’s What Happened 😬 #cat #cats #catsofyoutube #funnycat",
-   "views": 8688297
+   "views": 9439708
+  },
+  {
+   "title": "Shi Yuqi (World Badminton Champion) vs AI Badminton Robot",
+   "views": 8425680
   }
  ]
 }

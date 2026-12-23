@@ -1,6 +1,5 @@
 {
  "openings": [
-  "Can an artificial intelligence captain really navigate open oceans without a single human crew member on board?",
   "A submarine crew of over a hundred sailors can stay submerged for four months without ever suffocating.",
   "Unitree just unveiled a heavy-duty security robot called the Guardian.",
   "Inside a modern jet engine, burning gas roars at seventeen hundred degrees Celsius, yet the turbine blades melt at thirteen hundred and fifty.",
@@ -79,10 +78,10 @@
   "Deep space probes still talk to Earth using primitive radio waves that crawl across the solar system.",
   "Polar icebreakers almost never ram directly into frozen sheets.",
   "Rockets reach seventeen thousand five hundred miles per hour without burning up.",
-  "An AI badminton robot just crushed world champion Shi Yuqi."
+  "An AI badminton robot just crushed world champion Shi Yuqi.",
+  "NASA’s Curiosity rover broke Mars's survival record."
  ],
  "endings": [
-  "These autonomous ghost ships are patrolling the waves, answering whether AI can truly sail alone without humans.",
   "Hype meter score: a solid ten out of ten. Send this to a friend who hates tight spaces!",
   "Follow Tomorrowly for tomorrow's tech, today.",
   "Would you fly on an experimental hypersonic craft that faces extreme melting heat like this? Let us know in the comments.  (on screen: WOULD YOU FLY HYPERSONIC?",
@@ -161,10 +160,10 @@
   "If optical links excite you, Tomorrowly tracks the tech beaming our cosmic future.",
   "What happens if the ice won't crack?",
   "If extreme spaceflight surprises you, Tomorrowly tracks how machines conquer orbit.",
-  "If athletic robotics fascinates you, Tomorrowly tracks what moves next."
+  "If athletic robotics fascinates you, Tomorrowly tracks what moves next.",
+  "If robotic survival inspires you, Tomorrowly tracks what endures."
  ],
  "scripts": [
-  "NASA's Europa Clipper just launched toward an ocean with twice Earth's water. That water sits buried beneath solid ice. To look for life, the probe will use radar and instruments during dozens of close flybys. Radiation will destroy the spacecraft after fifty orbits. If ocean worlds fascinate you, Tomorrowly has plenty more like it.",
   "All five primary letters of our genetic code were just found inside a space rock. That rock holds all five primary building blocks that make up DNA and RNA. Think of it as finding all five recipe ingredients for life inside a cosmic time capsule. If space rocks delivered these components, life's origins started way beyond Earth. If space origins interest you, Tomorrowly has plenty more like it.",
   "Nearly every time you load an overseas webpage, your data doesn't bounce off satellites—it plunges straight into the pitch-black, freezing abyss of the ocean floor. Undersea fiber optic cables carry ninety-nine percent of all intercontinental data traffic, spanning over one point four million kilometers across more than five hundred and fifty active and planned cable lines. How can hair-thin strands of fragile glass survive thousands of meters under crushing ocean pressure without snapping and cutting the world off? Down in the crushing depths at eight thousand meters, the cable keeping the global internet alive is astonishingly thin—measuring just seventeen millimeters across, roughly the size of an ordinary garden hose. Because deep-sea water pressure is completely uniform, the line needs no bulky steel armor. High-tensile steel wires and copper conductors wrap directly around the core to protect hair-thin silica glass fibers from flexing. Inside each nine-micron glass strand, infrared laser pulses bounce along the core at two hundred thousand kilometers per second using total internal reflection, allowing a modern cable line to transmit up to three hundred and fifty terabits every second. Yet even through the purest glass, light beams naturally scatter and dim over distance—so how does that laser pulse survive an entire ocean crossing without fading into total darkness? To keep the signal alive across ocean basins, marine engineers splice heavy cylindrical repeaters into the cable line every fifty to eighty kilometers. These titanium cylinders house erbium-doped fiber amplifiers that pump fresh laser photons straight into the weakened data stream, boosting light without ever converting it into slower electrical signals. To energize hundreds of these deep-sea amplifiers, shore stations pump up to eighteen thousand volts through the copper sheath—using the seawater itself as a massive electrical return path. But if the deep abyss is so secure, where does the real danger lurk? The honest catch is that the ocean abyss is the safest part of the journey—two-thirds of all severed cables happen in shallow coastal waters. Near coastlines shallower than fifteen hundred meters, dragging commercial fishing nets and heavy ship anchors can easily shred thin lines. Engineers respond by reinforcing cables with heavy steel armor until they reach fifty millimeters thick. Specialized cable ships drag thirty-ton subsea plows across the continental shelf, carving a three-meter-deep trench that buries the heavy armored cable safely beneath shifting sands. Even with heavy armor, underwater cables snap roughly two hundred times every year worldwide. How do you find and repair a broken glass filament lost beneath thousands of meters of water? Repair vessels pinpoint the break by firing light pulses from shore to measure the exact nanosecond reflections, guiding robotic submersibles directly to the severed ends thousands of meters down. Robots grapple the severed ends and haul them onto the ship deck, where technicians spend days inside an airtight cleanroom microscopically fusion-splicing individual glass fibers together by hand. Once resealed in waterproof steel joints, the line sinks back to the seabed silt. That is how the global internet survives: not through space, but through ultra-pure glass, high-voltage seawater circuits, and precision deep-sea engineering. Next time you stream across an ocean, picture your data racing through garden-hose glass on the ocean floor. If you enjoy peeling back the hidden machinery powering our planet, explore more with Tomorrowly.",
   "The San Juan River carved curvy loops through the Utah desert. These loops plunge one thousand feet down to the river. The river travels five miles while advancing just one. The secret is entrenched meanders formed as land slowly rose. If geology amazes you, Tomorrowly has plenty more earth science wonders like this.",
@@ -223,10 +222,10 @@
   "Deep space probes still talk to Earth using primitive radio waves that crawl across the solar system. Those radio signals crawl at snail's pace over millions of miles. Now, NASA is trading radio for focused laser beams to beam heavy data files. At NASA's Glenn Research Center, engineers proved this optical link. Thick clouds block or distort the laser signal. If optical links excite you, Tomorrowly tracks the tech beaming our cosmic future.",
   "Polar icebreakers almost never ram directly into frozen sheets. What if you drove an entire ship onto ice? The rounded bow climbs upward until ice snaps downward. That breaks sheets up to three meters thick. To avoid getting pinched, rapid ballast tanks rock sideways. Submerged air bubbles lubricate the fifty-millimeter steel hull. What happens if the ice won't crack?",
   "Rockets reach seventeen thousand five hundred miles per hour without burning up. Surprising fact one: they climb through thick air under Mach two. Fact two: orbital speed only unlocks sixty miles up, where air vanishes. Fact three: reentry heat isn't friction, but air getting violently compressed. The real limit: carrying fuel to brake is impossible, making atmospheric fire mandatory. If extreme spaceflight surprises you, Tomorrowly tracks how machines conquer orbit.",
-  "An AI badminton robot just crushed world champion Shi Yuqi. Shuttlecocks fly past four hundred kilometers per hour. They launch that fast before aerodynamic drag violently slows them down. Yet tumbling drop shots fool the predictive software. If athletic robotics fascinates you, Tomorrowly tracks what moves next."
+  "An AI badminton robot just crushed world champion Shi Yuqi. Shuttlecocks fly past four hundred kilometers per hour. They launch that fast before aerodynamic drag violently slows them down. Yet tumbling drop shots fool the predictive software. If athletic robotics fascinates you, Tomorrowly tracks what moves next.",
+  "NASA’s Curiosity rover broke Mars's survival record. Built for two years, it lasted fourteen. Nuclear heat survived storms that killed solar rovers. But sharp rocks shredded its aluminum wheels. Software updates saved it on softer sand. If robotic survival inspires you, Tomorrowly tracks what endures."
  ],
  "recent_signatures": [
-  "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
@@ -245,10 +244,10 @@
   "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
-  "WE DID THE MATH"
+  "WE DID THE MATH",
+  "THE CATCH"
  ],
  "recent_styles": [
-  "Future scenario: 'It's 2040...' - show how this changes everyday life",
   "Myth vs fact: what people assume vs what is actually true",
   "Explainer: one big question, answered step by step with a surprise at the end",
   "Future scenario: 'It's 2040...' - show how this changes everyday life",
@@ -267,10 +266,10 @@
   "Before vs now: how this used to work vs what just changed",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
-  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news"
+  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+  "Future scenario: 'It's 2040...' - show how this changes everyday life"
  ],
  "recent_themes": [
-  "footage",
   "navy",
   "footage",
   "navy",
@@ -289,6 +288,7 @@
   "navy",
   "footage",
   "navy",
-  "footage"
+  "footage",
+  "blueprint"
  ]
 }
