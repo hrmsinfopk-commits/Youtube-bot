@@ -1,96 +1,84 @@
 {
- "topic": "How NASA's Curiosity Rover Survived 14 Years on Mars",
- "angle": "Curiosity just broke Opportunity's historic record to become the longest-operating mission on Mars—revealing how a nuclear-powered rover survived shredded wheels, sub-zero winters, and deadly dust storms that killed every solar rover before it.",
- "why": "Space content is Tomorrowly's top-performing category (averaging over 1,000+ views), and Mars rover Shorts are currently exploding with millions of views (such as 'Why NASA Might Tear Apart a Wheel on Mars' hitting 2.1M views this week). Curiosity officially surpassed Opportunity's all-time record of 5,111 sols on December 23, 2026, providing a timely milestone backed by incredible free NASA public-domain imagery.",
+ "topic": "Why Metal Welds Itself in Space Without Heat",
+ "angle": "Welding on Earth requires 1,500-degree flames, but in the freezing vacuum of space, two pieces of bare metal fuse into a single solid object the second they touch.",
+ "why": "Explainer videos on counterintuitive material science and space phenomena regularly capture 30 to 70 million views by upending basic everyday assumptions. The idea that solid, freezing metal can melt together without any heat or sparks creates an instant paradox that engineers had to solve to keep satellites from locking up.",
  "keywords": [
-  "NASA Curiosity rover",
-  "Curiosity rover Mars record",
-  "longest mission on Mars",
-  "Curiosity rover wheels damage",
-  "how Curiosity survived Mars",
-  "Curiosity vs Opportunity",
-  "nuclear powered rover",
-  "Curiosity rover selfie 2026",
-  "Mars rover facts",
-  "NASA space news",
-  "Gale Crater Mount Sharp",
-  "space exploration Shorts"
+  "why does metal fuse in space",
+  "cold welding in space explained",
+  "how cold welding works",
+  "why metal welds together in space",
+  "cold welding vacuum physics",
+  "nasa galileo antenna cold weld",
+  "metal bonding in outer space",
+  "how spacecraft prevent cold welding",
+  "materials science in space",
+  "can metal fuse without heat",
+  "space mechanics engineering"
  ],
  "facts": [
-  "On December 23, 2026, NASA announced that the Curiosity rover officially reached 5,112 Martian days (sols), breaking Opportunity's record to become the longest-operating surface mission in Mars history.",
-  "Curiosity landed in Gale Crater on August 5, 2012, using an unprecedented rocket-powered 'sky crane' system to lower the 1-ton rover safely onto the Martian surface.",
-  "The rover was originally engineered for a primary mission lasting only 668 sols (about two Earth years), meaning it has exceeded its intended operational lifespan by more than seven times.",
-  "Previous Mars rovers like Spirit and Opportunity were powered by solar panels, which doomed them when Martian dust storms coated the arrays and blocked sunlight.",
-  "Curiosity survives because it is powered by a Multi-Mission Radioisotope Thermoelectric Generator (MMRTG), which converts the radioactive decay heat of plutonium-238 directly into continuous electrical power.",
-  "Its nuclear generator produces heat that keeps the rover's sensitive internal electronics warm through frigid Martian nights dipping below minus 100 degrees Celsius.",
-  "Curiosity's biggest mechanical failure began in 2013, when its hollow aluminum wheels suffered unexpected punctures, dents, and tears from sharp, wind-carved rocks known as ventifacts.",
-  "To save the wheels from tearing apart completely, NASA JPL engineers beamed software updates that introduced traction control algorithms to slow down individual wheels when slipping.",
-  "Mission drivers also adapted Curiosity's pathfinding, actively steering over softer sand drifts and smoother bedrock shelves to minimize stress on the punctured aluminum skin.",
-  "To mark its record-breaking milestone on Sol 5,112, Curiosity captured a high-resolution selfie using the MAHLI camera located on the end of its 7-foot robotic arm.",
-  "Over its 14 Earth years on Mars, Curiosity has traveled more than 32 kilometers (20 miles) and climbed thousands of feet up Mount Sharp.",
-  "Curiosity's primary scientific achievement was proving that ancient Gale Crater once held long-lasting freshwater lakes and streams with the chemical building blocks necessary for microbial life.",
-  "Curiosity is a rover operated by NASA on Mars.",
-  "The Curiosity rover has been on Mars for 14 years.",
-  "Curiosity broke a record following its 14-year duration on the Martian surface.",
-  "Curiosity has logged at least 5,000 days on the Red Planet.",
-  "The rover surpassed 5,253 days on Mars.",
-  "Curiosity holds the title of the longest-operating rover on Mars.",
-  "After 5,253 days, Curiosity reportedly accomplished a feat that had never been achieved by any other spacecraft."
+  "On Earth, welding two pieces of metal together typically requires extreme heat exceeding 1,500 degrees Celsius, intense pressure, or high-voltage electric arcs to melt the joint.",
+  "In the vacuum of outer space, two smooth pieces of the same clean metal will fuse into a single solid piece immediately upon contact, even in sub-zero temperatures.",
+  "This phenomenon is known as 'cold welding' or contact welding, and it occurs without any liquid melting or sparks.",
+  "On Earth, cold welding is prevented because atmospheric oxygen instantly reacts with raw metal to form a microscopic oxide film between 1 and 5 nanometers thick.",
+  "Earth's atmosphere also coats every exposed metal surface with an invisible cushion of moisture, hydrocarbons, and gas molecules that keeps the metal atoms physically separated.",
+  "Outer space is a near-perfect vacuum containing no atmospheric oxygen, meaning bare metal surfaces cannot form or replenish an oxide barrier.",
+  "When two clean pieces of identical metal touch in a vacuum, there are no foreign atoms or oxide barriers separating their surfaces.",
+  "Metallic bonds are held together by a shared 'sea' of freely moving valence electrons rather than localized bonds between specific pairs of atoms.",
+  "Because of this shared electron sea, the atoms at the contact boundary have no physical way of distinguishing which piece they originally belonged to.",
+  "The electron clouds immediately overlap across the boundary, seamlessly integrating both pieces into a single continuous metallic crystal lattice.",
+  "Cold welding occurs most readily between soft, ductile metals with high atomic mobility, such as gold, silver, copper, aluminum, and lead.",
+  "Harder metals with rougher surfaces resist spontaneous cold welding under low pressure because microscopic surface peaks prevent the atoms from coming within the required nanometer-scale distance.",
+  "However, if two metal parts rub or vibrate against each other in space, the friction scrubs off any residual oxide coating and triggers sudden, irreversible cold welding.",
+  "In 1991, NASA's multi-billion-dollar Galileo Jupiter probe suffered a critical failure when its main high-gain antenna failed to fully unfold in deep space.",
+  "Post-mission analysis concluded that road transport and launch vibrations stripped the lubricant off three antenna ribs, causing them to permanently cold-weld shut in the vacuum of space.",
+  "To prevent moving parts on satellites from seizing, modern space engineers coat mechanical joints with solid dry lubricants, most commonly molybdenum disulfide.",
+  "Spacecraft mechanisms also utilize ceramic coatings, diamond-like carbon, or polymer bushings because non-metallic materials cannot form metallic bonds and will never cold-weld.",
+  "Engineers intentionally pair dissimilar metals with incompatible crystal structures, such as stainless steel against bronze, making spontaneous atomic alignment significantly more difficult.",
+  "Nanotechnology researchers now intentionally use cold welding in laboratory vacuum chambers to fabricate ultra-thin single-crystal gold nanowires without damaging delicate microchips with heat."
  ],
  "long_format": null,
- "format": "news",
- "sources": [
-  {
-   "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-   "source": "NASA",
-   "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/"
-  },
-  {
-   "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-   "source": "NASA",
-   "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
-  }
- ],
+ "format": "big question",
+ "sources": [],
  "youtube_top": [
   {
-   "title": "Samsung vs iPhone",
-   "views": 21742021
+   "title": "My daughter used to watch me workout, now she can workout with me..❤️😭✊",
+   "views": 472260196
   },
   {
-   "title": "A Reuleaux Triangle Robot Vacuum",
-   "views": 15848187
+   "title": "Dave - Raindance (ft. Tems)",
+   "views": 344530645
   },
   {
-   "title": "🤖 Robotic Arms Automate Traditional Langar Cooking",
-   "views": 15619255
+   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
+   "views": 132172363
   },
   {
-   "title": "चाँद पर चलने वाली पहली Car कैसे बनी? | Lunar Rover",
-   "views": 14553050
+   "title": "Ariana Grande - hate that i made you love me (official music video)",
+   "views": 131013617
   },
   {
-   "title": "SNARE Just Ended COBRA 😳 #Shorts #battlebots #robotcombat #robotfight",
-   "views": 11939546
+   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
+   "views": 118707841
   },
   {
-   "title": "THEY ALL CAME HOME! 🥹❤️",
-   "views": 11154076
+   "title": "Why Building React Differently To Earthquakes 😳",
+   "views": 110721070
   },
   {
-   "title": "Ranking Best iPhone Duo Surprises Ever #ranking #shorts",
-   "views": 11129149
+   "title": "Build It, Go There!",
+   "views": 96763407
   },
   {
-   "title": "Samsung Galaxy S27 UltraCobalt Violet #noads #tiktok #usa",
-   "views": 10019806
+   "title": "Olivia Rodrigo - the cure (Official Music Video)",
+   "views": 79450911
   },
   {
-   "title": "I Replaced My Cat with a Robot… Here’s What Happened 😬 #cat #cats #catsofyoutube #funnycat",
-   "views": 9439708
+   "title": "How Electrical Outlets Work 🤔",
+   "views": 79410190
   },
   {
-   "title": "Shi Yuqi (World Badminton Champion) vs AI Badminton Robot",
-   "views": 8425680
+   "title": "What Happened When We Flipped Our Kids",
+   "views": 77321568
   }
  ]
 }

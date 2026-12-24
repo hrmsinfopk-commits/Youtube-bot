@@ -1,4 +1,54 @@
-[23:58:11] Channel: Tomorrowly (future, mode=facts)
-/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now = datetime.datetime.utcnow()
-[23:58:11] Back-up run: today's short is already up (How NASA's Curiosity Rover Survived 14 Years on Mars #shorts) - nothing to do
+[02:12:00] Channel: Tomorrowly (future, mode=facts)
+[02:12:00] Format today: big question
+[02:12:03] YouTube videos analysed: 60
+[02:15:03] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[02:16:45] Gemini OK (gemini-flash-latest)
+[02:16:45] Topic 'How Does GPS Know Your Location Without Tracking You?' repeats recent video 'How NASA Sends Data Using Lasers Instead of Radio Waves - Explain the ' - choosing again
+[02:19:06] Gemini OK (gemini-3.8-flash)
+[02:19:07] Trend topic: Why Metal Welds Itself in Space Without Heat | why: Explainer videos on counterintuitive material science and space phenomena regularly capture 30 to 70 million views by upending basic everyday assumptions. The idea that solid, freezing metal can melt together without any heat or sparks creates an instant paradox that engineers had to solve to keep satellites from locking up.
+[02:19:07] Short length for 'big question': 32 s
+[02:19:07] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[02:19:11] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[02:19:36] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[02:22:36] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
+[02:23:01] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[02:23:01] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[02:23:05] Gemini OK (gemini-flash-lite-latest)
+[02:23:05] Script too long (106 words, target ~69) - tightening
+[02:23:25] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[02:23:50] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[02:24:15] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[02:24:18] Gemini OK (gemini-flash-lite-latest)
+[02:24:18] Script length: 71 words
+[02:24:18] Uniqueness: 100% unique vs previous scripts
+[02:24:18] Script ready: Why Metal Welds Itself in Space Without Heat (7 scenes)
+[02:24:20] Gemini OK (gemini-flash-lite-latest)
+[02:24:20] Gate fact fix [0]: Two bare pieces of metal only fuse if they are the same clean metal and smooth; raw general statemen
+[02:24:20] Gate fact fix [1]: Welding on Earth typically requires extreme heat exceeding 1,500 degrees Celsius, not just 1,500 deg
+[02:24:20] Gate fact fix [2]: Earth prevents this by coating surfaces with atmospheric oxygen forming an oxide film, moisture, and
+[02:24:20] Gate fact fix [5]: Spacecraft use specific solid dry lubricants like molybdenum disulfide or ceramic coatings to preven
+[02:24:20] Gate (script): {"graphics": 1, "own_share": 0.13, "fact_fixes": 4, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[02:24:20] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[02:24:34] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[02:24:36] Captions aligned to the voice (84 words)
+[02:24:42] Captions aligned to the voice (84 words)
+[02:24:42] Graphics theme: footage
+[02:24:47] Own graphics: 1
+[02:24:58] Picture editor: 60/60 previews loaded
+[02:25:05] Gemini OK (gemini-flash-lite-latest)
+[02:25:09] Gemini OK (gemini-flash-lite-latest)
+[02:25:12] Gemini OK (gemini-flash-lite-latest)
+[02:25:12] Footage check: kept 11 fitting clips, 1 scenes had nothing fitting
+[02:25:13] Second footage search for 1 scenes
+[02:25:14] Picture editor: 14/14 previews loaded
+[02:25:17] Gemini OK (gemini-flash-lite-latest)
+[02:25:17] Footage check: kept 2 fitting clips, 0 scenes had nothing fitting
+[02:26:03] Footage ready for 7 scenes
+[02:26:07] Gate (visuals): fit 100%, concept 0%, fallback 0
+[02:26:20] 16 clips rendered
+[02:26:20] Final render started
+[02:27:06] Freesound CC0 music: Dark scifi soundtrack (id 880846)
+[02:27:40] Video ready: 20261224_0226_future_short.mp4 (38.4s)
+[02:27:42] Upload 42%
+[02:27:42] Upload 84%
+[02:27:42] Uploaded: https://youtu.be/IDKzHcnigqk

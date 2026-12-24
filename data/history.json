@@ -5140,6 +5140,61 @@
     "concept_share": 0.17,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-24 02:27",
+   "type": "short",
+   "title": "Why Metal Welds Itself in Space Without Heat #shorts",
+   "topic": "Why Metal Welds Itself in Space Without Heat - Welding on Earth requires 1,500-degree flames, but in the freezing vacuum of space, two pieces of bare metal fuse into a single solid object the second they touch.",
+   "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
+   "youtube_id": "IDKzHcnigqk",
+   "voice": "Charon",
+   "seconds": 38.4,
+   "scene_times": [
+    [
+     0.0,
+     "Two smooth pieces of the same clean metal fuse into a single solid object the second they "
+    ],
+    [
+     8.0,
+     "On Earth, welding requires extreme heat exceeding 1,500 degrees Celsius."
+    ],
+    [
+     14.1,
+     "Earth prevents this by coating every surface with oxygen, moisture, and hydrocarbons."
+    ],
+    [
+     19.4,
+     "Outer space has no air, leaving metal atoms exposed."
+    ],
+    [
+     23.4,
+     "When they touch, their shared electron seas merge instantly."
+    ],
+    [
+     28.1,
+     "Spacecraft use solid dry lubricants and special coatings to prevent this."
+    ],
+    [
+     32.3,
+     "If space metallurgy fascinates you, Tomorrowly tracks how engineering conquers the cosmos."
+    ]
+   ],
+   "format": "big question",
+   "why": "Explainer videos on counterintuitive material science and space phenomena regularly capture 30 to 70 million views by upending basic everyday assumptions. The idea that solid, freezing metal can melt together without any heat or sparks creates an instant paradox that engineers had to solve to keep satellites from locking up.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.13,
+    "fact_fixes": 4,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6167,6 +6222,19 @@
   "pixabay-v-374345",
   "nasa-v-JPL-20200303-MSLf-0001-Curiosity Rover Snaps Billion Pixel Panorama",
   "pixabay-v-160402",
-  "pixabay-v-160402"
+  "pixabay-v-160402",
+  "pixabay-v-28175",
+  "pixabay-v-72544",
+  "pixabay-v-75268",
+  "pixabay-v-15476",
+  "pixabay-v-234416",
+  "pixabay-v-47452",
+  "pixabay-v-143642",
+  "pixabay-v-136959",
+  "pixabay-v-170275",
+  "pixabay-v-34855",
+  "pixabay-v-5074",
+  "pixabay-v-201742",
+  "pixabay-v-139689"
  ]
 }
