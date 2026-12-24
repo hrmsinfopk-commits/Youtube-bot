@@ -1,84 +1,80 @@
 {
- "topic": "Why Metal Welds Itself in Space Without Heat",
- "angle": "Welding on Earth requires 1,500-degree flames, but in the freezing vacuum of space, two pieces of bare metal fuse into a single solid object the second they touch.",
- "why": "Explainer videos on counterintuitive material science and space phenomena regularly capture 30 to 70 million views by upending basic everyday assumptions. The idea that solid, freezing metal can melt together without any heat or sparks creates an instant paradox that engineers had to solve to keep satellites from locking up.",
+ "topic": "How Ships Climb an 85-Foot Mountain With Zero Pumps",
+ "angle": "Massive 100,000-ton cargo ships literally climb up and over an 85-foot mountain range to cross between oceans—and the entire mega-system does it without using a single water pump.",
+ "why": "Engineering explainer shorts like 'Kolkata Underwater Metro Tunnel' (23M views) and 'How to Invent a Dam' (34M views) prove massive global fascination with mega-infrastructure. This question is irresistible because everyone knows ships float on flat oceans, making the reality of a 100,000-ton vessel climbing over a mountain continental divide using pure gravity seem mechanically impossible.",
  "keywords": [
-  "why does metal fuse in space",
-  "cold welding in space explained",
-  "how cold welding works",
-  "why metal welds together in space",
-  "cold welding vacuum physics",
-  "nasa galileo antenna cold weld",
-  "metal bonding in outer space",
-  "how spacecraft prevent cold welding",
-  "materials science in space",
-  "can metal fuse without heat",
-  "space mechanics engineering"
+  "how panama canal works",
+  "how ships climb mountains",
+  "panama canal lock system explained",
+  "panama canal gravity system",
+  "how do canal locks work",
+  "panama canal water without pumps",
+  "gatun lake ship elevation",
+  "mega ship panama canal lift",
+  "panama canal engineering animation",
+  "how ships cross panama canal",
+  "panama canal lock elevation 85 feet",
+  "panama canal culvert gravity flow"
  ],
  "facts": [
-  "On Earth, welding two pieces of metal together typically requires extreme heat exceeding 1,500 degrees Celsius, intense pressure, or high-voltage electric arcs to melt the joint.",
-  "In the vacuum of outer space, two smooth pieces of the same clean metal will fuse into a single solid piece immediately upon contact, even in sub-zero temperatures.",
-  "This phenomenon is known as 'cold welding' or contact welding, and it occurs without any liquid melting or sparks.",
-  "On Earth, cold welding is prevented because atmospheric oxygen instantly reacts with raw metal to form a microscopic oxide film between 1 and 5 nanometers thick.",
-  "Earth's atmosphere also coats every exposed metal surface with an invisible cushion of moisture, hydrocarbons, and gas molecules that keeps the metal atoms physically separated.",
-  "Outer space is a near-perfect vacuum containing no atmospheric oxygen, meaning bare metal surfaces cannot form or replenish an oxide barrier.",
-  "When two clean pieces of identical metal touch in a vacuum, there are no foreign atoms or oxide barriers separating their surfaces.",
-  "Metallic bonds are held together by a shared 'sea' of freely moving valence electrons rather than localized bonds between specific pairs of atoms.",
-  "Because of this shared electron sea, the atoms at the contact boundary have no physical way of distinguishing which piece they originally belonged to.",
-  "The electron clouds immediately overlap across the boundary, seamlessly integrating both pieces into a single continuous metallic crystal lattice.",
-  "Cold welding occurs most readily between soft, ductile metals with high atomic mobility, such as gold, silver, copper, aluminum, and lead.",
-  "Harder metals with rougher surfaces resist spontaneous cold welding under low pressure because microscopic surface peaks prevent the atoms from coming within the required nanometer-scale distance.",
-  "However, if two metal parts rub or vibrate against each other in space, the friction scrubs off any residual oxide coating and triggers sudden, irreversible cold welding.",
-  "In 1991, NASA's multi-billion-dollar Galileo Jupiter probe suffered a critical failure when its main high-gain antenna failed to fully unfold in deep space.",
-  "Post-mission analysis concluded that road transport and launch vibrations stripped the lubricant off three antenna ribs, causing them to permanently cold-weld shut in the vacuum of space.",
-  "To prevent moving parts on satellites from seizing, modern space engineers coat mechanical joints with solid dry lubricants, most commonly molybdenum disulfide.",
-  "Spacecraft mechanisms also utilize ceramic coatings, diamond-like carbon, or polymer bushings because non-metallic materials cannot form metallic bonds and will never cold-weld.",
-  "Engineers intentionally pair dissimilar metals with incompatible crystal structures, such as stainless steel against bronze, making spontaneous atomic alignment significantly more difficult.",
-  "Nanotechnology researchers now intentionally use cold welding in laboratory vacuum chambers to fabricate ultra-thin single-crystal gold nanowires without damaging delicate microchips with heat."
+  "The Panama Canal connects the Atlantic and Pacific oceans across a 50-mile (80-kilometer) stretch of land in Central America.",
+  "The two oceans are not connected by an open sea-level ditch; ships must cross Gatun Lake, an artificial freshwater lake sitting 85 feet (26 meters) above sea level in the mountains.",
+  "To traverse the canal, mega container ships weighing over 100,000 tons must physically be lifted 85 feet into the air and later lowered back down.",
+  "The entire vertical lifting mechanism operates with zero water pumps, relying solely on natural gravity and water pressure.",
+  "Gatun Lake is fed by tropical rainfall, creating a natural elevated water reservoir that sits higher than both oceans.",
+  "Underneath each concrete lock chamber run massive underground culverts up to 18 feet (5.5 meters) in diameter, large enough to drive a train through.",
+  "When canal operators open the culvert valves, gravity forces water naturally downhill from Gatun Lake into the lock chamber.",
+  "As water floods into the sealed chamber from below, hydrostatic buoyancy lifts the ship upward like a toy boat in a filling bathtub.",
+  "The canal uses a three-step stair-step system of locks (such as Gatun, Miraflores, and Pedro Miguel) to raise the ship in stages, about 28 feet per chamber.",
+  "Each transit requires approximately 50 to 52 million gallons (roughly 200 million liters) of fresh water to operate the locks.",
+  "Electric locomotives called 'mules' run on cog tracks alongside the locks, but they do not pull the ship forward or lift it; their sole job is keeping the vessel centered so it does not strike the concrete walls.",
+  "Once a ship crosses the elevated 21-mile Gatun Lake and the narrow mountain pass of Culebra Cut, it enters the descending locks.",
+  "To lower the ship back to ocean level, valves open to let water drain naturally by gravity out of the chamber and into the ocean, gently dropping the ship without mechanical hoists.",
+  "Completed in 1914, this gravity-fed hydraulic engineering system has operated continuously for over a century without fundamental changes to its core fluid mechanics."
  ],
  "long_format": null,
  "format": "big question",
  "sources": [],
  "youtube_top": [
   {
-   "title": "My daughter used to watch me workout, now she can workout with me..❤️😭✊",
-   "views": 472260196
-  },
-  {
    "title": "Dave - Raindance (ft. Tems)",
-   "views": 344530645
-  },
-  {
-   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 132172363
+   "views": 345339251
   },
   {
    "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 131013617
+   "views": 131386829
   },
   {
    "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 118707841
+   "views": 118896154
   },
   {
    "title": "Why Building React Differently To Earthquakes 😳",
-   "views": 110721070
+   "views": 110960102
   },
   {
    "title": "Build It, Go There!",
-   "views": 96763407
+   "views": 97255288
   },
   {
    "title": "Olivia Rodrigo - the cure (Official Music Video)",
-   "views": 79450911
+   "views": 79913011
+  },
+  {
+   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
+   "views": 79755974
   },
   {
    "title": "How Electrical Outlets Work 🤔",
-   "views": 79410190
+   "views": 79415944
+  },
+  {
+   "title": "Ariana Grande - hate that i made you love me (official lyric video)",
+   "views": 78414255
   },
   {
    "title": "What Happened When We Flipped Our Kids",
-   "views": 77321568
+   "views": 77896969
   }
  ]
 }

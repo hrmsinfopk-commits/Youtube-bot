@@ -5195,6 +5195,61 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-24 20:04",
+   "type": "short",
+   "title": "How Ships Climb Mountains With Zero Water Pumps #shorts",
+   "topic": "How Ships Climb an 85-Foot Mountain With Zero Pumps - Massive 100,000-ton cargo ships literally climb up and over an 85-foot mountain range to cross between oceans—and the entire mega-system does it without using a single water pump.",
+   "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
+   "youtube_id": "fBkiCQNftQ8",
+   "voice": "Charon",
+   "seconds": 39.1,
+   "scene_times": [
+    [
+     0.0,
+     "Hundred-thousand-ton ships climb eighty-five feet into the mountains using zero pumps."
+    ],
+    [
+     7.2,
+     "The Panama Canal lifts ocean vessels entirely with gravity."
+    ],
+    [
+     11.9,
+     "Rain fills an elevated mountain lake higher than both oceans."
+    ],
+    [
+     16.3,
+     "Operators open train-sized culverts, flooding lock chambers from beneath."
+    ],
+    [
+     22.1,
+     "Like a filling bathtub, natural water pressure floats ships upward."
+    ],
+    [
+     26.3,
+     "The downside? Each crossing drains fifty million gallons of freshwater."
+    ],
+    [
+     32.4,
+     "If gravity engineering surprises you, Tomorrowly explores how machines master Earth."
+    ]
+   ],
+   "format": "big question",
+   "why": "Engineering explainer shorts like 'Kolkata Underwater Metro Tunnel' (23M views) and 'How to Invent a Dam' (34M views) prove massive global fascination with mega-infrastructure. This question is irresistible because everyone knows ships float on flat oceans, making the reality of a 100,000-ton vessel climbing over a mountain continental divide using pure gravity seem mechanically impossible.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 2,
+    "own_share": 0.28,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.14,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6235,6 +6290,12 @@
   "pixabay-v-34855",
   "pixabay-v-5074",
   "pixabay-v-201742",
-  "pixabay-v-139689"
+  "pixabay-v-139689",
+  "wm-51264",
+  "pixabay-v-118422",
+  "pixabay-v-370710",
+  "pixabay-v-264433",
+  "pixabay-v-23544",
+  "pixabay-v-129250"
  ]
 }
