@@ -1,51 +1,51 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "channel": {
   "subscribers": 62,
-  "total_views": 58730,
-  "videos": 83,
-  "watch_hours_12m": 202.9
+  "total_views": 60773,
+  "videos": 84,
+  "watch_hours_12m": 204.1
  },
  "style_scores": {
-  "Future scenario: 'It's 2040...' - show how this changes everyday life": 1.06,
+  "Future scenario: 'It's 2040...' - show how this changes everyday life": 1.07,
   "Before vs now: how this used to work vs what just changed": 0.99,
   "": 0.89,
   "Shocking fact first: open with the most unbelievable detail, then explain why": 1.05,
   "Countdown: 3-5 surprising facts about it, the most shocking one last": 0.88,
   "Explainer: one big question, answered step by step with a surprise at the end": 0.8,
   "Myth vs fact: what people assume vs what is actually true": 0.95,
-  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news": 0.92
+  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news": 0.9
  },
  "format_scores": {
   "short: news": {
-   "videos": 48,
+   "videos": 49,
    "score": 0.97,
-   "avg_views": 791,
-   "avg_pct": 74.6
+   "avg_views": 781,
+   "avg_pct": 74.2
   },
   "short: big question": {
    "videos": 13,
    "score": 0.97,
-   "avg_views": 687,
-   "avg_pct": 76.9
+   "avg_views": 704,
+   "avg_pct": 76.3
   },
   "short: teaser": {
    "videos": 9,
-   "score": 1.0,
+   "score": 1.01,
    "avg_views": 1097,
    "avg_pct": 72.9
   },
   "long: deep dive": {
    "videos": 1,
    "score": 1.18,
-   "avg_views": 257,
+   "avg_views": 258,
    "avg_pct": 40.2
   },
   "long: big question": {
    "videos": 8,
-   "score": 0.89,
+   "score": 0.88,
    "avg_views": 121,
-   "avg_pct": 32.6
+   "avg_pct": 32.4
   },
   "long: news": {
    "videos": 2,
@@ -55,13 +55,13 @@
   }
  },
  "insights": [
-  "Shorts crush long-form content on this channel: Shorts average ~660 views (peaking over 1,400), while all 4 long-form videos struggled to exceed 25 views (with one outlier at 224) and suffered low retention (13-38%).",
-  "Extreme-condition engineering and deep space topics consistently outperform others, with videos covering jet engines, Alpha Centauri, satellites in extreme temps, and icebreakers driving 1,000+ views and high retention rates (>100% AVP).",
-  "The 'teaser' format reliably triggers the Shorts algorithm: all 4 teaser Shorts broke 1,000 views, averaging over 1,190 views and consistently scoring above 0.85.",
-  "Hook retention drops sharply between 4.4s and 6.5s (4% to 16% drops) when introducing technical explanations (e.g., 'coronagraph', 'concrete tube') rather than sustaining the hook's curiosity.",
-  "Outro/CTA drop-offs occur heavily after 20-33 seconds when self-promotional channel plugs ('Tomorrowly tracks...') begin, indicating end screens and CTAs need to be tightened or integrated seamlessly.",
-  "Engagement via comments is virtually non-existent (only 4 total comments across 40 videos), confirming an urgent need for direct, provocative questions or opinion prompts at the end of scripts.",
-  "Data on pure AI/computing topics is thin (only 2 videos: Riemann/Claude at 246 views, Quantum/Bitcoin at 12 views), but early signs show poor algorithmic pick-up compared to physical engineering and space themes."
+  "Shorts vastly outperform long-form videos: all long-form videos struggled to exceed 25 views (except one at 224), whereas Shorts reliably reach 1,000+ views when picked up by the feed.",
+  "Space, astronomy, and heavy engineering topics (e.g., SpaceX, James Webb, jet engines) consistently hit 1,000+ views, while abstract AI and computing topics struggled below 250 views (with one MIT robotics outlier).",
+  "The 'Teaser' format is the most reliable format: 100% of teaser Shorts (5 of 5) reached over 1,000 views and maintained healthy retention rates between 50% and 104%.",
+  "'Shocking fact first' is the most consistent hook style for reach, with all 4 Shorts crossing 1,000 views, whereas 'Future scenario' styles underperformed (3 of 4 stalled under 400 views).",
+  "Early drop-offs consistently peak between 4.5 and 6.5 seconds; opening lines that deliver slow exposition or generic context shed 4% to 11% of the audience immediately.",
+  "Mid-to-late channel plugs (e.g., 'Tomorrowly tracks...') trigger sharp viewer drop-offs (5% to 9% drop between 20s and 34s) and should be removed or moved to the final 2 seconds.",
+  "Comment engagement is essentially zero across almost the entire catalog (only 4 videos have >=1 comment), indicating ending questions are failing to prompt discussion; however, subscriber conversion data is too thin to identify definitive conversion triggers."
  ],
  "videos": [
   {
@@ -82,7 +82,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 65,
+   "age_days": 66,
    "youtube_id": "J9O4qdiPSgk"
   },
   {
@@ -103,14 +103,14 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 65,
+   "age_days": 66,
    "youtube_id": "ujBL9LBgPHk"
   },
   {
    "title": "NASA's New Nuclear Spaceship: How SR-1 Freedom Changes Mars Travel",
    "type": "long",
    "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
-   "views": 257,
+   "views": 258,
    "averageViewPercentage": 40.19,
    "likes": 2,
    "comments": 0,
@@ -122,7 +122,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 64,
+   "age_days": 65,
    "youtube_id": "BZuC5VJ6kDM"
   },
   {
@@ -141,7 +141,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 64,
+   "age_days": 65,
    "youtube_id": "sWFi6T_3Kf8"
   },
   {
@@ -155,12 +155,12 @@
    "shares": 3,
    "subscribersGained": 0,
    "format": "big question",
-   "score": 0.94,
+   "score": 0.95,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 63,
+   "age_days": 64,
    "youtube_id": "RFzD-PyILsQ"
   },
   {
@@ -179,7 +179,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 62,
+   "age_days": 63,
    "youtube_id": "dck9ttHCJic"
   },
   {
@@ -196,15 +196,15 @@
    "score": 0.58,
    "notes": [],
    "traffic": null,
-   "age_days": 61,
+   "age_days": 62,
    "youtube_id": "oGPOL4VkwGI"
   },
   {
    "title": "Scientists Just Reversed 60 Years of Aging in Human Cells #shorts",
    "type": "short",
    "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
-   "views": 1175,
-   "averageViewPercentage": 70.38,
+   "views": 1178,
+   "averageViewPercentage": 70.44,
    "likes": 18,
    "comments": 1,
    "shares": 0,
@@ -213,7 +213,7 @@
    "score": 1.0,
    "notes": [],
    "traffic": null,
-   "age_days": 61,
+   "age_days": 62,
    "youtube_id": "5yhWmoUjmZY"
   },
   {
@@ -232,7 +232,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 60,
+   "age_days": 61,
    "youtube_id": "CH5p37icZXU"
   },
   {
@@ -246,10 +246,10 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "teaser",
-   "score": 0.97,
+   "score": 0.98,
    "notes": [],
    "traffic": null,
-   "age_days": 60,
+   "age_days": 61,
    "youtube_id": "-oX0q-L56PM"
   },
   {
@@ -269,26 +269,26 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 59,
+   "age_days": 60,
    "youtube_id": "Pcj4yIUFDWs"
   },
   {
    "title": "Tesla Just Started Building Humanoid Robots on Real Production Lines #shorts",
    "type": "short",
    "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
-   "views": 1059,
+   "views": 1058,
    "averageViewPercentage": 58.989999999999995,
    "likes": 19,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.91,
+   "score": 0.92,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 58,
+   "age_days": 59,
    "youtube_id": "ID7098rLP6g"
   },
   {
@@ -308,7 +308,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 57,
+   "age_days": 58,
    "youtube_id": "G3FJYX7Fjv4"
   },
   {
@@ -325,7 +325,7 @@
    "score": 1.27,
    "notes": [],
    "traffic": null,
-   "age_days": 57,
+   "age_days": 58,
    "youtube_id": "OlcO352mcP4"
   },
   {
@@ -344,7 +344,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 56,
+   "age_days": 57,
    "youtube_id": "L66lXYqmR7w"
   },
   {
@@ -358,29 +358,29 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.81,
+   "score": 0.82,
    "notes": [],
    "traffic": null,
-   "age_days": 55,
+   "age_days": 56,
    "youtube_id": "yrzcrm1vSLY"
   },
   {
    "title": "US Army Tests Autonomous Combat Robots That Hunt Targets #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 2025,
+   "views": 2026,
    "averageViewPercentage": 62.029999999999994,
    "likes": 45,
    "comments": 2,
    "shares": 1,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.98,
+   "score": 0.99,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 54,
+   "age_days": 55,
    "youtube_id": "1anbm_UHR-w"
   },
   {
@@ -397,7 +397,7 @@
    "score": 1.06,
    "notes": [],
    "traffic": null,
-   "age_days": 54,
+   "age_days": 55,
    "youtube_id": "xw8THeae5Ek"
   },
   {
@@ -411,12 +411,12 @@
    "shares": 1,
    "subscribersGained": 3,
    "format": "teaser",
-   "score": 1.13,
+   "score": 1.14,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 53,
+   "age_days": 54,
    "youtube_id": "-Rl6KWl7ygg"
   },
   {
@@ -433,7 +433,7 @@
    "score": 0.96,
    "notes": [],
    "traffic": null,
-   "age_days": 51,
+   "age_days": 52,
    "youtube_id": "4nHakSyIjVQ"
   },
   {
@@ -452,27 +452,27 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 50,
+   "age_days": 51,
    "youtube_id": "H14KvU2GdL0"
   },
   {
    "title": "How a Robot Dog is Controlled By Real Human Brain Cells #shorts",
    "type": "short",
    "style": "Before vs now: how this used to work vs what just changed",
-   "views": 1096,
-   "averageViewPercentage": 55.61000000000001,
+   "views": 1098,
+   "averageViewPercentage": 55.7,
    "likes": 20,
    "comments": 0,
    "shares": 1,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.89,
+   "score": 0.9,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 50,
+   "age_days": 51,
    "youtube_id": "8465fDr77aU"
   },
   {
@@ -486,13 +486,13 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.57,
+   "score": 1.58,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 48,
+   "age_days": 49,
    "youtube_id": "ZEOAv5rj1Nk"
   },
   {
@@ -506,12 +506,12 @@
    "shares": 2,
    "subscribersGained": 2,
    "format": "news",
-   "score": 0.92,
+   "score": 0.93,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 48,
+   "age_days": 49,
    "youtube_id": "NLQTQQ15ct8"
   },
   {
@@ -530,7 +530,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 47,
+   "age_days": 48,
    "youtube_id": "P0BubbItsl0"
   },
   {
@@ -544,13 +544,13 @@
    "shares": 0,
    "subscribersGained": 2,
    "format": "news",
-   "score": 1.21,
+   "score": 1.22,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 47,
+   "age_days": 48,
    "youtube_id": "iGO1RErj8eE"
   },
   {
@@ -564,12 +564,12 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "teaser",
-   "score": 0.82,
+   "score": 0.83,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 46,
+   "age_days": 47,
    "youtube_id": "bKNYiG4DQPA"
   },
   {
@@ -588,7 +588,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 45,
+   "age_days": 46,
    "youtube_id": "NqQpUszWLWY"
   },
   {
@@ -607,7 +607,7 @@
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 44,
+   "age_days": 45,
    "youtube_id": "7Fx6pMX3658"
   },
   {
@@ -626,14 +626,14 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 43,
+   "age_days": 44,
    "youtube_id": "BVkvUKGWCnA"
   },
   {
    "title": "Boston Dynamics Atlas Robot Starts Real Factory Jobs #shorts",
    "type": "short",
    "style": "Shocking fact first: open with the most unbelievable detail, then explain why",
-   "views": 1045,
+   "views": 1047,
    "averageViewPercentage": 58.74,
    "likes": 17,
    "comments": 0,
@@ -645,7 +645,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 43,
+   "age_days": 44,
    "youtube_id": "826O8qnJi5Y"
   },
   {
@@ -665,7 +665,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 42,
+   "age_days": 43,
    "youtube_id": "yxnz4y441t4"
   },
   {
@@ -685,7 +685,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 41,
+   "age_days": 42,
    "youtube_id": "bciNKzWrsHk"
   },
   {
@@ -704,7 +704,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 40,
+   "age_days": 41,
    "youtube_id": "74vcxIbIMTk"
   },
   {
@@ -724,7 +724,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 40,
+   "age_days": 41,
    "youtube_id": "0U0O-P43MNQ"
   },
   {
@@ -741,7 +741,7 @@
    "score": 0.94,
    "notes": [],
    "traffic": null,
-   "age_days": 39,
+   "age_days": 40,
    "youtube_id": "ReBCD46L--8"
   },
   {
@@ -760,7 +760,7 @@
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 38,
+   "age_days": 39,
    "youtube_id": "wdrn65HCe8w"
   },
   {
@@ -779,7 +779,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 37,
+   "age_days": 38,
    "youtube_id": "EE1rIW98gto"
   },
   {
@@ -798,7 +798,7 @@
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 36,
+   "age_days": 37,
    "youtube_id": "n-STASASC2k"
   },
   {
@@ -817,7 +817,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 36,
+   "age_days": 37,
    "youtube_id": "7w9fmOy9IXQ"
   },
   {
@@ -837,7 +837,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 35,
+   "age_days": 36,
    "youtube_id": "YZo2-LOkvr8"
   },
   {
@@ -854,7 +854,7 @@
    "score": 0.75,
    "notes": [],
    "traffic": null,
-   "age_days": 34,
+   "age_days": 35,
    "youtube_id": "kSZEC4J9GxE"
   },
   {
@@ -873,7 +873,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 33,
+   "age_days": 34,
    "youtube_id": "3mZqe5gm-0U"
   },
   {
@@ -892,7 +892,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 33,
+   "age_days": 34,
    "youtube_id": "KU0Xa9nSKuw"
   },
   {
@@ -911,7 +911,7 @@
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye."
    ],
    "traffic": null,
-   "age_days": 32,
+   "age_days": 33,
    "youtube_id": "8DjpiDivwq8"
   },
   {
@@ -931,7 +931,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 30,
+   "age_days": 31,
    "youtube_id": "klqqkSjZaIc"
   },
   {
@@ -948,7 +948,7 @@
    "score": 0.91,
    "notes": [],
    "traffic": null,
-   "age_days": 30,
+   "age_days": 31,
    "youtube_id": "B-HlK9qN8Wg"
   },
   {
@@ -967,7 +967,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 29,
+   "age_days": 30,
    "youtube_id": "bGT2YcXt828"
   },
   {
@@ -981,13 +981,13 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 2.18,
+   "score": 2.19,
    "notes": [
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 29,
+   "age_days": 30,
    "youtube_id": "1SzVIK6qbkM"
   },
   {
@@ -1001,10 +1001,10 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "big question",
-   "score": 0.8,
+   "score": 0.81,
    "notes": [],
    "traffic": null,
-   "age_days": 28,
+   "age_days": 29,
    "youtube_id": "map9npQrIeU"
   },
   {
@@ -1018,12 +1018,12 @@
    "shares": 0,
    "subscribersGained": 1,
    "format": "news",
-   "score": 0.75,
+   "score": 0.76,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": null,
-   "age_days": 27,
+   "age_days": 28,
    "youtube_id": "ah9Hq2Ic4rs"
   },
   {
@@ -1042,7 +1042,7 @@
     "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
    "traffic": null,
-   "age_days": 26,
+   "age_days": 27,
    "youtube_id": "X12k63CA0hw"
   },
   {
@@ -1061,7 +1061,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 26,
+   "age_days": 27,
    "youtube_id": "M6_o_O4VzuU"
   },
   {
@@ -1081,7 +1081,7 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 25,
+   "age_days": 26,
    "youtube_id": "S4iVI69eId8"
   },
   {
@@ -1100,27 +1100,27 @@
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 23,
+   "age_days": 24,
    "youtube_id": "Tbb_R0JpzV0"
   },
   {
    "title": "How Robots Learn Skills Instantly With New MIT Memory #shorts",
    "type": "short",
    "style": "Myth vs fact: what people assume vs what is actually true",
-   "views": 1452,
+   "views": 1455,
    "averageViewPercentage": 76.38,
    "likes": 21,
    "comments": 0,
    "shares": 2,
    "subscribersGained": 1,
    "format": "news",
-   "score": 1.05,
+   "score": 1.06,
    "notes": [
     "Average se kaafi behtar: yeh topic/andaaz dobara try karna chahiye.",
     "Comments nahi aaye: aakhri sawal behtar hona chahiye."
    ],
    "traffic": null,
-   "age_days": 22,
+   "age_days": 23,
    "youtube_id": "dI7ywqNlBX0"
   },
   {
@@ -1138,40 +1138,27 @@
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "NOTIFICATION": 3,
-    "SHORTS": 97
-   },
-   "age_days": 21,
+   "traffic": null,
+   "age_days": 22,
    "youtube_id": "hh7CfQYO5CY"
   },
   {
    "title": "How the World's First Autonomous Cargo Ship Crosses Oceans Without a Crew #shorts",
    "type": "short",
    "style": "Myth vs fact: what people assume vs what is actually true",
-   "views": 273,
-   "averageViewPercentage": 123.05999999999999,
+   "views": 275,
+   "averageViewPercentage": 123.39,
    "likes": 5,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 1.24,
+   "score": 1.25,
    "notes": [
-    "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki.",
-    "Sab se zyada log 5.5s par chhod gaye (6.8% gire) - wahan line thi: \"The world's first autonomous cargo ship crosses oceans without a single person o\"."
+    "Jo log aaye unhon ne achhi dekhi, lekin bohat kam log aaye: topic/title/thumbnail ne kashish nahi ki."
    ],
-   "traffic": {
-    "NO_LINK_OTHER": 0,
-    "YT_CHANNEL": 0,
-    "YT_SEARCH": 5,
-    "YT_OTHER_PAGE": 2,
-    "EXT_URL": 1,
-    "NOTIFICATION": 0,
-    "SHORTS": 91
-   },
-   "age_days": 21,
+   "traffic": null,
+   "age_days": 22,
    "youtube_id": "WPaxzSBVYPk"
   },
   {
@@ -1199,7 +1186,7 @@
     "EXT_URL": 0,
     "SHORTS": 91
    },
-   "age_days": 20,
+   "age_days": 21,
    "youtube_id": "2dtmnhakEAA"
   },
   {
@@ -1226,7 +1213,7 @@
     "YT_SEARCH": 3,
     "RELATED_VIDEO": 11
    },
-   "age_days": 19,
+   "age_days": 20,
    "youtube_id": "Jr36BpHtMLc"
   },
   {
@@ -1252,7 +1239,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 92
    },
-   "age_days": 19,
+   "age_days": 20,
    "youtube_id": "-0_O20uVFT4"
   },
   {
@@ -1278,7 +1265,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 93
    },
-   "age_days": 18,
+   "age_days": 19,
    "youtube_id": "prPhjzYZoZY"
   },
   {
@@ -1303,7 +1290,7 @@
     "YT_SEARCH": 35,
     "SHORTS": 62
    },
-   "age_days": 16,
+   "age_days": 17,
    "youtube_id": "XgnX8L1FzTg"
   },
   {
@@ -1331,7 +1318,7 @@
     "NOTIFICATION": 1,
     "SHORTS": 73
    },
-   "age_days": 15,
+   "age_days": 16,
    "youtube_id": "eDWdfNXKDN4"
   },
   {
@@ -1345,7 +1332,7 @@
    "shares": 0,
    "subscribersGained": 4,
    "format": "big question",
-   "score": 1.63,
+   "score": 1.64,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 33.8s par chhod gaye (7.5% gire) - wahan line thi: \"If orbital physics surprises you, Tomorrowly unpacks the tech surviving space.\"."
@@ -1356,7 +1343,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 66
    },
-   "age_days": 14,
+   "age_days": 15,
    "youtube_id": "nn-gJ9F0XqI"
   },
   {
@@ -1382,7 +1369,7 @@
     "YT_OTHER_PAGE": 3,
     "SHORTS": 94
    },
-   "age_days": 14,
+   "age_days": 15,
    "youtube_id": "zhMgwb4GJ74"
   },
   {
@@ -1404,7 +1391,7 @@
     "YT_OTHER_PAGE": 20,
     "SHORTS": 80
    },
-   "age_days": 13,
+   "age_days": 14,
    "youtube_id": "dswXfWe5Loo"
   },
   {
@@ -1418,7 +1405,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.9,
+   "score": 0.91,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 5.7s par chhod gaye (7.2% gire) - wahan line thi: \"Old flying cars carried clumsy folding wings.\"."
@@ -1431,7 +1418,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 95
    },
-   "age_days": 12,
+   "age_days": 13,
    "youtube_id": "TD_c_lKHuRo"
   },
   {
@@ -1457,7 +1444,7 @@
     "RELATED_VIDEO": 44,
     "YT_OTHER_PAGE": 11
    },
-   "age_days": 11,
+   "age_days": 12,
    "youtube_id": "zslPTbApMeY"
   },
   {
@@ -1486,7 +1473,7 @@
     "EXT_URL": 0,
     "SHORTS": 81
    },
-   "age_days": 11,
+   "age_days": 12,
    "youtube_id": "QmRwvyDtVhU"
   },
   {
@@ -1500,7 +1487,7 @@
    "shares": 0,
    "subscribersGained": 2,
    "format": "big question",
-   "score": 0.82,
+   "score": 0.83,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
     "Sab se zyada log 5.7s par chhod gaye (9.5% gire) - wahan line thi: \"A 660-ton steel pendulum hangs inside this 101-story skyscraper.\"."
@@ -1512,7 +1499,7 @@
     "YT_OTHER_PAGE": 2,
     "SHORTS": 96
    },
-   "age_days": 10,
+   "age_days": 11,
    "youtube_id": "p_jQl5COAAI"
   },
   {
@@ -1526,7 +1513,7 @@
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.86,
+   "score": 0.87,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 20.4s par chhod gaye (5.2% gire) - wahan line thi: \"If marine robotics excites you, Tomorrowly tracks what launches next.\"."
@@ -1538,7 +1525,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 98
    },
-   "age_days": 9,
+   "age_days": 10,
    "youtube_id": "SM_UxKbBqZU"
   },
   {
@@ -1565,15 +1552,15 @@
     "EXT_URL": 0,
     "SHORTS": 92
    },
-   "age_days": 8,
+   "age_days": 9,
    "youtube_id": "OWNRz2abL0M"
   },
   {
    "title": "How the Sun's Invisible Force Field Protects Our Entire Solar System #shorts",
    "type": "short",
    "style": "Myth vs fact: what people assume vs what is actually true",
-   "views": 1007,
-   "averageViewPercentage": 58.77,
+   "views": 1005,
+   "averageViewPercentage": 58.82999999999999,
    "likes": 22,
    "comments": 0,
    "shares": 0,
@@ -1591,7 +1578,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 94
    },
-   "age_days": 8,
+   "age_days": 9,
    "youtube_id": "ecCsJ7j9X48"
   },
   {
@@ -1605,7 +1592,7 @@
    "shares": 1,
    "subscribersGained": 1,
    "format": "big question",
-   "score": 1.42,
+   "score": 1.43,
    "notes": [
     "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
     "Sab se zyada log 6.0s par chhod gaye (11.3% gire) - wahan line thi: \"Combustion hits seventeen hundred degrees, but turbine blades melt at thirteen f\"."
@@ -1616,7 +1603,7 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 89
    },
-   "age_days": 7,
+   "age_days": 8,
    "youtube_id": "bnKtZmx6Hx0"
   },
   {
@@ -1643,72 +1630,72 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 96
    },
-   "age_days": 7,
+   "age_days": 8,
    "youtube_id": "j9IytuB6q8g"
   },
   {
    "title": "How Figure 02 Robots Were Tested Assembling Car Parts #shorts",
    "type": "short",
    "style": "Myth vs fact: what people assume vs what is actually true",
-   "views": 70,
-   "averageViewPercentage": 59.39,
+   "views": 71,
+   "averageViewPercentage": 57.34,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.71,
+   "score": 0.7,
    "notes": [
-    "Sab se zyada log 1.4s par chhod gaye (10.0% gire) - wahan line thi: \"Figure 02 robots tested at BMW handled parts with zero human steering.\"."
+    "Sab se zyada log 8.1s par chhod gaye (9.5% gire) - wahan line thi: \"Most assume someone drives them using VR.\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
     "SUBSCRIBER": 3,
-    "YT_SEARCH": 31,
+    "YT_SEARCH": 32,
     "YT_OTHER_PAGE": 1,
-    "SHORTS": 64
+    "SHORTS": 63
    },
-   "age_days": 6,
+   "age_days": 7,
    "youtube_id": "JgmXxIFA7Js"
   },
   {
    "title": "How Icebreakers Crush 3-Meter Ice Without Getting Stuck",
    "type": "long",
    "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
-   "views": 21,
-   "averageViewPercentage": 14.05,
+   "views": 22,
+   "averageViewPercentage": 12.7,
    "likes": 1,
    "comments": 0,
    "shares": 0,
    "subscribersGained": 0,
    "format": "big question",
-   "score": 0.53,
+   "score": 0.52,
    "notes": [
     "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
-    "SUBSCRIBER": 48,
+    "SUBSCRIBER": 45,
     "YT_SEARCH": 5,
-    "RELATED_VIDEO": 48
+    "RELATED_VIDEO": 50
    },
-   "age_days": 5,
+   "age_days": 6,
    "youtube_id": "7wjSVgwc7QQ"
   },
   {
    "title": "Why NASA Is Upgrading Space Communications With Lasers #shorts",
    "type": "short",
    "style": "Before vs now: how this used to work vs what just changed",
-   "views": 382,
-   "averageViewPercentage": 59.61,
+   "views": 386,
+   "averageViewPercentage": 59.95,
    "likes": 2,
    "comments": 1,
    "shares": 0,
    "subscribersGained": 0,
    "format": "news",
-   "score": 0.84,
+   "score": 0.85,
    "notes": [
-    "Sab se zyada log 32.3s par chhod gaye (8.3% gire) - wahan line thi: \"If optical links excite you, Tomorrowly tracks the tech beaming our cosmic futur\"."
+    "Sab se zyada log 32.3s par chhod gaye (8.8% gire) - wahan line thi: \"If optical links excite you, Tomorrowly tracks the tech beaming our cosmic futur\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
@@ -1716,17 +1703,17 @@
     "YT_SEARCH": 8,
     "RELATED_VIDEO": 0,
     "YT_OTHER_PAGE": 3,
-    "SHORTS": 89
+    "SHORTS": 88
    },
-   "age_days": 5,
+   "age_days": 6,
    "youtube_id": "9lpEjQ1KjV4"
   },
   {
    "title": "How Icebreakers Break 3-Meter Ice Without Getting Stuck #shorts",
    "type": "short",
    "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
-   "views": 1145,
-   "averageViewPercentage": 103.66,
+   "views": 1153,
+   "averageViewPercentage": 103.76,
    "likes": 11,
    "comments": 0,
    "shares": 0,
@@ -1745,15 +1732,15 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 94
    },
-   "age_days": 4,
+   "age_days": 5,
    "youtube_id": "oqiNxj2xfMU"
   },
   {
    "title": "Why Rockets Don't Burn Up During Launch #shorts",
    "type": "short",
    "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
-   "views": 275,
-   "averageViewPercentage": 62.29,
+   "views": 499,
+   "averageViewPercentage": 55.43,
    "likes": 3,
    "comments": 0,
    "shares": 0,
@@ -1761,7 +1748,9 @@
    "format": "big question",
    "score": 0.84,
    "notes": [
-    "Sab se zyada log 5.0s par chhod gaye (6.0% gire) - wahan line thi: \"Rockets reach seventeen thousand five hundred miles per hour without burning up.\"."
+    "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
+    "Comments nahi aaye: aakhri sawal behtar hona chahiye.",
+    "Sab se zyada log 5.0s par chhod gaye (5.8% gire) - wahan line thi: \"Rockets reach seventeen thousand five hundred miles per hour without burning up.\"."
    ],
    "traffic": {
     "NO_LINK_OTHER": 0,
@@ -1769,8 +1758,34 @@
     "YT_OTHER_PAGE": 1,
     "SHORTS": 97
    },
-   "age_days": 3,
+   "age_days": 4,
    "youtube_id": "Wp-RS8wcT5A"
+  },
+  {
+   "title": "How an AI Badminton Robot Crushed a World Champion 21-4 #shorts",
+   "type": "short",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "views": 247,
+   "averageViewPercentage": 53.400000000000006,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "subscribersGained": 0,
+   "format": "news",
+   "score": 0.77,
+   "notes": [
+    "Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.",
+    "Sab se zyada log 4.8s par chhod gaye (8.0% gire) - wahan line thi: \"An AI badminton robot just crushed world champion Shi Yuqi.\"."
+   ],
+   "traffic": {
+    "NO_LINK_OTHER": 0,
+    "YT_CHANNEL": 0,
+    "YT_SEARCH": 3,
+    "YT_OTHER_PAGE": 4,
+    "SHORTS": 93
+   },
+   "age_days": 3,
+   "youtube_id": "7zVNRxqDu5E"
   }
  ]
 }
