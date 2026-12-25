@@ -5250,6 +5250,53 @@
     "concept_share": 0.14,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-25 20:14",
+   "type": "short",
+   "title": "How Physicists See Atoms Without Touching Them With Light #shorts",
+   "topic": "How Physicists 'See' Atoms Without Touching Them With Light - Explain the mind-bending physics of how modern researchers use light to observe individual atoms without actually illuminating them, breaking down the counter-intuitive quantum mechanics into simple, highly visual concepts.",
+   "style": "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
+   "youtube_id": "EGw5VXSR2UM",
+   "voice": "Charon",
+   "seconds": 21.2,
+   "scene_times": [
+    [
+     0.0,
+     "Physicists can now see atoms without touching them."
+    ],
+    [
+     5.0,
+     "Light particles smash fragile states."
+    ],
+    [
+     8.4,
+     "MIT aimed light just past the atom."
+    ],
+    [
+     12.0,
+     "Reading light ripples protects future quantum computers."
+    ],
+    [
+     15.9,
+     "If quantum optics excites you, Tomorrowly tracks the newest science."
+    ]
+   ],
+   "format": "news",
+   "why": "Physics breakthrough explainer videos consistently capture strong long-tail interest and high retention among our tech-curious audience. The fresh MIT research from December 2026 provides a timely hook with zero saturation from major explainer channels.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.19,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6296,6 +6343,10 @@
   "pixabay-v-370710",
   "pixabay-v-264433",
   "pixabay-v-23544",
-  "pixabay-v-129250"
+  "pixabay-v-129250",
+  "pixabay-v-13233",
+  "pixabay-v-199582",
+  "pixabay-v-395099",
+  "pixabay-v-161739"
  ]
 }

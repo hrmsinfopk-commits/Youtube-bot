@@ -1,6 +1,5 @@
 {
  "openings": [
-  "Inside a modern jet engine, burning gas roars at seventeen hundred degrees Celsius, yet the turbine blades melt at thirteen hundred and fifty.",
   "Scientists just reversed sixty years of aging in human cells.",
   "At full takeoff thrust, the fire raging inside a modern jet engine reaches nearly two thousand degrees Celsius.",
   "Inside a modern jet engine, fire burns hotter than the melting point of its own metal.",
@@ -79,10 +78,10 @@
   "An AI badminton robot just crushed world champion Shi Yuqi.",
   "NASA’s Curiosity rover broke Mars's survival record.",
   "Two smooth pieces of the same clean metal fuse into a single solid object the second they touch in space.",
-  "Hundred-thousand-ton ships climb eighty-five feet into the mountains using zero pumps."
+  "Hundred-thousand-ton ships climb eighty-five feet into the mountains using zero pumps.",
+  "Physicists can now see atoms without touching them."
  ],
  "endings": [
-  "Would you fly on an experimental hypersonic craft that faces extreme melting heat like this? Let us know in the comments.  (on screen: WOULD YOU FLY HYPERSONIC?",
   "Follow Tomorrowly for tomorrow's tech, today.",
   "Would you feel safer flying with proven nickel superalloys, or with lighter heat-tolerant ceramics?",
   "The full breakdown is on our channel.",
@@ -161,10 +160,10 @@
   "If athletic robotics fascinates you, Tomorrowly tracks what moves next.",
   "If robotic survival inspires you, Tomorrowly tracks what endures.",
   "If space metallurgy fascinates you, Tomorrowly tracks how engineering conquers the cosmos.",
-  "If gravity engineering surprises you, Tomorrowly explores how machines master Earth."
+  "If gravity engineering surprises you, Tomorrowly explores how machines master Earth.",
+  "If quantum optics excites you, Tomorrowly tracks the newest science."
  ],
  "scripts": [
-  "The San Juan River carved curvy loops through the Utah desert. These loops plunge one thousand feet down to the river. The river travels five miles while advancing just one. The secret is entrenched meanders formed as land slowly rose. If geology amazes you, Tomorrowly has plenty more earth science wonders like this.",
   "Undersea fiber cables carry ninety-nine percent of all internet traffic. Data travels through glass strands thinner than a human hair. Miles deep, each line is barely garden-hose thick. Repeaters use up to eighteen thousand volts across the seabed. Amazingly, the ocean's seawater completes the return electrical circuit. Yet dragging ship anchors cause two-thirds of all cuts. How do engineers fix glass miles underwater?",
   "The James Webb Space Telescope uses gold mirrors to see across the universe. Standard glass cracks under freezing minus three hundred eighty-eight degree temperatures. Engineers built eighteen segments from beryllium metal. Each plate wears a coating of pure gold just one hundred nanometers thick. Follow Tomorrowly for tomorrow's tech, today.",
   "DARPA's new experimental aircraft is designed to fly faster than sound without leaving a loud sonic boom behind. Regular jets make a massive crack because shockwaves stack up into a wall of compressed air. This design spreads those shockwaves out so they reach the ground as a soft thump. That turns a window-rattling explosion into roughly the sound of a car door closing two streets away. If supersonic over land returns, London to New York drops to under four hours. If quiet aviation excites you, Tomorrowly has plenty more like it.",
@@ -223,10 +222,10 @@
   "An AI badminton robot just crushed world champion Shi Yuqi. Shuttlecocks fly past four hundred kilometers per hour. They launch that fast before aerodynamic drag violently slows them down. Yet tumbling drop shots fool the predictive software. If athletic robotics fascinates you, Tomorrowly tracks what moves next.",
   "NASA’s Curiosity rover broke Mars's survival record. Built for two years, it lasted fourteen. Nuclear heat survived storms that killed solar rovers. But sharp rocks shredded its aluminum wheels. Software updates saved it on softer sand. If robotic survival inspires you, Tomorrowly tracks what endures.",
   "Two smooth pieces of the same clean metal fuse into a single solid object the second they touch in space. On Earth, welding requires extreme heat exceeding 1,500 degrees Celsius. Earth prevents this by coating every surface with oxygen, moisture, and hydrocarbons. Outer space has no air, leaving metal atoms exposed. When they touch, their shared electron seas merge instantly. Spacecraft use solid dry lubricants and special coatings to prevent this. If space metallurgy fascinates you, Tomorrowly tracks how engineering conquers the cosmos.",
-  "Hundred-thousand-ton ships climb eighty-five feet into the mountains using zero pumps. The Panama Canal lifts ocean vessels entirely with gravity. Rain fills an elevated mountain lake higher than both oceans. Operators open train-sized culverts, flooding lock chambers from beneath. Like a filling bathtub, natural water pressure floats ships upward. The downside? Each crossing drains fifty million gallons of freshwater. If gravity engineering surprises you, Tomorrowly explores how machines master Earth."
+  "Hundred-thousand-ton ships climb eighty-five feet into the mountains using zero pumps. The Panama Canal lifts ocean vessels entirely with gravity. Rain fills an elevated mountain lake higher than both oceans. Operators open train-sized culverts, flooding lock chambers from beneath. Like a filling bathtub, natural water pressure floats ships upward. The downside? Each crossing drains fifty million gallons of freshwater. If gravity engineering surprises you, Tomorrowly explores how machines master Earth.",
+  "Physicists can now see atoms without touching them. Light particles smash fragile states. MIT aimed light just past the atom. Reading light ripples protects future quantum computers. If quantum optics excites you, Tomorrowly tracks the newest science."
  ],
  "recent_signatures": [
-  "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
   "ALL",
@@ -245,10 +244,10 @@
   "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
-  "THE CATCH"
+  "THE CATCH",
+  "WE DID THE MATH"
  ],
  "recent_styles": [
-  "Future scenario: 'It's 2040...' - show how this changes everyday life",
   "Myth vs fact: what people assume vs what is actually true",
   "Before vs now: how this used to work vs what just changed",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
@@ -267,10 +266,10 @@
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Future scenario: 'It's 2040...' - show how this changes everyday life",
   "Shocking fact first: open with the most unbelievable detail, then explain why",
-  "Future scenario: 'It's 2040...' - show how this changes everyday life"
+  "Future scenario: 'It's 2040...' - show how this changes everyday life",
+  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news"
  ],
  "recent_themes": [
-  "navy",
   "footage",
   "blueprint",
   "footage",
@@ -289,6 +288,7 @@
   "footage",
   "blueprint",
   "footage",
-  "blueprint"
+  "blueprint",
+  "footage"
  ]
 }
