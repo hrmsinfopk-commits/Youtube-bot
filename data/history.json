@@ -5423,6 +5423,53 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-26 18:48",
+   "type": "short",
+   "title": "How Tornadoes Generate Enough Power to Toss Semi-Trucks #shorts",
+   "topic": "How Do Tornadoes Generate Enough Power to Toss Semi-Trucks?",
+   "style": "Explainer: one big question, answered step by step with a surprise at the end",
+   "youtube_id": "hJuoWdYgXWE",
+   "voice": "Charon",
+   "seconds": 29.0,
+   "scene_times": [
+    [
+     0.0,
+     "A heavy semi-truck weighs tens of tons, yet tornadoes lift them effortlessly."
+    ],
+    [
+     6.4,
+     "Warm surface air rushes upward while cold downdrafts create a spinning column."
+    ],
+    [
+     12.4,
+     "Wind speeds skyrocket past three hundred miles per hour."
+    ],
+    [
+     16.7,
+     "This creates a pressure drop underneath acting like a giant vacuum cleaner."
+    ],
+    [
+     21.9,
+     "If extreme weather physics fascinates you, Tomorrowly tracks how nature builds its most de"
+    ]
+   ],
+   "format": "news",
+   "why": "",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.19,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6489,6 +6536,12 @@
   "pixabay-v-159674",
   "pixabay-v-21118",
   "pixabay-v-15954",
-  "pixabay-v-56481"
+  "pixabay-v-56481",
+  "pixabay-v-107330",
+  "pixabay-v-180617",
+  "pixabay-v-22070",
+  "pixabay-v-7619",
+  "pixabay-v-273042",
+  "pixabay-v-22070"
  ]
 }

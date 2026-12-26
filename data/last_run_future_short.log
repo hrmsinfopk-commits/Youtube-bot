@@ -1,4 +1,48 @@
-[23:43:23] Channel: Tomorrowly (future, mode=facts)
-/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now = datetime.datetime.utcnow()
-[23:43:23] Back-up run: today's short is already up (How Physicists See Atoms Without Touching Them With Light #shorts) - nothing to do
+[18:42:33] Channel: Tomorrowly (future, mode=facts)
+[18:42:33] Format today: news
+[18:42:43] News headlines collected: 162
+[18:42:46] YouTube videos analysed: 76
+[18:44:07] Gemini OK (gemini-3.8-flash)
+[18:44:07] Topic 'How a Star Siphons an Entire Planet's Atmosphere' repeats recent video 'How the Sun's Invisible Shield Defends Our Solar System - Busting the ' - choosing again
+[18:44:24] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[18:44:24] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[18:44:49] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[18:44:49] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[18:45:14] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[18:45:14] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
+[18:45:16] Gemini OK (gemini-flash-lite-latest)
+[18:45:16] Topic 'How the Hubble Telescope Catches Stars Stripping Planet Atmospheres' repeats recent video 'How the Sun's Invisible Shield Defends Our Solar System - Busting the ' - choosing again
+[18:45:16] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
+[18:45:43] Gemini OK (gemini-flash-lite-latest)
+[18:45:43] Topic 'How Voyager 1 Sends Signals Across 15 Billion Miles on a 23-Watt Transmitter' repeats recent video 'How NASA Sends Data Using Lasers Instead of Radio Waves - Explain the ' - choosing again
+[18:45:43] Could not find a fresh topic - skipping this run instead of repeating
+[18:45:44] Gemini OK (gemini-flash-lite-latest)
+[18:45:44] Topic chosen: How Do Tornadoes Generate Enough Power to Toss Semi-Trucks?
+[18:45:44] Short length for 'news': 22 s
+[18:45:47] Gemini OK (gemini-flash-lite-latest)
+[18:45:47] Script too long (110 words, target ~45) - tightening
+[18:45:49] Gemini OK (gemini-flash-lite-latest)
+[18:45:49] Script length: 63 words
+[18:45:49] Uniqueness: 98% unique vs previous scripts
+[18:45:49] Script ready: How Tornadoes Generate Enough Power to Toss Semi-Trucks (5 scenes)
+[18:45:50] Gemini OK (gemini-flash-lite-latest)
+[18:45:50] Gate fact fix [0]: A two-ton semi-truck is factually incorrect; an empty semi-truck typically weighs 15 to 25 tons, and
+[18:45:50] Gate (script): {"graphics": 1, "own_share": 0.19, "fact_fixes": 1, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[18:45:50] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[18:46:01] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[18:46:02] Captions aligned to the voice (61 words)
+[18:46:05] Captions aligned to the voice (61 words)
+[18:46:05] Graphics theme: footage
+[18:46:08] Own graphics: 1
+[18:46:11] Picture editor: 47/47 previews loaded
+[18:46:14] Gemini OK (gemini-flash-lite-latest)
+[18:46:17] Gemini OK (gemini-flash-lite-latest)
+[18:46:17] Footage check: kept 6 fitting clips, 0 scenes had nothing fitting
+[18:46:38] Footage ready for 5 scenes
+[18:46:42] Gate (visuals): fit 100%, concept 0%, fallback 0
+[18:46:50] 11 clips rendered
+[18:46:50] Final render started
+[18:47:44] Freesound CC0 music: Soulja Unit - The Reminder (Original) (2012) (id 792872)
+[18:47:59] Video ready: 20261226_1846_future_short.mp4 (29.0s)
+[18:48:01] Upload 55%
+[18:48:02] Uploaded: https://youtu.be/hJuoWdYgXWE
