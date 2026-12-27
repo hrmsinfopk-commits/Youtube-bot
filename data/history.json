@@ -5470,6 +5470,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-27 19:02",
+   "type": "short",
+   "title": "How Maglev Trains Float at 375 MPH Without Wheels #shorts",
+   "topic": "How Do Maglev Trains Float Without Touching the Tracks? - Trains traveling at 375 mph have zero physical contact with the ground, yet they never crash or drift off the guideway. - short teaser of our full video",
+   "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
+   "youtube_id": "O0eUpDpP8Ro",
+   "voice": "Charon",
+   "seconds": 32.8,
+   "scene_times": [
+    [
+     0.0,
+     "Maglev trains cruise at 375 miles per hour without touching the track."
+    ],
+    [
+     7.0,
+     "Zero wheels touch the track, leaving air resistance as their only friction."
+    ],
+    [
+     12.1,
+     "Magnets cooled near absolute zero create fields ten times stronger."
+    ],
+    [
+     18.1,
+     "A moving magnetic wave pulls the train forward like a surfboard."
+    ],
+    [
+     22.7,
+     "Concrete walls prevent drifting, but total power loss demands emergency skids."
+    ],
+    [
+     28.3,
+     "How do they stop safely without track brakes?"
+    ]
+   ],
+   "format": "teaser",
+   "why": "Teaser for our newest long video",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 2,
+    "own_share": 0.34,
+    "fact_fixes": 2,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.17,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6542,6 +6593,7 @@
   "pixabay-v-22070",
   "pixabay-v-7619",
   "pixabay-v-273042",
-  "pixabay-v-22070"
+  "pixabay-v-22070",
+  "pixabay-v-342757"
  ]
 }
