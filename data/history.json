@@ -5521,6 +5521,57 @@
     "concept_share": 0.17,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-28 23:48",
+   "type": "short",
+   "title": "How Wind Turbines Survive Hurricanes Without Shattering #shorts",
+   "topic": "How Do Wind Turbines Survive Hurricanes Without Shattering - Winds howling over 100 miles per hour should snap giant rotating blades like toothpicks, yet modern engineering lets them weather Category 5 storms unharmed.",
+   "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
+   "youtube_id": "mcXNuVWrEIQ",
+   "voice": "Charon",
+   "seconds": 33.8,
+   "scene_times": [
+    [
+     0.0,
+     "Winds over 100 miles per hour should snap giant rotating blades."
+    ],
+    [
+     6.1,
+     "Yet structures stretching 80 meters long weather Category 5 gales unharmed."
+    ],
+    [
+     13.3,
+     "Sensors trigger an emergency shutdown when wind speeds cross limits."
+    ],
+    [
+     18.9,
+     "Internal motors twist each blade parallel to the wind."
+    ],
+    [
+     23.7,
+     "Edge-first slicing gives air nothing to push, letting towers sway safely."
+    ],
+    [
+     29.2,
+     "Follow Tomorrowly for tomorrow's tech, today."
+    ]
+   ],
+   "format": "big question",
+   "why": "Similar engineering explainers like 'How Ships Climb an 85-Foot Mountain With Zero Pumps' and 'How Do Icebreakers Crush Meters-Thick Ice' consistently pull millions of views because they pit raw nature against clever mechanics. This question works instantly because viewers picture giant, fragile spinning blades facing destructive hurricane winds and assume disaster, making the engineering solution completely irresistible to stay and watch.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.16,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6594,6 +6645,15 @@
   "pixabay-v-7619",
   "pixabay-v-273042",
   "pixabay-v-22070",
-  "pixabay-v-342757"
+  "pixabay-v-342757",
+  "pixabay-v-234979",
+  "pixabay-v-84621",
+  "pixabay-v-25610",
+  "pixabay-v-47905",
+  "pixabay-v-307864",
+  "pixabay-v-3641",
+  "pixabay-v-307864",
+  "pixabay-v-47905",
+  "pixabay-v-388841"
  ]
 }
