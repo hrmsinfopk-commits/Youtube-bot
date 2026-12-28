@@ -1,51 +1,77 @@
 {
  "shorts_rules": [
-  "Name the core topic or present a shocking physical problem within the first 3 seconds to prevent early drop-off.",
-  "Avoid dense technical jargon, historical background, or slow exposition during the 5 to 7-second mark where viewer drop-off is highest.",
-  "Make abstract measurements and massive numbers feelable by translating them into everyday spatial or temporal scales like light travel time or human objects.",
-  "Structure the script in clear logical steps progressing from a foundational concept or problem to its mechanical solution.",
-  "Keep narration pacing between 2.5 and 3.2 words per second to ensure high information density without feeling rushed.",
-  "Conclude every Short with a fresh, natural sign-off mentioning Tomorrowly instead of repetitive catchphrases.",
-  "End with a thought-provoking question or an open statement that actively drives comment section engagement."
+  "State the core paradox, impossible physics problem, or visual shock within the very first sentence to capture attention immediately.",
+  "Keep the topic completely clear within the first 3 to 5 seconds without wasting time on vague introductory fluff.",
+  "Make abstract numbers and scale feelable instantly by linking them to everyday, relatable physical comparisons.",
+  "Build the script on a progressive problem-solution loop where every introduced obstacle is logically resolved step by step.",
+  "Keep sentences punchy and short, matching an energetic and dramatic documentary tone throughout the voice-over.",
+  "End every Short strictly within our fixed length windows (20-25s for news, 30-35s for big questions) without dragging.",
+  "Conclude with a fresh, natural sign-off mentioning Tomorrowly using unique phrasing every single time.",
+  "Ensure all technical facts and engineering details are entirely true and backed by accurate physics principles."
  ],
  "visual_sound_notes": [
-  "Use high-quality 3D animations or CGI simulations that directly match the narration and visualize invisible processes like internal pipes or underwater engineering.",
-  "Maintain a fast visual pace with an average of 2 to 2.5 cuts every 10 seconds to hold continuous viewer attention.",
-  "Display medium-sized, bold captions with 3-5 words at a time, highlighting critical keywords in contrasting accent colors.",
-  "Layer upbeat, energetic documentary background music slightly below voiceover volume, complemented by crisp mechanical or environmental sound effects."
+  "Synchronize narration tightly with high-production 3D cutaway animations or real stock footage that directly matches the spoken beat.",
+  "Maintain an average cut rate of 2 to 3 cuts per 10 seconds to keep visual momentum high without inducing viewer fatigue.",
+  "Use medium-sized, high-contrast captions with dynamic word-by-word or phrase highlighting to retain sound-off viewers.",
+  "Balance upbeat, suspenseful documentary background music slightly below the crisp, loud voice-over, layering in subtle mechanical or environmental sound effects."
  ],
  "typical": {
-  "seconds": 35,
-  "words_per_second": 3.0,
-  "cuts_per_10_seconds": 2.2
+  "seconds": 32,
+  "words_per_second": 2.5,
+  "cuts_per_10_seconds": 2.5
  },
- "summary_roman_urdu": "Is mahine viral Shorts mein visual shock, 3D animations aur strong questions ka istemal sab se zyada kaam kar raha hai. Humari pichli videos mein 5 se 7 seconds ke beech log isliye chhod rahe hain kyunki wahan ya toh background information zyada thi ya hook kamzor tha. Humein shuruwat bilkul seedhi aur asardaar rakhni hogi taaki viewer pehle 3 seconds mein topic samajh jaye. Aakhri hissay mein comments barhane ke liye ek behtar aur alag sawal ya natural sign-off add karna zaroori hai. Visuals mein 3D animations aur fast cuts ko mazeed behtar banakar hum retention ko aur upar le ja sakte hain.",
- "updated": "2026-12-21",
+ "summary_roman_urdu": "Hamare pichle videos mein yeh baat samne aayi hai ke shuru ke 3 se 5 seconds ka hook aur pehli line kamzor hone ki wajah se log shuruat mein hi video chhod rahe hain. Viral videos se pata chalta hai ke jab tak hum koi hairan karne wala sawal, paradox ya visual shock direct pehli line mein nahi bolte, tab tak audience nahi rukti. Humein apne fixed length (20-25s news aur 30-35s big questions) ke andar hi rehkar apne hooks ko zyada sharp aur relatable banana hoga. Iske alawa, aakhri sign-off mein Tomorrowly ka zikr fresh words mein karna zaroori hai taaki engagement aur comments behter hon.",
+ "updated": "2026-12-28",
  "studied": [
   {
-   "title": "Tyre evolution #science #fun #shorts #entertainment",
-   "views": 12604346,
-   "id": "EFpEdaZh9yw"
+   "title": "गहरी नदी के १०० फुट बहते पानी के नीचे Train की सुरंग कैसे खोदते हैं? 😱 #shorts #shortsfeed",
+   "views": 21234992,
+   "id": "7oNknTd5HRE"
   },
   {
-   "title": "Underwater Bridge Pillar का ये Secret 99% लोग नहीं जानते! 😱🌉 #shorts #facts",
-   "views": 9792001,
-   "id": "sYOTAsA5PMU"
+   "title": "The Future of Military Technology! Aman Sharma",
+   "views": 17852920,
+   "id": "ltPk1fsbZFw"
   },
   {
-   "title": "NASA Again Did the IMPOSSIBLE! 1 Light Day in Space By Humans! Astronauts HAPPY! #shorts",
-   "views": 8734697,
-   "id": "nVRrtW7EsqY"
+   "title": "How Does a Helicopter Fly | 3D Eye",
+   "views": 17789921,
+   "id": "gPow_xzG8ZA"
   },
   {
-   "title": "-50°C ठंड में भी अलास्का की तेल की पाइपलाइन क्यों नहीं जमती ? 😱 #shorts #shortsfeed",
-   "views": 8566959,
-   "id": "fV_tl1ocx_s"
+   "title": "चाँद पर चलने वाली पहली Car कैसे बनी? | Lunar Rover",
+   "views": 16443370,
+   "id": "nVsRDGJ_K4w"
   },
   {
-   "title": "Magic of Pascal's Law #science #fun #shorts #entertainment",
-   "views": 7495042,
-   "id": "-uw0GwctWt0"
+   "title": "How Does a Boat Work? Built from a Plastic Drum 🚤",
+   "views": 15453849,
+   "id": "ZxNlAjqxEpg"
+  },
+  {
+   "title": "3 rare things the Moon does on December 24 #supermoon #fullmoon #astronomy #space #christmaseve",
+   "views": 14101363,
+   "id": "xVSavWmglXI"
+  },
+  {
+   "title": "सिर्फ़ २० टन का छोटा Anchor २ लाख टन के विशाल Ship को कैसे रोकता है? 😱 #shorts #shortsfeed",
+   "views": 13594451,
+   "id": "furIwpGYbOY"
+  },
+  {
+   "title": "This Rocket Launcher ACTUALLY Produces Smoke! 🚀💨😱 #Shorts #toys #gift #unboxing #food #doll #facts",
+   "views": 13556240,
+   "id": "TnK0eWE-0cE"
+  },
+  {
+   "title": "This New Cast Technology Looks Incredible! 🔥",
+   "views": 12006298,
+   "id": "xHkT7JwOiUY"
+  },
+  {
+   "title": "The Future of Encryption and Quantum Security",
+   "views": 10704518,
+   "id": "YINwt1Xv7vI"
   }
  ]
 }
