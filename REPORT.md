@@ -1,21 +1,20 @@
-# 📊 Tomorrowly - Haftawar Report (2026-12-21)
+# 📊 Tomorrowly - Haftawar Report (2026-12-28)
 
 ## Monetization ki taraf safar
 
-- **Subscribers:** 59 / 1,000 (6%)
-- **Watch hours (12 mahine):** 195.5 / 4,000 (5%)
+- **Subscribers:** 62 / 1,000 (6%)
+- **Watch hours (12 mahine):** 215.0 / 4,000 (5%)
 
 ## Is hafte ki videos
 
 | Video | Qisam | Views | Kitna dekha | Likes | Comments | Naye subs |
 |---|---|---|---|---|---|---|
-| How a 660-Ton Steel Ball Saves a Skyscraper #shorts | short | 559 | 53% | 12 | 1 | 2 |
-| How a Robot Submarine Found a Volcano in Earth's Deepest Tre | short | 379 | 63% | 3 | 0 | 0 |
-| Why a Suspected Planet Past Neptune Evades Detection #shorts | short | 564 | 70% | 11 | 0 | 0 |
-| How the Sun's Invisible Force Field Protects Our Entire Sola | short | 990 | 59% | 22 | 0 | 1 |
-| Why Jet Engines Don't Melt in 1,700°C Fire #shorts | short | 1,009 | 136% | 9 | 0 | 1 |
-| Why NASA Dumps 450,000 Gallons of Water During Launch #short | short | 1,127 | 62% | 20 | 0 | 1 |
-| How Figure 02 Robots Were Tested Assembling Car Parts #short | short | 43 | 70% | 1 | 0 | 0 |
+| Why Rockets Don't Burn Up During Launch #shorts | short | 540 | 56% | 5 | 0 | 0 |
+| How an AI Badminton Robot Crushed a World Champion 21-4 #sho | short | 455 | 58% | 5 | 0 | 0 |
+| How NASA's Curiosity Rover Survived 14 Years on Mars #shorts | short | 830 | 73% | 20 | 0 | 1 |
+| Why Metal Welds Itself in Space Without Heat #shorts | short | 1,171 | 57% | 21 | 0 | 2 |
+| How Ships Climb Mountains With Zero Water Pumps #shorts | short | 473 | 49% | 2 | 0 | 0 |
+| How Physicists See Atoms Without Touching Them With Light #s | short | 913 | 57% | 9 | 0 | 0 |
 
 ## ⭐ Sab se achhi videos
 
@@ -31,69 +30,58 @@
 
 ## ⚠️ Sab se kamzor videos (aur wajah)
 
-- **How a Quantum Computer Could Crack Bitcoin in 21 Seconds #shorts** - 12 views, 46% dekhi gayi
+- **How a Quantum Computer Could Crack Bitcoin in 21 Seconds #shorts** - 13 views, 46% dekhi gayi
+  - Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.
+- **How Icebreakers Crush 3-Meter Ice Without Getting Stuck** - 22 views, 13% dekhi gayi
   - Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.
 - **Did James Webb Spot the First Moons Outside Our Solar System?** - 22 views, 13% dekhi gayi
   - Log jaldi chhod gaye: hook ya shuru ka hissa kamzor tha.
-- **Why Don't Jet Engines Melt? The Engineering Secret** - 4 views, 28% dekhi gayi
 
 ## 🎬 Kaun sa andaaz chal raha hai (1.0 = average)
 
-- 1.05 - Shocking fact first
-- 1.04 - Future scenario
-- 0.97 - Before vs now
-- 0.95 - Myth vs fact
-- 0.94 - Countdown
-- 0.89 - 
-- 0.89 - What if
-- 0.80 - Explainer
+- 1.06 - Future scenario
+- 1.04 - Shocking fact first
+- 0.99 - Before vs now
+- 0.96 - Myth vs fact
+- 0.91 - What if
+- 0.90 - 
+- 0.88 - Countdown
+- 0.81 - Explainer
 
 ## 🛡️ Quality gate (monetization protocol)
 
 | Video | Apni graphics | Graphics par narration | Facts theek kiye | Sahi tasveerein | AI tasveerein |
 |---|---|---|---|---|---|
-| How a 660-Ton Steel Ball Saves a Skyscraper #short | 1 | 17% | 0 | 100% | 0% |
-| How a Robot Submarine Found a Volcano in Earth's D | 1 | 24% | 0 | 100% | 0% |
-| Why a Suspected Planet Past Neptune Evades Detecti | 1 | 20% | 5 | 100% | 0% |
-| How the Sun's Invisible Force Field Protects Our E | 1 | 17% | 1 | 100% | 0% |
-| Why Jet Engines Don't Melt in 1,700°C Fire #shorts | 1 | 18% | 1 | 100% | 17% |
-| Why NASA Dumps 450,000 Gallons of Water During Lau | 2 | 30% | 2 | 100% | 0% |
-| How Figure 02 Robots Were Tested Assembling Car Pa | 1 | 15% | 2 | 50% | 17% |
+| Why Rockets Don't Burn Up During Launch #shorts | 1 | 18% | 1 | 100% | 17% |
+| How an AI Badminton Robot Crushed a World Champion | 1 | 18% | 1 | 100% | 20% |
+| How NASA's Curiosity Rover Survived 14 Years on Ma | 2 | 33% | 0 | 100% | 17% |
+| Why Metal Welds Itself in Space Without Heat #shor | 1 | 13% | 4 | 100% | 0% |
+| How Ships Climb Mountains With Zero Water Pumps #s | 2 | 28% | 1 | 100% | 14% |
+| How Physicists See Atoms Without Touching Them Wit | 1 | 19% | 1 | 100% | 0% |
 
 ## 📰 Khabar vs ❓ Bara sawal (score 1.0 = average)
 
-- **long: big question** - 7 videos, score 0.90, average 135 views, 35% dekhi gayi
-- **long: deep dive** - 1 videos, score 1.14, average 255 views, 40% dekhi gayi
-- **long: news** - 2 videos, score 0.80, average 19 views, 35% dekhi gayi
-- **short: big question** - 12 videos, score 0.98, average 721 views, 78% dekhi gayi
-- **short: news** - 47 videos, score 0.97, average 798 views, 75% dekhi gayi
-- **short: teaser** - 8 videos, score 0.98, average 1,090 views, 69% dekhi gayi
+- **long: big question** - 8 videos, score 0.89, average 121 views, 32% dekhi gayi
+- **long: deep dive** - 1 videos, score 1.18, average 259 views, 40% dekhi gayi
+- **long: news** - 2 videos, score 0.83, average 19 views, 35% dekhi gayi
+- **short: big question** - 15 videos, score 0.96, average 723 views, 73% dekhi gayi
+- **short: news** - 51 videos, score 0.98, average 789 views, 74% dekhi gayi
+- **short: teaser** - 9 videos, score 1.01, average 1,098 views, 73% dekhi gayi
 - _4 hafte ke data ke baad jo qisam behtar ho, us ke din barha denge._
 
-## 🧠 Bot ne kya seekha (aagey isi hisaab se topics/andaaz chunega)
+## 🔎 Viral Shorts ka mutala (2026-12-21, 5 videos)
 
-- Space and aerospace topics significantly outperform other news categories, routinely driving 1,000+ views compared to under 300 views for niche AI or medical tech topics.
-- Shorts with strong curiosity-driven or counter-intuitive hooks (like 'Why Jet Engines Don't Melt' or 'Why Satellites Overheat') achieve exceptional average view percentages exceeding 130%.
-- Long-form videos consistently underperform in both views (under 30 views) and retention (often below 55%) compared to YouTube Shorts on this channel, indicating audience preference for short-form content.
-- Early drop-offs consistently occur between 4 to 7 seconds into Shorts when hooks or initial premise lines fail to grab attention quickly.
-- Call-to-action lines or promotional channel plugs near the very end of Shorts cause noticeable viewer drop-offs (e.g., 7.5% to 18% loss at the final outro line).
-- Zero comments across nearly all videos reveal that ending questions or engagement prompts are currently ineffective and need a complete redesign.
-
-## 🔎 Viral Shorts ka mutala (2026-12-15, 12 videos)
-
-Viral science videos ka sab se bara secret yeh hai ke wo boring news updates ki tarah shuru nahi hoteen, balkay kisi herat-angez paradox ya physical khatray se hook karti hain. Hamari videos 4 se 5 seconds par is liye drop ho rahi hain kyunki hum shuru mein hi 'China revealed' ya 'coronagraph' jaise dry alfaaz bol dete hain baghair stakes create kiye. Audience un numbers aur facts ko yaad rakhti hai jinhein soda can, pressure cooker ya stacked trucks jaisi aam misalon se feel karwaya jaye. Aainda script mein topic pehle 3 seconds mein wazeh karna hai, darmiyan mein problem-solution pacing maintain karni hai, aur Tomorrowly ke sign-off se pehle comments ke liye ek behtareen sawal zaroor daalna hai.
+Is mahine viral Shorts mein visual shock, 3D animations aur strong questions ka istemal sab se zyada kaam kar raha hai. Humari pichli videos mein 5 se 7 seconds ke beech log isliye chhod rahe hain kyunki wahan ya toh background information zyada thi ya hook kamzor tha. Humein shuruwat bilkul seedhi aur asardaar rakhni hogi taaki viewer pehle 3 seconds mein topic samajh jaye. Aakhri hissay mein comments barhane ke liye ek behtar aur alag sawal ya natural sign-off add karna zaroori hai. Visuals mein 3D animations aur fast cuts ko mazeed behtar banakar hum retention ko aur upar le ja sakte hain.
 
 **Script writer ke naye usool:**
 
-- Hook with a tangible physical paradox or catastrophic threat within the first 3 seconds; never open with a passive corporate or news announcement like '[Entity] just revealed'.
-- Ban technical terms and engineering jargon in the first 6 seconds; state the mystery in pure everyday sensory language before naming mechanisms like 'coronagraph' or 'aerodynamic refraction'.
-- Anchor every primary metric to an intuitive physical metaphor (e.g., pressure shown as stacked trucks, vacuum shown as a crumpled can) rather than raw metric figures alone.
-- Bust an intuitive viewer misconception before revealing the actual solution to build cognitive tension in the middle beat.
-- Structure 30-35 second question scripts into a rapid two-step loop: introduce the initial failure mode, then reveal the precise engineering workaround.
-- Lock voiceover pacing between 2.4 and 2.7 words per second (50-65 words for 20-25s news; 75-90 words for 30-35s big questions) to prevent listener fatigue.
-- Never introduce abstract physics without simultaneous on-screen visual proof, such as animated vector arrows, cutaways, or density particles.
-- Transition directly from the technical payoff into a provocative discussion question before the sign-off to convert views into comment engagement.
-- Integrate the Tomorrowly sign-off into the final conceptual punchline in under 4 seconds, avoiding formulaic promotional phrases that trigger swipe-away.
+- Name the core topic or present a shocking physical problem within the first 3 seconds to prevent early drop-off.
+- Avoid dense technical jargon, historical background, or slow exposition during the 5 to 7-second mark where viewer drop-off is highest.
+- Make abstract measurements and massive numbers feelable by translating them into everyday spatial or temporal scales like light travel time or human objects.
+- Structure the script in clear logical steps progressing from a foundational concept or problem to its mechanical solution.
+- Keep narration pacing between 2.5 and 3.2 words per second to ensure high information density without feeling rushed.
+- Conclude every Short with a fresh, natural sign-off mentioning Tomorrowly instead of repetitive catchphrases.
+- End with a thought-provoking question or an open statement that actively drives comment section engagement.
 
 ## ✅ Aap ke liye (5 minute)
 
