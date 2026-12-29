@@ -1,45 +1,4 @@
-[23:42:50] Channel: Tomorrowly (future, mode=facts)
-[23:42:50] Format today: big question
-[23:42:53] YouTube videos analysed: 60
-[23:42:58] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[23:42:59] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[23:43:24] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[23:43:25] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[23:43:50] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[23:43:50] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[23:43:53] Gemini OK (gemini-flash-lite-latest)
-[23:43:53] Trend topic: How Do Wind Turbines Survive Hurricanes Without Shattering | why: Similar engineering explainers like 'How Ships Climb an 85-Foot Mountain With Zero Pumps' and 'How Do Icebreakers Crush Meters-Thick Ice' consistently pull millions of views because they pit raw nature against clever mechanics. This question works instantly because viewers picture giant, fragile spinning blades facing destructive hurricane winds and assume disaster, making the engineering solution completely irresistible to stay and watch.
-[23:43:53] Short length for 'big question': 32 s
-[23:43:53] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[23:43:57] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[23:44:39] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[23:45:04] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[23:45:07] Gemini OK (gemini-flash-lite-latest)
-[23:45:07] Script too long (78 words, target ~69) - tightening
-[23:45:10] Gemini OK (gemini-flash-lite-latest)
-[23:45:10] Script length: 58 words
-[23:45:10] Uniqueness: 94% unique vs previous scripts
-[23:45:10] Script ready: How Wind Turbines Survive Hurricanes Without Shattering (6 scenes)
-[23:45:11] Gemini OK (gemini-flash-lite-latest)
-[23:45:11] Gate (script): {"graphics": 1, "own_share": 0.16, "fact_fixes": 0, "source_overlap": 0.0, "script_ok": true, "problems": []}
-[23:45:11] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
-[23:45:22] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[23:45:24] Captions aligned to the voice (59 words)
-[23:45:28] Captions aligned to the voice (59 words)
-[23:45:28] Graphics theme: footage
-[23:45:31] Own graphics: 1
-[23:45:34] Picture editor: 56/56 previews loaded
-[23:45:37] Gemini OK (gemini-flash-lite-latest)
-[23:45:40] Gemini OK (gemini-flash-lite-latest)
-[23:45:40] Footage check: kept 9 fitting clips, 0 scenes had nothing fitting
-[23:46:22] Footage ready for 6 scenes
-[23:46:26] Gate (visuals): fit 100%, concept 0%, fallback 0
-[23:46:29] Freesound CC0 sound 'thunder': Sammy's Best - Single Shot 6 (id 325667)
-[23:46:30] Freesound CC0 sound 'alarm': SFX HIGH PITCH ALARM LOOP 01.wav (id 125104)
-[23:46:31] Freesound CC0 sound 'electric motor': Electric Train Motor Idle - Loop (New Generation Rollingstock).wav (id 647663)
-[23:46:43] 13 clips rendered
-[23:46:43] Final render started
-[23:47:53] Freesound CC0 music: Inside a church in Belgium, gospel choir rehearsal in background (id 233872)
-[23:48:11] Video ready: 20261228_2346_future_short.mp4 (33.8s)
-[23:48:13] Upload 52%
-[23:48:13] Uploaded: https://youtu.be/mcXNuVWrEIQ
+[00:52:23] Channel: Tomorrowly (future, mode=facts)
+/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.datetime.utcnow()
+[00:52:23] Back-up run: today's short is already up (How Wind Turbines Survive Hurricanes Without Shattering #shorts) - nothing to do
