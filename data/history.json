@@ -5572,6 +5572,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-29 21:21",
+   "type": "short",
+   "title": "How NASA's Lunar Drone Could Fly With Almost No Air #shorts",
+   "topic": "How Can a Drone Fly on the Moon With Zero Air? - Busting the physics paradox of lunar flight: explaining how NASA JPL's new 'MoonFall' drones ditch aerodynamic rotor blades entirely to explore bottomless, ice-filled craters where wheeled rovers would slide and flip.",
+   "style": "Explainer: one big question, answered step by step with a surprise at the end",
+   "youtube_id": "89lcXKQiIbk",
+   "voice": "Charon",
+   "seconds": 25.6,
+   "scene_times": [
+    [
+     0.0,
+     "NASA is designing a lunar drone without rotor blades."
+    ],
+    [
+     4.6,
+     "Lunar vacuum means propellers generate zero lift."
+    ],
+    [
+     8.3,
+     "Instead, JPL’s MoonFall fires pulsed micro-thrusters."
+    ],
+    [
+     13.0,
+     "Weak gravity lets it hop icy craters."
+    ],
+    [
+     16.9,
+     "It is planned to hop across chasms and return to dock."
+    ],
+    [
+     20.9,
+     "Tomorrowly explores the bold machines heading into deep space."
+    ]
+   ],
+   "format": "news",
+   "why": "Space and NASA engineering videos consistently hit the channel's highest retention (over 100% AVP), while space/rover content is currently pulling millions of views across YouTube (such as NASA rover and mission Shorts garnering 1.2M to 2.7M views this week). Fresh JPL coverage published on December 23 gives us first-mover advantage on a counter-intuitive hook that competitors have not yet simplified for Shorts.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.14,
+    "fact_fixes": 4,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6654,6 +6705,17 @@
   "pixabay-v-3641",
   "pixabay-v-307864",
   "pixabay-v-47905",
-  "pixabay-v-388841"
+  "pixabay-v-388841",
+  "nasa-v-KSC-20231114-MH-FMX01-Astrobotic_Lunar_Lander_Meatball_Install-WON_M2409",
+  "pixabay-v-131500",
+  "pixabay-v-30960",
+  "pixabay-v-119278",
+  "pixabay-v-27363",
+  "pixabay-v-166239",
+  "nasa-v-ARC-20210920-AAV3366-VIPER-LandingSiteAnnouncement-YouTubeHD",
+  "pixabay-v-103691",
+  "pixabay-v-101792",
+  "nasa-v-jsc2026m000011_What_Can_Artemis_II_Astronauts'_Saliva_Tell_Us_260131",
+  "pixabay-v-145736"
  ]
 }
