@@ -5623,6 +5623,57 @@
     "concept_share": 0.0,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-30 20:50",
+   "type": "short",
+   "title": "How Flying Cars Survive Falling From 164 Feet #shorts",
+   "topic": "How Flying Cars Survive a Total Engine Failure - Airplanes can glide and helicopters can autorotate when engines die, but multi-rotor flying cars drop like bricks—revealing how engineers solved the deadly low-altitude 'coffin corner' by cutting all rotors at 164 feet and landing safely under four ballistic parachutes.",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "br7RkhlHKZs",
+   "voice": "Charon",
+   "seconds": 25.9,
+   "scene_times": [
+    [
+     0.0,
+     "Electric flying cars cannot glide when motors die."
+    ],
+    [
+     4.1,
+     "Without wings, multi-rotors simply drop like bricks."
+    ],
+    [
+     8.3,
+     "At fifty meters, that leaves barely three seconds."
+    ],
+    [
+     12.9,
+     "Engineers solved it with ballistic rockets."
+    ],
+    [
+     16.4,
+     "Four interconnected chutes blast open to land upright."
+    ],
+    [
+     20.7,
+     "If air taxis excite you, Tomorrowly tracks the real engineering."
+    ]
+   ],
+   "format": "news",
+   "why": "Videos explaining flying car mechanics and aerial crashes regularly pull 500K to 4.7M views on Shorts, tapping into viewers' biggest safety objection. This fresh Dec 29 test provides concrete engineering proof to answer the ultimate question: what happens when power cuts out mid-air?",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.13,
+    "fact_fixes": 1,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.17,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6716,6 +6767,9 @@
   "pixabay-v-103691",
   "pixabay-v-101792",
   "nasa-v-jsc2026m000011_What_Can_Artemis_II_Astronauts'_Saliva_Tell_Us_260131",
-  "pixabay-v-145736"
+  "pixabay-v-145736",
+  "pixabay-v-291422",
+  "pixabay-v-7243",
+  "pixabay-v-326633"
  ]
 }

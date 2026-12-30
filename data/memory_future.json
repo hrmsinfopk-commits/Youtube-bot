@@ -1,6 +1,5 @@
 {
  "openings": [
-  "Atlantic City's water plant just caught invisible plastic particles.",
   "The Artemis III moon rocket is finally standing together in one piece.",
   "Thousands of heavy metal satellites hang hundreds of kilometers above us in an infinite free-fall.",
   "A new weather modification project in Northwest Colorado aims to artificially fuel clouds for more snow.",
@@ -79,10 +78,10 @@
   "A heavy semi-truck weighs tens of tons, yet tornadoes lift them effortlessly.",
   "Maglev trains cruise at 375 miles per hour without touching the track.",
   "Winds over 100 miles per hour should snap giant rotating blades.",
-  "NASA is designing a lunar drone without rotor blades."
+  "NASA is designing a lunar drone without rotor blades.",
+  "Electric flying cars cannot glide when motors die."
  ],
  "endings": [
-  "Follow Tomorrowly for tomorrow's tech, today.",
   "Follow Tomorrowly for tomorrow's tech, today.",
   "Follow Tomorrowly for tomorrow's tech, today.",
   "Follow Tomorrowly for tomorrow's tech, today.",
@@ -161,10 +160,10 @@
   "If extreme weather physics fascinates you, Tomorrowly tracks how nature builds its most destructive forces.",
   "How do they stop safely without track brakes?",
   "Follow Tomorrowly for tomorrow's tech, today.",
-  "Tomorrowly explores the bold machines heading into deep space."
+  "Tomorrowly explores the bold machines heading into deep space.",
+  "If air taxis excite you, Tomorrowly tracks the real engineering."
  ],
  "scripts": [
-  "DARPA's new X-plane steers entirely without moving flaps. Instead of metal hinges, it uses sudden blasts of compressed air to push against the wind. That removes hundreds of fragile moving parts that add heavy weight. The catch is that bleeding air from the main jet engine robs power from the overall thrust. Follow Tomorrowly for tomorrow's tech, today.",
   "Voyager 1 is officially one light-day away. That means commands face a roughly forty-eight-hour round-trip delay. Its transmitter emits just twenty-two watts, like a refrigerator bulb. By Earth, the signal drops to a fraction of a microwatt. If distant robotic explorers amaze you, Tomorrowly has plenty more space discoveries like this.",
   "Cruising altitude temperatures at 35,000 feet regularly drop to minus 50 degrees Celsius or lower, so how do airplane wings stay ice-free? Every pilot knows that ice accumulation on an aircraft wing is a serious hazard that disrupts smooth airflow and can cause a sudden stall. So how do planes manage to stay ice-free in such brutal weather? The secret relies on a two-step defense system before takeoff and mid-flight. Before leaving the ground, maintenance crews spray heated mixtures of water and propylene glycol onto the aircraft surfaces to melt existing ice. To keep clean surfaces from freezing prior to departure, crews apply Type IV anti-icing fluid, which is a thicker liquid that clings to the wings during the ground roll. What happens when chemical sprays cannot be used once airborne, and how do planes keep from freezing at high altitudes? Once airborne, chemical sprays cannot be replenished, so commercial aircraft must switch to internal thermal anti-icing systems to prevent ice from forming. Where does all that heat come from at minus 50 degrees? The jet engines themselves provide a continuous supply of ultra-hot air directly from their compressor stages. This hot compressed air is piped through internal ducts along the leading edges of the wings to evaporate supercooled water droplets on contact. Engine cowlings feature their own dedicated bleed-air rings as well, preventing chunks of ice from damaging the spinning turbine blades inside. Windshield glass on commercial airliners uses a different trick for visibility, using transparent conductive metallic coatings embedded in the glass to heat up electrically. How do alternative aircraft handle anti-icing without heavy jet engines, and what are pneumatic boots? Some smaller aircraft rely on mechanical pneumatic boots instead of bleed air, using flexible rubber sleeves on the wing edges that inflate to crack off ice. Newer aircraft sometimes use electro-thermal systems with electric heating elements running underneath composite wing panels to melt ice rapidly. Bleeding hot air directly from the compressor stages steals power from the engines and burns extra fuel during long international flights. What is the actual energy cost? Diverting compressed air from the engines across long flights imposes a measurable energy penalty on commercial aircraft. Next time you look out your window at minus fifty degrees, you will know the hidden engineering keeping you safe. If aviation technology fascinates you, exploring how modern aircraft protect themselves is just the beginning of what Tomorrowly uncovers.",
   "The Parker Solar Probe touches the Sun while enduring temperatures exceeding one thousand three hundred degrees Celsius. That exterior heat would instantly melt steel. Yet, a carbon-composite shield blocks the blast. Behind that barrier, internal instruments stay near room temperature. It maps hidden magnetic patterns to help guard Earth's power grids from solar storms. If solar physics amazed you, Tomorrowly has plenty more space discoveries like this.",
@@ -223,10 +222,10 @@
   "A heavy semi-truck weighs tens of tons, yet tornadoes lift them effortlessly. Warm surface air rushes upward while cold downdrafts create a spinning column. Wind speeds skyrocket past three hundred miles per hour. This creates a pressure drop underneath acting like a giant vacuum cleaner. If extreme weather physics fascinates you, Tomorrowly tracks how nature builds its most destructive forces.",
   "Maglev trains cruise at 375 miles per hour without touching the track. Zero wheels touch the track, leaving air resistance as their only friction. Magnets cooled near absolute zero create fields ten times stronger. A moving magnetic wave pulls the train forward like a surfboard. Concrete walls prevent drifting, but total power loss demands emergency skids. How do they stop safely without track brakes?",
   "Winds over 100 miles per hour should snap giant rotating blades. Yet structures stretching 80 meters long weather Category 5 gales unharmed. Sensors trigger an emergency shutdown when wind speeds cross limits. Internal motors twist each blade parallel to the wind. Edge-first slicing gives air nothing to push, letting towers sway safely. Follow Tomorrowly for tomorrow's tech, today.",
-  "NASA is designing a lunar drone without rotor blades. Lunar vacuum means propellers generate zero lift. Instead, JPL’s MoonFall fires pulsed micro-thrusters. Weak gravity lets it hop icy craters. It is planned to hop across chasms and return to dock. Tomorrowly explores the bold machines heading into deep space."
+  "NASA is designing a lunar drone without rotor blades. Lunar vacuum means propellers generate zero lift. Instead, JPL’s MoonFall fires pulsed micro-thrusters. Weak gravity lets it hop icy craters. It is planned to hop across chasms and return to dock. Tomorrowly explores the bold machines heading into deep space.",
+  "Electric flying cars cannot glide when motors die. Without wings, multi-rotors simply drop like bricks. At fifty meters, that leaves barely three seconds. Engineers solved it with ballistic rockets. Four interconnected chutes blast open to land upright. If air taxis excite you, Tomorrowly tracks the real engineering."
  ],
  "recent_signatures": [
-  "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
@@ -245,10 +244,10 @@
   "WE DID THE MATH",
   "THE CATCH",
   "WE DID THE MATH",
-  "THE CATCH"
+  "THE CATCH",
+  "WE DID THE MATH"
  ],
  "recent_styles": [
-  "Future scenario: 'It's 2040...' - show how this changes everyday life",
   "Explainer: one big question, answered step by step with a surprise at the end",
   "Myth vs fact: what people assume vs what is actually true",
   "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
@@ -267,10 +266,10 @@
   "Explainer: one big question, answered step by step with a surprise at the end",
   "Future scenario: 'It's 2040...' - show how this changes everyday life",
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
-  "Explainer: one big question, answered step by step with a surprise at the end"
+  "Explainer: one big question, answered step by step with a surprise at the end",
+  "Myth vs fact: what people assume vs what is actually true"
  ],
  "recent_themes": [
-  "navy",
   "footage",
   "blueprint",
   "footage",
@@ -289,6 +288,7 @@
   "footage",
   "navy",
   "footage",
-  "navy"
+  "navy",
+  "footage"
  ]
 }
