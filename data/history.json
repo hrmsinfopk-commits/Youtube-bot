@@ -5674,6 +5674,61 @@
     "concept_share": 0.17,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-31 02:37",
+   "type": "short",
+   "title": "How Tower Cranes Build Themselves on Skyscrapers #shorts",
+   "topic": "How Do Cranes Get to the Top of Skyscrapers? - You need a crane to lift steel 1,000 feet into the air, but nothing on Earth is tall enough to put the crane up there in the first place.",
+   "style": "Countdown: 3-5 surprising facts about it, the most shocking one last",
+   "youtube_id": "TX2Lfw5KCs4",
+   "voice": "Charon",
+   "seconds": 32.3,
+   "scene_times": [
+    [
+     0.0,
+     "Skyscraper cranes are not lifted; they build themselves."
+    ],
+    [
+     4.6,
+     "A mobile crane only sets up the first hundred feet."
+    ],
+    [
+     7.7,
+     "Then, a hydraulic climbing cage grips the mast."
+    ],
+    [
+     12.6,
+     "It jacks the entire cab upward, opening an empty slot."
+    ],
+    [
+     16.6,
+     "The crane lifts its own steel segment right into that gap."
+    ],
+    [
+     21.4,
+     "Getting down is tricky: roof winches pack pieces into freight elevators."
+    ],
+    [
+     25.5,
+     "If bold engineering excites you, Tomorrowly tracks how giant machines work."
+    ]
+   ],
+   "format": "big question",
+   "why": "Massive engineering explainers about civil structures consistently draw tens of millions of views (e.g., bridge pillars underwater at 18.7M views and dam engineering at 34.9M views). Millions of city-dwellers worldwide look up at construction skylines daily and wonder how a massive multi-ton machine got onto the roof of an 80-story tower.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.14,
+    "fact_fixes": 0,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.14,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6770,6 +6825,10 @@
   "pixabay-v-145736",
   "pixabay-v-291422",
   "pixabay-v-7243",
-  "pixabay-v-326633"
+  "pixabay-v-326633",
+  "pixabay-v-123149",
+  "pixabay-v-9343",
+  "pixabay-v-3735",
+  "pixabay-v-214888"
  ]
 }

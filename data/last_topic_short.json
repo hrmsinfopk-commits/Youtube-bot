@@ -1,93 +1,83 @@
 {
- "topic": "How Flying Cars Survive a Total Engine Failure",
- "angle": "Airplanes can glide and helicopters can autorotate when engines die, but multi-rotor flying cars drop like bricks—revealing how engineers solved the deadly low-altitude 'coffin corner' by cutting all rotors at 164 feet and landing safely under four ballistic parachutes.",
- "why": "Videos explaining flying car mechanics and aerial crashes regularly pull 500K to 4.7M views on Shorts, tapping into viewers' biggest safety objection. This fresh Dec 29 test provides concrete engineering proof to answer the ultimate question: what happens when power cuts out mid-air?",
+ "topic": "How Do Cranes Get to the Top of Skyscrapers?",
+ "angle": "You need a crane to lift steel 1,000 feet into the air, but nothing on Earth is tall enough to put the crane up there in the first place.",
+ "why": "Massive engineering explainers about civil structures consistently draw tens of millions of views (e.g., bridge pillars underwater at 18.7M views and dam engineering at 34.9M views). Millions of city-dwellers worldwide look up at construction skylines daily and wonder how a massive multi-ton machine got onto the roof of an 80-story tower.",
  "keywords": [
-  "flying car",
-  "flying car crash test",
-  "eVTOL technology",
-  "flying car parachute",
-  "how flying cars work",
-  "ballistic parachute",
-  "emergency landing system",
-  "future transport",
-  "drone car test",
-  "urban air mobility",
-  "tesla flying car",
-  "new technology 2027"
+  "how do cranes get on top of skyscrapers",
+  "how tower cranes work",
+  "self climbing crane explained",
+  "how do cranes build themselves",
+  "tower crane jacking mechanism",
+  "how do cranes get down from buildings",
+  "skyscraper construction engineering",
+  "climbing frame tower crane",
+  "how do cranes get so tall",
+  "tower crane disassembly elevator",
+  "internal climbing crane",
+  "civil engineering mega structures"
  ],
  "facts": [
-  "A Chinese electric flying car (eVTOL) recently completed an extreme safety test where all propulsion rotors were deliberately shut off at 164 feet (50 meters) above the ground.",
-  "Despite losing 100% of its rotor thrust mid-air, the vehicle deployed four emergency parachutes and touched down upright without rolling over.",
-  "The 100-to-200-foot altitude range is notoriously known in aviation as the 'dead zone' or 'coffin corner' for parachute systems.",
-  "Traditional skydiving and aircraft parachutes rely on dynamic air pressure and take several seconds or hundreds of feet to catch air and fully inflate.",
-  "Unlike airplanes, multi-rotor flying cars have no large wings to glide to safety if electric motors or batteries fail.",
-  "Unlike traditional helicopters, flying cars use fixed-pitch multi-rotors that cannot easily autorotate to cushion a dead-stick descent.",
-  "To survive a low-altitude stall, engineers use pyrotechnic or compressed-gas ballistic rockets that blast the parachutes outward in milliseconds.",
-  "Using four interconnected parachute canopies instead of a single giant chute allows each canopy to open faster with less air volume.",
-  "Multiple canopy lines are balanced to keep the vehicle completely horizontal so it lands flat on its reinforced suspension rather than tilting.",
-  "Flying car landing gear and passenger seats are built with crumple zones and kinetic shock absorbers designed to absorb the final impact velocity.",
-  "Aviation regulators worldwide require eVTOL manufacturers to demonstrate failsafe recovery before certifying passenger air taxis for commercial flight."
+  "A standard tower crane does not get lifted to the top of a completed skyscraper by an even bigger machine; it literally builds itself upward step by step.",
+  "The crane begins bolted into a massive reinforced concrete foundation poured at the building base, often weighing over 150 to 200 metric tons to prevent tipping.",
+  "A standard mobile crane on wheels assembles the first 100 to 180 feet (30 to 55 meters) of the tower mast, including the operator cab, turntable, and horizontal boom (jib).",
+  "Once the building rises higher than the mobile crane can reach, a special steel collar called a 'climbing frame' or 'jacking section' takes over.",
+  "This climbing cage wraps around the crane's mast directly underneath the rotating cab and contains powerful hydraulic rams.",
+  "Workers unbolt the slewing unit (the crane's top half) from the mast section beneath it.",
+  "The hydraulic ram pushes down against the mast below, hoisting the entire multi-ton top section of the crane upward by exactly one segment height (typically 10 to 20 feet / 3 to 6 meters).",
+  "This creates an open, empty structural gap inside the climbing cage directly below the cab.",
+  "The crane then uses its own hook or a small auxiliary boom to lift a brand-new prefabricated steel mast segment from the ground or deck.",
+  "The new steel section is slid horizontally into the open gap on guide rails.",
+  "Workers lock the new segment into the mast structure using massive, high-tensile steel pins and bolts, securing it permanently.",
+  "The hydraulic ram retracts, pulls the climbing frame up to the newly installed segment, and the crane can repeat the climb indefinitely.",
+  "To survive hurricane-force winds at high altitudes, external climbing cranes are anchored to the skyscraper's concrete floors with heavy steel collar ties roughly every 100 to 150 feet.",
+  "For ultra-tall skyscrapers, contractors often use 'internal climbing cranes' stationed inside the central elevator shaft, which jack their entire base upward floor by floor as the building rises.",
+  "To come down once construction ends, the crane either reverses the jacking process piece by piece, or workers assemble a smaller 'derrick' crane on the roof to take the big crane apart.",
+  "Smaller winches then dismantle the derrick, and the final structural pieces are small enough to be lowered down inside the building's permanent freight elevator.",
+  "According to a report by Newsweek, new skyscrapers are projected to be constructed in the United States by 2027."
  ],
  "long_format": null,
- "format": "news",
- "sources": [
-  {
-   "title": "Chinese flying car shuts off rotors at 164 feet, lands upright under four parachutes",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHhnUTdyQmNGVE43MVJsODNQSnFTRl9YREU3YXQyb3M4a3Ytb3hsNGYwRmh0N2hIYkdFOTZuaDY1NmVBb1pCWUUxM1h2MXJtejAzTml5amhGVlo3anZ1cE11UENzVjNyLVdRX01jM3dUYzBhU2lCN3BCcUl3cVdfaWExYw?oc=5"
-  },
-  {
-   "title": "Is Tesla’s Flying Car Safe? Musk Says It’s “Not Necessarily a Safety-Optimized Car",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTOFZOYTZ2M2VIT1NBZFBWWXdZUUNxSExFd2ROaDVUOUVZQmt0MDIyNmh4RHJ0dUE3bWNRUFp6WkpXMVpBcWNiajdzdXpxUFF2bjZrZW1uTldaWVlvOVdzTTdfQ0NReGhiNzlNMTFIOW95VlpiTmc?oc=5"
-  },
-  {
-   "title": "Are flying cars ready to take off?",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XcE56VE16SFJiREZPWWlqZXlCU0V0SGEzdk1hV2czVTBELW5iY2FTVzgzVmlSTkg2bWl6aDk1UHdyZlJ6NGpfNDJqdFZtWW5ZU0lRNFRlQzctOEx1TVFYaEliZ1VKaGRlVU9IbmxnYXlEZw?oc=5"
-  }
- ],
+ "format": "big question",
+ "sources": [],
  "youtube_top": [
   {
-   "title": "2027 Will Be Brutal. You Need To Be Ready!",
-   "views": 26298132
+   "title": "My daughter used to watch me workout, now she can workout with me..❤️😭✊",
+   "views": 476462991
   },
   {
-   "title": "I tried buying a PS5 PRO and GTA6 🥺❤️",
-   "views": 23507284
+   "title": "Dave - Raindance (ft. Tems)",
+   "views": 351330793
   },
   {
-   "title": "Rubik’s Cube Solved by Robot 🤖 #cube #rubikscube #puzzle #ytshorts #new #amazing #cubing #new",
-   "views": 14309838
+   "title": "This is What Happens When A Hockey Season Ends 🤯",
+   "views": 176908650
   },
   {
-   "title": "Turning off your Playstation 💀",
-   "views": 12573735
+   "title": "Ariana Grande - hate that i made you love me (official music video)",
+   "views": 134248430
   },
   {
-   "title": "PS5 Dust Holes: Original vs Slim",
-   "views": 10942796
+   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
+   "views": 134192095
   },
   {
-   "title": "Robot mainan Dino pintar‼️RachelsReality-00",
-   "views": 10306601
+   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
+   "views": 120525385
   },
   {
-   "title": "THIS GUY TOOK WATER COOLING WAY TOO LITERALLY 💀 #gaming #pc #technology",
-   "views": 10105069
+   "title": "Olivia Rodrigo - the cure (Official Music Video)",
+   "views": 83033279
   },
   {
-   "title": "DONT Do this to your new PC..",
-   "views": 9707066
+   "title": "What Happened When We Flipped Our Kids",
+   "views": 81684461
   },
   {
-   "title": "How to Build a Transparent Screen Into Your PC Case",
-   "views": 7196446
+   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
+   "views": 80400734
   },
   {
-   "title": "Turn Paper Towel Rolls Into a Robot Hand 🤯",
-   "views": 7074534
+   "title": "How Electrical Outlets Work 🤔",
+   "views": 79457979
   }
  ]
 }
