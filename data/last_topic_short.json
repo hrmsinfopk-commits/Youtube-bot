@@ -1,39 +1,36 @@
 {
- "topic": "How Do Cranes Get to the Top of Skyscrapers?",
- "angle": "You need a crane to lift steel 1,000 feet into the air, but nothing on Earth is tall enough to put the crane up there in the first place.",
- "why": "Massive engineering explainers about civil structures consistently draw tens of millions of views (e.g., bridge pillars underwater at 18.7M views and dam engineering at 34.9M views). Millions of city-dwellers worldwide look up at construction skylines daily and wonder how a massive multi-ton machine got onto the roof of an 80-story tower.",
+ "topic": "Why Don't Airplanes Explode When Struck by Lightning?",
+ "angle": "A 30,000-degree bolt of raw electricity strikes an airborne metal tube filled with explosive fuel, yet passes through harmlessly without shocking anyone inside.",
+ "why": "Aviation explainers about hidden dangers consistently pull tens of millions of views (e.g., 'What Happens If Mercury Touches Airplane Metal' with 33M views), and almost every traveler has wondered why a direct lightning strike doesn't ignite 40,000 gallons of jet fuel.",
  "keywords": [
-  "how do cranes get on top of skyscrapers",
-  "how tower cranes work",
-  "self climbing crane explained",
-  "how do cranes build themselves",
-  "tower crane jacking mechanism",
-  "how do cranes get down from buildings",
-  "skyscraper construction engineering",
-  "climbing frame tower crane",
-  "how do cranes get so tall",
-  "tower crane disassembly elevator",
-  "internal climbing crane",
-  "civil engineering mega structures"
+  "why planes survive lightning",
+  "what happens when lightning hits a plane",
+  "airplane lightning strike engineering",
+  "how do planes not explode in lightning",
+  "faraday cage airplane",
+  "do planes get struck by lightning",
+  "airplane static wicks explained",
+  "lightning strike fuel tank protection",
+  "aviation lightning protection system",
+  "carbon fiber plane lightning strike",
+  "airplane physics explained"
  ],
  "facts": [
-  "A standard tower crane does not get lifted to the top of a completed skyscraper by an even bigger machine; it literally builds itself upward step by step.",
-  "The crane begins bolted into a massive reinforced concrete foundation poured at the building base, often weighing over 150 to 200 metric tons to prevent tipping.",
-  "A standard mobile crane on wheels assembles the first 100 to 180 feet (30 to 55 meters) of the tower mast, including the operator cab, turntable, and horizontal boom (jib).",
-  "Once the building rises higher than the mobile crane can reach, a special steel collar called a 'climbing frame' or 'jacking section' takes over.",
-  "This climbing cage wraps around the crane's mast directly underneath the rotating cab and contains powerful hydraulic rams.",
-  "Workers unbolt the slewing unit (the crane's top half) from the mast section beneath it.",
-  "The hydraulic ram pushes down against the mast below, hoisting the entire multi-ton top section of the crane upward by exactly one segment height (typically 10 to 20 feet / 3 to 6 meters).",
-  "This creates an open, empty structural gap inside the climbing cage directly below the cab.",
-  "The crane then uses its own hook or a small auxiliary boom to lift a brand-new prefabricated steel mast segment from the ground or deck.",
-  "The new steel section is slid horizontally into the open gap on guide rails.",
-  "Workers lock the new segment into the mast structure using massive, high-tensile steel pins and bolts, securing it permanently.",
-  "The hydraulic ram retracts, pulls the climbing frame up to the newly installed segment, and the crane can repeat the climb indefinitely.",
-  "To survive hurricane-force winds at high altitudes, external climbing cranes are anchored to the skyscraper's concrete floors with heavy steel collar ties roughly every 100 to 150 feet.",
-  "For ultra-tall skyscrapers, contractors often use 'internal climbing cranes' stationed inside the central elevator shaft, which jack their entire base upward floor by floor as the building rises.",
-  "To come down once construction ends, the crane either reverses the jacking process piece by piece, or workers assemble a smaller 'derrick' crane on the roof to take the big crane apart.",
-  "Smaller winches then dismantle the derrick, and the final structural pieces are small enough to be lowered down inside the building's permanent freight elevator.",
-  "According to a report by Newsweek, new skyscrapers are projected to be constructed in the United States by 2027."
+  "Every commercial passenger airplane is struck by lightning roughly once to twice per year on average.",
+  "A typical cloud-to-ground lightning bolt delivers around 30,000 amps of current, and powerful strikes can exceed 200,000 amps.",
+  "The core temperature of a lightning channel can reach up to 30,000 Kelvin (over 53,000°F), which is roughly five times hotter than the surface of the Sun.",
+  "Airplanes do not explode because their outer hull functions as an electrical shield known as a Faraday cage.",
+  "In traditional aluminum airplanes, electrical current naturally travels along the exterior metal skin rather than entering the passenger cabin or cockpit.",
+  "Modern airliners like the Boeing 787 and Airbus A350 are made primarily of carbon-fiber composites, which are poor electrical conductors compared to aluminum.",
+  "To protect composite planes, engineers embed an ultra-thin layer of conductive copper or bronze mesh directly inside the carbon-fiber skin during manufacturing.",
+  "When lightning hits, it almost always attaches to an extremity like the nose radome or wingtip, flows across the outer skin, and exits through another extremity like the tail or wing trailing edge.",
+  "A lightning strike remains attached to an aircraft for only about one to two milliseconds as the plane flies through the ionized channel.",
+  "The metal skin covering airplane fuel tanks is engineered with strict minimum thickness requirements to ensure lightning cannot burn a hole into the fuel vapor space.",
+  "Fasteners and rivets inside and around fuel tanks are sealed with thick dielectric coatings to prevent electrical sparking or arcing on the inside of the tank.",
+  "Critical flight computers and wire bundles are shielded with heavy metallic conduit and equipped with transient surge suppressors to block power surges.",
+  "Small needle-like rods protruding from the trailing edges of wings, called static discharge wicks, continually bleed accumulated electrical charge back into the surrounding air.",
+  "Passengers inside typically experience nothing more than a bright flash of light and a loud boom, often unaware the aircraft was struck.",
+  "After a confirmed strike, airplanes undergo mandatory ground inspections to check the entry and exit points for minor surface pitting or scorch marks before flying again."
  ],
  "long_format": null,
  "format": "big question",
@@ -41,43 +38,43 @@
  "youtube_top": [
   {
    "title": "My daughter used to watch me workout, now she can workout with me..❤️😭✊",
-   "views": 476462991
+   "views": 477562018
   },
   {
    "title": "Dave - Raindance (ft. Tems)",
-   "views": 351330793
+   "views": 352011823
   },
   {
    "title": "This is What Happens When A Hockey Season Ends 🤯",
-   "views": 176908650
+   "views": 176955753
   },
   {
    "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 134248430
+   "views": 134624636
   },
   {
    "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 134192095
+   "views": 134326835
   },
   {
    "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 120525385
+   "views": 120709018
   },
   {
    "title": "Olivia Rodrigo - the cure (Official Music Video)",
-   "views": 83033279
+   "views": 83462610
   },
   {
    "title": "What Happened When We Flipped Our Kids",
-   "views": 81684461
+   "views": 82102014
   },
   {
    "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 80400734
+   "views": 80498105
   },
   {
    "title": "How Electrical Outlets Work 🤔",
-   "views": 79457979
+   "views": 79461108
   }
  ]
 }

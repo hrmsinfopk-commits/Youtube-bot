@@ -1,59 +1,40 @@
-[02:07:12] Channel: Tomorrowly (future, mode=facts)
-[02:07:12] Format today: big question
-[02:07:15] YouTube videos analysed: 60
-[02:10:07] Gemini OK (gemini-3.8-flash)
-[02:10:07] Topic 'Why Airplane Tires Don't Explode on Landing' repeats recent video 'How Do Maglev Trains Float Without Touching the Tracks? - Trains trave' - choosing again
-[02:12:57] Gemini OK (gemini-3.8-flash)
-[02:14:39] Gemini OK (gemini-3.8-flash)
-[02:14:39] Trend topic: How Do Cranes Get to the Top of Skyscrapers? | why: Massive engineering explainers about civil structures consistently draw tens of millions of views (e.g., bridge pillars underwater at 18.7M views and dam engineering at 34.9M views). Millions of city-dwellers worldwide look up at construction skylines daily and wonder how a massive multi-ton machine got onto the roof of an 80-story tower.
-[02:14:39] Short length for 'big question': 32 s
-[02:17:39] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[02:20:40] Gemini error (gemini-flash-latest): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[02:21:21] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:21:23] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[02:24:48] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[02:26:17] Gemini OK (gemini-flash-latest)
-[02:26:17] Script length: 69 words
-[02:26:17] Uniqueness: 100% unique vs previous scripts
-[02:26:17] Script ready: How Tower Cranes Build Themselves on Skyscrapers (7 scenes)
-[02:26:17] Chapters: The paradox | Base assembly | The climbing collar | Jacking the cab | Inserting segments | Coming down | Conclusion
-[02:27:05] Gemini OK (gemini-3.8-flash)
-[02:27:05] Gate (script): {"graphics": 1, "own_share": 0.14, "fact_fixes": 0, "source_overlap": 0.0, "script_ok": true, "problems": []}
-[02:27:05] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
-[02:27:18] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
-[02:27:20] Captions aligned to the voice (69 words)
-[02:27:24] Captions aligned to the voice (69 words)
-[02:27:24] Graphics theme: navy
-[02:27:27] Own graphics: 1
-[02:27:34] Picture editor: 64/65 previews loaded
-[02:29:35] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:29:41] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
-[02:30:13] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:30:13] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[02:30:57] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
-[02:30:57] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[02:31:03] Gemini OK (gemini-flash-lite-latest)
-[02:31:04] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[02:31:04] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For m
-[02:31:29] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[02:34:54] Gemini error (gemini-3.8-flash): HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=180)
-[02:34:56] Gemini OK (gemini-flash-lite-latest)
-[02:34:56] Footage check: kept 4 fitting clips, 2 scenes had nothing fitting
-[02:34:57] Second footage search for 2 scenes
-[02:34:58] Picture editor: 19/19 previews loaded
-[02:34:58] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 429 {   "error": {     "code": 429,     "message": "You exceeded your current quota, please check your plan and billing details. For more
-[02:35:32] Gemini OK (gemini-flash-lite-latest)
-[02:35:32] Footage check: kept 1 fitting clips, 1 scenes had nothing fitting
-[02:35:32] Download failed: 403 Client Error: Forbidden for url: https://live.staticflickr.com/55/125498626_57a747c242_b.jpg
-[02:35:54] Scene 0: no footage of its own - using scene 1's footage
-[02:35:54] Footage ready for 7 scenes
-[02:35:54] Gate (visuals): fit 100%, concept 14%, fallback 0
-[02:35:56] Freesound CC0 sound 'whoosh': Ukulele Whoosh 3.wav (id 391449)
-[02:35:57] Freesound CC0 sound 'electric motor': Drill bit falling 03.wav (id 418488)
-[02:36:07] 13 clips rendered
-[02:36:07] Final render started
-[02:37:09] Freesound CC0 music: Dark Moody Rhythmic Orchestral Ambient Music (Obsidian) (id 789404)
-[02:37:25] Video ready: 20261231_0235_future_short.mp4 (32.3s)
-[02:37:27] Upload 48%
-[02:37:27] Upload 97%
-[02:37:27] Uploaded: https://youtu.be/TX2Lfw5KCs4
+[20:50:09] Channel: Tomorrowly (future, mode=facts)
+[20:50:09] Format today: big question
+[20:50:12] YouTube videos analysed: 61
+[20:50:16] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[20:50:20] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[20:52:36] Gemini OK (gemini-3.8-flash)
+[20:52:36] Trend topic: Why Don't Airplanes Explode When Struck by Lightning? | why: Aviation explainers about hidden dangers consistently pull tens of millions of views (e.g., 'What Happens If Mercury Touches Airplane Metal' with 33M views), and almost every traveler has wondered why a direct lightning strike doesn't ignite 40,000 gallons of jet fuel.
+[20:52:36] Short length for 'big question': 32 s
+[20:53:02] Gemini OK (gemini-3.8-flash)
+[20:53:02] Script length: 68 words
+[20:53:02] Uniqueness: 97% unique vs previous scripts
+[20:53:02] Script ready: Why Planes Never Explode When Struck by Lightning (6 scenes)
+[20:53:02] Chapters: The Strike | The Paradox | Faraday Shield | Discharge | Fuel Safety | Tomorrowly
+[20:53:25] Gemini OK (gemini-3.8-flash)
+[20:53:25] Gate title fix: 'Never' is an absolute word, but planes have historically been brought down by lightning strikes. | Why Planes Never Explode When Struck by Lightning -> Why Planes Almost Never Explode When Struck by Lightning
+[20:53:25] Gate fact fix [1]: Contains the absolute word 'never', but lightning strikes have historically triggered fuel tank expl
+[20:53:25] Gate (script): {"graphics": 1, "own_share": 0.21, "fact_fixes": 2, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[20:53:25] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[20:53:37] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[20:53:39] Captions aligned to the voice (69 words)
+[20:53:43] Captions aligned to the voice (69 words)
+[20:53:43] Graphics theme: footage
+[20:53:46] Own graphics: 1
+[20:53:48] Picture editor: 41/41 previews loaded
+[20:54:51] Gemini OK (gemini-3.8-flash)
+[20:55:03] Gemini OK (gemini-3.8-flash)
+[20:55:03] Footage check: kept 7 fitting clips, 1 scenes had nothing fitting
+[20:55:03] Second footage search for 1 scenes
+[20:55:03] Picture editor: 12/12 previews loaded
+[20:55:12] Gemini OK (gemini-3.8-flash)
+[20:55:12] Footage check: kept 0 fitting clips, 1 scenes had nothing fitting
+[20:55:37] Footage ready for 6 scenes
+[20:55:41] Gate (visuals): fit 100%, concept 17%, fallback 0
+[20:55:43] Freesound CC0 sound 'thunder': Sammy's Best - Single Shot 6 (id 325667)
+[20:55:51] 13 clips rendered
+[20:55:51] Final render started
+[20:56:45] Freesound CC0 music: Soulja Unit - The Reminder (Original) (2012) (id 792872)
+[20:57:03] Video ready: 20261231_2055_future_short.mp4 (31.5s)
+[20:57:04] Upload 63%
+[20:57:05] Uploaded: https://youtu.be/fjya1YcgbCw

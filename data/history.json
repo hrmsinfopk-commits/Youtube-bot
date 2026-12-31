@@ -5729,6 +5729,57 @@
     "concept_share": 0.14,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2026-12-31 20:57",
+   "type": "short",
+   "title": "Why Planes Almost Never Explode When Struck by Lightning #shorts",
+   "topic": "Why Don't Airplanes Explode When Struck by Lightning? - A 30,000-degree bolt of raw electricity strikes an airborne metal tube filled with explosive fuel, yet passes through harmlessly without shocking anyone inside.",
+   "style": "Myth vs fact: what people assume vs what is actually true",
+   "youtube_id": "fjya1YcgbCw",
+   "voice": "Charon",
+   "seconds": 31.5,
+   "scene_times": [
+    [
+     0.0,
+     "Lightning five times hotter than the Sun regularly hits airplanes."
+    ],
+    [
+     4.9,
+     "Yet a tube packed with explosive jet fuel almost never detonates."
+    ],
+    [
+     11.0,
+     "The plane acts as a Faraday cage, guiding thirty thousand amps around the skin."
+    ],
+    [
+     16.2,
+     "It enters the nose and exits the tail in two milliseconds."
+    ],
+    [
+     20.1,
+     "Thick metal and insulated seals stop any spark inside fuel tanks."
+    ],
+    [
+     23.9,
+     "If aviation engineering surprises you, Tomorrowly tracks how machines tame extreme forces."
+    ]
+   ],
+   "format": "big question",
+   "why": "Aviation explainers about hidden dangers consistently pull tens of millions of views (e.g., 'What Happens If Mercury Touches Airplane Metal' with 33M views), and almost every traveler has wondered why a direct lightning strike doesn't ignite 40,000 gallons of jet fuel.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.21,
+    "fact_fixes": 2,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.17,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6829,6 +6880,13 @@
   "pixabay-v-123149",
   "pixabay-v-9343",
   "pixabay-v-3735",
-  "pixabay-v-214888"
+  "pixabay-v-214888",
+  "pixabay-v-3127",
+  "pixabay-v-283428",
+  "pixabay-v-32945",
+  "pixabay-v-6522",
+  "pixabay-v-6522",
+  "pixabay-v-32945",
+  "pixabay-v-283"
  ]
 }
