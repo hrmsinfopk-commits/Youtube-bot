@@ -1,6 +1,5 @@
 {
  "openings": [
-  "A new weather modification project in Northwest Colorado aims to artificially fuel clouds for more snow.",
   "The US Army just tested combat robots that hunt targets completely on their own.",
   "A fifty-ton train travels at six hundred kilometers per hour while hovering completely in mid-air with zero physical friction.",
   "Maglev trains do not float on simple magnets.",
@@ -79,10 +78,10 @@
   "NASA is designing a lunar drone without rotor blades.",
   "Electric flying cars cannot glide when motors die.",
   "Skyscraper cranes are not lifted; they build themselves.",
-  "Lightning five times hotter than the Sun regularly hits airplanes."
+  "Lightning five times hotter than the Sun regularly hits airplanes.",
+  "Mars rockets could use astronaut urine to return home."
  ],
  "endings": [
-  "Follow Tomorrowly for tomorrow's tech, today.",
   "Follow Tomorrowly for tomorrow's tech, today.",
   "Follow Tomorrowly for tomorrow's tech, today.",
   "The full breakdown is on our channel.",
@@ -161,10 +160,10 @@
   "Tomorrowly explores the bold machines heading into deep space.",
   "If air taxis excite you, Tomorrowly tracks the real engineering.",
   "If bold engineering excites you, Tomorrowly tracks how giant machines work.",
-  "If aviation engineering surprises you, Tomorrowly tracks how machines tame extreme forces."
+  "If aviation engineering surprises you, Tomorrowly tracks how machines tame extreme forces.",
+  "Tomorrowly tracks real engineering reaching deep space."
  ],
  "scripts": [
-  "The Parker Solar Probe touches the Sun while enduring temperatures exceeding one thousand three hundred degrees Celsius. That exterior heat would instantly melt steel. Yet, a carbon-composite shield blocks the blast. Behind that barrier, internal instruments stay near room temperature. It maps hidden magnetic patterns to help guard Earth's power grids from solar storms. If solar physics amazed you, Tomorrowly has plenty more space discoveries like this.",
   "Airport de-icing fluid almost never protects airplanes mid-flight. Most travelers assume bright green fluid shields wings all journey. Truth is, that protective layer shears off during takeoff. Cruising at minus fifty degrees, wings rely on internal heating systems instead. Instead, engines pump scorching bleed air inside the wings. The heat evaporates freezing water droplets on contact. So what happens if engine heat fails?",
   "The massive Starship Super Heavy booster has no landing legs. Instead, two giant steel arms on the launch tower grab it out of the sky. As the towering booster plunges downward, hot grid fins steer it between the metal chopsticks. That's like catching a falling telephone pole with a pair of kitchen tongs in a hurricane. By dropping the heavy landing hardware, the rocket saves tons of weight for carrying cargo to Mars. If critical guidance systems fail, the multi-million dollar vehicle could crash straight into the ground. If mid-air rocket catches amaze you, Tomorrowly has plenty more like it.",
   "Pancreatic cancer is notoriously difficult to treat. Now, the European Union approved a brand-new approach. Researchers call this a major breakthrough. The therapy extends survival where older options fail. Follow Tomorrowly for tomorrow's tech, today.",
@@ -223,10 +222,10 @@
   "NASA is designing a lunar drone without rotor blades. Lunar vacuum means propellers generate zero lift. Instead, JPL’s MoonFall fires pulsed micro-thrusters. Weak gravity lets it hop icy craters. It is planned to hop across chasms and return to dock. Tomorrowly explores the bold machines heading into deep space.",
   "Electric flying cars cannot glide when motors die. Without wings, multi-rotors simply drop like bricks. At fifty meters, that leaves barely three seconds. Engineers solved it with ballistic rockets. Four interconnected chutes blast open to land upright. If air taxis excite you, Tomorrowly tracks the real engineering.",
   "Skyscraper cranes are not lifted; they build themselves. A mobile crane only sets up the first hundred feet. Then, a hydraulic climbing cage grips the mast. It jacks the entire cab upward, opening an empty slot. The crane lifts its own steel segment right into that gap. Getting down is tricky: roof winches pack pieces into freight elevators. If bold engineering excites you, Tomorrowly tracks how giant machines work.",
-  "Lightning five times hotter than the Sun regularly hits airplanes. Yet a tube packed with explosive jet fuel almost never detonates. The plane acts as a Faraday cage, guiding thirty thousand amps around the skin. It enters the nose and exits the tail in two milliseconds. Thick metal and insulated seals stop any spark inside fuel tanks. If aviation engineering surprises you, Tomorrowly tracks how machines tame extreme forces."
+  "Lightning five times hotter than the Sun regularly hits airplanes. Yet a tube packed with explosive jet fuel almost never detonates. The plane acts as a Faraday cage, guiding thirty thousand amps around the skin. It enters the nose and exits the tail in two milliseconds. Thick metal and insulated seals stop any spark inside fuel tanks. If aviation engineering surprises you, Tomorrowly tracks how machines tame extreme forces.",
+  "Mars rockets could use astronaut urine to return home. Leaving Mars takes thirty tons of propellant. ESA splits wastewater, reacting hydrogen with Martian air... ...to brew methane fuel autonomously. Yet this automated chemistry must be exceptionally reliable. Tomorrowly tracks real engineering reaching deep space."
  ],
  "recent_signatures": [
-  "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
   "ALL",
@@ -245,10 +244,10 @@
   "THE CATCH",
   "WE DID THE MATH",
   "THE CATCH",
-  "WE DID THE MATH"
+  "WE DID THE MATH",
+  "THE CATCH"
  ],
  "recent_styles": [
-  "What if: put the viewer inside a vivid 'what if you...' scenario built on the real news",
   "Before vs now: how this used to work vs what just changed",
   "Myth vs fact: what people assume vs what is actually true",
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
@@ -267,10 +266,10 @@
   "Explainer: one big question, answered step by step with a surprise at the end",
   "Myth vs fact: what people assume vs what is actually true",
   "Countdown: 3-5 surprising facts about it, the most shocking one last",
-  "Myth vs fact: what people assume vs what is actually true"
+  "Myth vs fact: what people assume vs what is actually true",
+  "Future scenario: 'It's 2040...' - show how this changes everyday life"
  ],
  "recent_themes": [
-  "footage",
   "blueprint",
   "navy",
   "footage",
@@ -289,6 +288,7 @@
   "navy",
   "footage",
   "navy",
-  "footage"
+  "footage",
+  "blueprint"
  ]
 }

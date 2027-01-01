@@ -5780,6 +5780,57 @@
     "concept_share": 0.17,
     "fallback_scenes": 0
    }
+  },
+  {
+   "date": "2027-01-01 21:23",
+   "type": "short",
+   "title": "How Mars Rockets Could Run on Astronaut Urine #shorts",
+   "topic": "Why Mars Rockets Will Run on Astronaut Urine - Demystifies the brutal rocket equation for returning from the Red Planet by revealing how ESA's newest closed-loop electrochemical breakthrough transforms astronaut wastewater and Martian air into 30 tons of high-grade rocket propellant—turning human waste into the crew's only ticket home.",
+   "style": "Future scenario: 'It's 2040...' - show how this changes everyday life",
+   "youtube_id": "Pe2TPxKvrc8",
+   "voice": "Charon",
+   "seconds": 23.8,
+   "scene_times": [
+    [
+     0.0,
+     "Mars rockets could use astronaut urine to return home."
+    ],
+    [
+     4.3,
+     "Leaving Mars takes thirty tons of propellant."
+    ],
+    [
+     7.5,
+     "ESA splits wastewater, reacting hydrogen with Martian air..."
+    ],
+    [
+     12.3,
+     "...to brew methane fuel autonomously."
+    ],
+    [
+     15.1,
+     "Yet this automated chemistry must be exceptionally reliable."
+    ],
+    [
+     19.2,
+     "Tomorrowly tracks real engineering reaching deep space."
+    ]
+   ],
+   "format": "news",
+   "why": "Space survival and extreme engineering Shorts are pulling tens of millions of views (e.g., 'What If the Space Station Gets a Hole?' at 27.9M views and Mars rover tests at 2.6M views), matching our channel's highest-retention category. This ESA breakthrough was published on December 30, 2026, offering an uncrowded, highly visual 'future scenario' explainer with zero competition on YouTube Shorts.",
+   "facts": [],
+   "keywords": [],
+   "gate": {
+    "graphics": 1,
+    "own_share": 0.19,
+    "fact_fixes": 3,
+    "source_overlap": 0.0,
+    "script_ok": true,
+    "problems": [],
+    "fit_share": 1.0,
+    "concept_share": 0.0,
+    "fallback_scenes": 0
+   }
   }
  ],
  "used_media": [
@@ -6887,6 +6938,11 @@
   "pixabay-v-6522",
   "pixabay-v-6522",
   "pixabay-v-32945",
-  "pixabay-v-283"
+  "pixabay-v-283",
+  "pixabay-v-71654",
+  "pixabay-v-173688",
+  "pixabay-v-135574",
+  "pixabay-v-88223",
+  "nasa-v-ksc_032709_what_goes_up"
  ]
 }

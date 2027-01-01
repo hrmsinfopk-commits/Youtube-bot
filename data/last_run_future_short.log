@@ -1,4 +1,44 @@
-[01:13:40] Channel: Tomorrowly (future, mode=facts)
-/home/runner/work/Youtube-bot/Youtube-bot/bot/main.py:489: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  now = datetime.datetime.utcnow()
-[01:13:40] Back-up run: today's short is already up (Why Planes Almost Never Explode When Struck by Lightning #shorts) - nothing to do
+[21:14:00] Channel: Tomorrowly (future, mode=facts)
+[21:14:00] Format today: news
+[21:14:11] News headlines collected: 165
+[21:14:14] YouTube videos analysed: 79
+[21:14:17] Gemini error (gemini-3.8-flash): gemini-3.8-flash: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tempor
+[21:14:19] Gemini error (gemini-flash-latest): gemini-flash-latest: HTTP 503 {   "error": {     "code": 503,     "message": "This model is currently experiencing high demand. Spikes in demand are usually tem
+[21:16:57] Gemini OK (gemini-3.8-flash)
+[21:16:57] Trend topic: Why Mars Rockets Will Run on Astronaut Urine | why: Space survival and extreme engineering Shorts are pulling tens of millions of views (e.g., 'What If the Space Station Gets a Hole?' at 27.9M views and Mars rover tests at 2.6M views), matching our channel's highest-retention category. This ESA breakthrough was published on December 30, 2026, offering an uncrowded, highly visual 'future scenario' explainer with zero competition on YouTube Shorts.
+[21:16:57] Short length for 'news': 22 s
+[21:18:10] Gemini OK (gemini-3.8-flash)
+[21:18:10] Script length: 42 words
+[21:18:10] Uniqueness: 100% unique vs previous scripts
+[21:18:10] Script ready: Why Mars Rockets Will Run on Astronaut Urine (6 scenes)
+[21:18:10] Chapters: Hook | The Challenge | The Reaction | The Reveal | The Catch | Outro
+[21:20:36] Gemini OK (gemini-3.8-flash)
+[21:20:36] Gate title fix: Stating Mars rockets 'will' run on urine presents an experimental ESA concept as a certainty. | Why Mars Rockets Will Run on Astronaut Urine -> How Mars Rockets Could Run on Astronaut Urine
+[21:20:36] Gate fact fix [0]: Claiming Mars rockets 'need' astronaut urine is an unsupported absolute; urine is only one potential
+[21:20:36] Gate fact fix [4]: Stating the system 'cannot fail once' is an unverified absolute claim not supported by the fact shee
+[21:20:36] Gate (script): {"graphics": 1, "own_share": 0.19, "fact_fixes": 3, "source_overlap": 0.0, "script_ok": true, "problems": []}
+[21:20:36] Voice: {'engine': 'gemini', 'voice': 'Charon', 'gender': 'male', 'style': 'Read this like a curious, knowledgeable friend explaining something cool: natural American English, warm and confident, lively medium-fast pace (these are short videos), real (not forced) surprise only on the big reveal, clear emphasis on numbers, short natural breaths, never salesy or hyped, never robotic, never like a news anchor'}
+[21:20:46] Gemini TTS OK (gemini-3.1-flash-tts-preview, Charon)
+[21:20:49] Captions aligned to the voice (45 words)
+[21:20:56] Captions aligned to the voice (45 words)
+[21:20:56] Graphics theme: blueprint
+[21:21:01] Own graphics: 1
+[21:21:27] Picture editor: 67/67 previews loaded
+[21:21:36] Gemini OK (gemini-3.8-flash)
+[21:21:48] Gemini OK (gemini-3.8-flash)
+[21:21:54] Gemini OK (gemini-3.8-flash)
+[21:21:54] Footage check: kept 8 fitting clips, 0 scenes had nothing fitting
+[21:22:04] Download failed: file too big (144 MB)
+[21:22:05] Download failed: file too big (77 MB)
+[21:22:13] Download failed: file too big (137 MB)
+[21:22:15] Footage ready for 6 scenes
+[21:22:15] Gate (visuals): fit 100%, concept 0%, fallback 0
+[21:22:17] Freesound CC0 sound 'rocket launch': firework_rocket_ignition.ogg (id 587173)
+[21:22:19] Freesound CC0 sound 'electric motor': JCB_Engine_Shutoff.wav (id 340682)
+[21:22:21] Freesound CC0 sound 'whoosh': Ukulele Whoosh 3.wav (id 391449)
+[21:22:29] 9 clips rendered
+[21:22:29] Final render started
+[21:23:29] Freesound CC0 music: Sci-fi Evolving Soundtrack - Alien Covenent (id 608132)
+[21:23:49] Video ready: 20270101_2122_future_short.mp4 (23.8s)
+[21:23:50] Upload 95%
+[21:23:51] Uploaded: https://youtu.be/Pe2TPxKvrc8

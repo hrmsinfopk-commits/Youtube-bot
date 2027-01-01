@@ -1,80 +1,86 @@
 {
- "topic": "Why Don't Airplanes Explode When Struck by Lightning?",
- "angle": "A 30,000-degree bolt of raw electricity strikes an airborne metal tube filled with explosive fuel, yet passes through harmlessly without shocking anyone inside.",
- "why": "Aviation explainers about hidden dangers consistently pull tens of millions of views (e.g., 'What Happens If Mercury Touches Airplane Metal' with 33M views), and almost every traveler has wondered why a direct lightning strike doesn't ignite 40,000 gallons of jet fuel.",
+ "topic": "Why Mars Rockets Will Run on Astronaut Urine",
+ "angle": "Demystifies the brutal rocket equation for returning from the Red Planet by revealing how ESA's newest closed-loop electrochemical breakthrough transforms astronaut wastewater and Martian air into 30 tons of high-grade rocket propellant—turning human waste into the crew's only ticket home.",
+ "why": "Space survival and extreme engineering Shorts are pulling tens of millions of views (e.g., 'What If the Space Station Gets a Hole?' at 27.9M views and Mars rover tests at 2.6M views), matching our channel's highest-retention category. This ESA breakthrough was published on December 30, 2026, offering an uncrowded, highly visual 'future scenario' explainer with zero competition on YouTube Shorts.",
  "keywords": [
-  "why planes survive lightning",
-  "what happens when lightning hits a plane",
-  "airplane lightning strike engineering",
-  "how do planes not explode in lightning",
-  "faraday cage airplane",
-  "do planes get struck by lightning",
-  "airplane static wicks explained",
-  "lightning strike fuel tank protection",
-  "aviation lightning protection system",
-  "carbon fiber plane lightning strike",
-  "airplane physics explained"
+  "Mars rocket fuel",
+  "ESA Mars mission",
+  "astronaut wastewater to fuel",
+  "how to leave Mars",
+  "Mars return vehicle fuel",
+  "Sabatier reactor Mars",
+  "space technology explained",
+  "future Mars colony",
+  "space science shorts",
+  "Mars fuel production",
+  "in situ resource utilization",
+  "space travel future",
+  "rocket propellant chemistry"
  ],
  "facts": [
-  "Every commercial passenger airplane is struck by lightning roughly once to twice per year on average.",
-  "A typical cloud-to-ground lightning bolt delivers around 30,000 amps of current, and powerful strikes can exceed 200,000 amps.",
-  "The core temperature of a lightning channel can reach up to 30,000 Kelvin (over 53,000°F), which is roughly five times hotter than the surface of the Sun.",
-  "Airplanes do not explode because their outer hull functions as an electrical shield known as a Faraday cage.",
-  "In traditional aluminum airplanes, electrical current naturally travels along the exterior metal skin rather than entering the passenger cabin or cockpit.",
-  "Modern airliners like the Boeing 787 and Airbus A350 are made primarily of carbon-fiber composites, which are poor electrical conductors compared to aluminum.",
-  "To protect composite planes, engineers embed an ultra-thin layer of conductive copper or bronze mesh directly inside the carbon-fiber skin during manufacturing.",
-  "When lightning hits, it almost always attaches to an extremity like the nose radome or wingtip, flows across the outer skin, and exits through another extremity like the tail or wing trailing edge.",
-  "A lightning strike remains attached to an aircraft for only about one to two milliseconds as the plane flies through the ionized channel.",
-  "The metal skin covering airplane fuel tanks is engineered with strict minimum thickness requirements to ensure lightning cannot burn a hole into the fuel vapor space.",
-  "Fasteners and rivets inside and around fuel tanks are sealed with thick dielectric coatings to prevent electrical sparking or arcing on the inside of the tank.",
-  "Critical flight computers and wire bundles are shielded with heavy metallic conduit and equipped with transient surge suppressors to block power surges.",
-  "Small needle-like rods protruding from the trailing edges of wings, called static discharge wicks, continually bleed accumulated electrical charge back into the surrounding air.",
-  "Passengers inside typically experience nothing more than a bright flash of light and a loud boom, often unaware the aircraft was struck.",
-  "After a confirmed strike, airplanes undergo mandatory ground inspections to check the entry and exit points for minor surface pitting or scorch marks before flying again."
+  "Lifting off from the Martian surface requires an estimated 30 metric tons of methane and liquid oxygen propellant.",
+  "Carrying that return propellant all the way from Earth would make the initial launch vehicle prohibitively heavy and astronomically expensive.",
+  "In Situ Resource Utilization (ISRU) is essential for any realistic crewed round-trip mission to Mars.",
+  "The European Space Agency (ESA) announced a breakthrough system that produces rocket fuel directly on Mars using astronaut wastewater.",
+  "A human crew produces liters of wastewater daily through urine, perspiration, and cabin humidity condensation.",
+  "Mars has a thin atmosphere composed of roughly 95% carbon dioxide.",
+  "The ESA process uses advanced electrochemical cells to split wastewater into hydrogen and oxygen.",
+  "The extracted hydrogen is reacted with Martian carbon dioxide via an optimized Sabatier-style catalytic process to produce methane and water.",
+  "Methane serves as the primary hydrocarbon fuel for next-generation rocket engines like SpaceX's Raptor.",
+  "The oxygen separated during electrolysis is purified and liquefied to serve as the rocket's liquid oxidizer and backup life-support air.",
+  "Urea and trace compounds in astronaut urine can also be catalytically broken down to release additional hydrogen and nitrogen.",
+  "Generating propellant on-site cuts the required launch payload mass from Earth by hundreds of tons.",
+  "Testing on Earth proves the closed-loop chemical conversion can operate autonomously inside automated habitat infrastructure before astronauts even arrive."
  ],
  "long_format": null,
- "format": "big question",
- "sources": [],
+ "format": "news",
+ "sources": [
+  {
+   "title": "Producing fuel on Mars using astronaut wastewater",
+   "source": "ESA",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPU1RMeWFqam44d3VDaU5hNDlaNTlpZVFjWGh5Z0x2YWRRSHdWb0oxSExPUVhoTGZlcUE4SWNGb1JuRmdBSHBrR1Zvb2JNNkF3aGJnRFVPOVZ2RngyUGw0cVd0YnJpYzcxSjVwWXNzcWNTdmxHclFobFJKRzFab2dlRU9SZmxYaFNO?oc=5"
+  }
+ ],
  "youtube_top": [
   {
-   "title": "My daughter used to watch me workout, now she can workout with me..❤️😭✊",
-   "views": 477562018
+   "title": "What If the Space Station Gets a Hole?",
+   "views": 27970935
   },
   {
-   "title": "Dave - Raindance (ft. Tems)",
-   "views": 352011823
+   "title": "I tried buying a PS5 PRO and GTA6 🥺❤️",
+   "views": 24675235
   },
   {
-   "title": "This is What Happens When A Hockey Season Ends 🤯",
-   "views": 176955753
+   "title": "Turn Paper Towel Rolls Into a Robot Hand 🤯",
+   "views": 17457900
   },
   {
-   "title": "Ariana Grande - hate that i made you love me (official music video)",
-   "views": 134624636
+   "title": "PS5 Dust Holes: Original vs Slim",
+   "views": 13482243
   },
   {
-   "title": "do you think he’s tired of me 🙂‍↕️ #hair #singing",
-   "views": 134326835
+   "title": "Samsung Galaxy S27 Ultra Cobalt Violet 📱🔥 #trend  #tiktok #usa",
+   "views": 12994920
   },
   {
-   "title": "You Can't Order Here Unless You Build With LEGO 🤯",
-   "views": 120709018
+   "title": "Robot mainan Dino pintar‼️RachelsReality-00",
+   "views": 12692025
   },
   {
-   "title": "Olivia Rodrigo - the cure (Official Music Video)",
-   "views": 83462610
+   "title": "This Tribute To Clint Eastwood Is AMAZING…",
+   "views": 12227230
   },
   {
-   "title": "What Happened When We Flipped Our Kids",
-   "views": 82102014
+   "title": "Rubik’s Cube Solved By Robot 🤖| #rubikscube #shorts",
+   "views": 8788060
   },
   {
-   "title": "How Long Does It Take To Build The Lego World Cup Trophy?",
-   "views": 80498105
+   "title": "How to Build a Transparent Screen Into Your PC Case",
+   "views": 8657394
   },
   {
-   "title": "How Electrical Outlets Work 🤔",
-   "views": 79461108
+   "title": "Sledgehog's revenge: the magnet lifted it one last time 🔨",
+   "views": 8586648
   }
  ]
 }
